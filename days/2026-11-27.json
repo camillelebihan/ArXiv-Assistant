@@ -1,0 +1,224 @@
+{
+  "date": "2026-11-27",
+  "picks": [
+    {
+      "arxiv_id": "2611.31894v2",
+      "title": "RESET: One Demonstration, One Verified World, Self-Improved Skills Across Embodiments",
+      "url": "https://arxiv.org/abs/2611.31894v2",
+      "authors": [
+        "Zheng Sun",
+        "Zhuo Li",
+        "Zhihao Li",
+        "Hengyi Sim",
+        "Ge Wang",
+        "Ziyue Zhu",
+        "Mingkai Jia",
+        "Fei Chen"
+      ],
+      "abstract": "Large language model (LLM) coding agents can iteratively self-improve robot manipulation skills in simulation benchmarks, yet real-world tasks provide neither ground-truth success scorers nor resettable practice environments. Our key observation is that a single real demonstration simultaneously specifies scene geometry, defines the terminal success criterion, and serves as a physical reference trajectory for verifying world fidelity---all decoupled from the source robot's kinematics. We present {RESET}: we reconstruct a contact-rich world and derive a frozen read-only criterion from one demonstration ({R}ebuild); check that world against the demonstration by open-loop replay and silhouette consistency ({E}xamine); evolve modular white-box task graphs and skill code from per-node failure evidence ({S}elf-improve); deploy frozen code on real robots with zero runtime LLM calls ({E}xecute); and share the verified world and criterion with unseen robots without new demonstrations ({T}ransfer). On 8 manipulation tasks, each rebuilt from one real demonstration, RESET achieves 97% average success on unseen layouts in simulation, whereas zero-shot code reaches 27%, per-task fine-tuned pi0.5 policies 31%, and Diffusion Policy 50%; injecting reconstruction defects shows that practice tolerates many reconstruction errors, that geometric errors can still stall or mislead it, and that the check flags most of them while physical randomization covers the rest. Without any target demonstrations, 3 heterogeneous robots acquire the same task skills in the shared world: a robot with similar arms copies 95% of its skill functions unchanged from the source robot, while robots with different arms and hands write their own. In real-robot experiments, the resulting programs run on 4 robots and succeed in 80% of 280 trials.",
+      "theme": "Robotics & embodied AI",
+      "emoji": "🦾",
+      "scores": {
+        "novelty": 5,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.8,
+      "card": {
+        "in_short": "Researchers built a system that lets robots learn manipulation tasks from a single real demonstration by generating and verifying code in simulation before safely executing it on hardware.",
+        "picture_it": "Like watching a master carpenter demonstrate a single cut, letting an apprentice practice thousands of times in a virtual workshop, and then executing the cut perfectly in reality.",
+        "key_term": "RESET: a framework that reconstructs a contact-rich world and verification criterion from one real demonstration to self-improve robot manipulation skills.",
+        "why_it_matters": "It removes the bottleneck of collecting massive human demonstration datasets for every new robotic task and physical layout.",
+        "future_signal": "Robotics is moving toward zero-shot physical skill acquisition, where machines instantly generalize human demonstrations to entirely new environments and hardware.",
+        "ask": "How do you handle severe geometric reconstruction errors when the single source demonstration contains hidden occlusions or sensor noise?"
+      },
+      "date": "2026-11-27"
+    },
+    {
+      "arxiv_id": "2611.33098v1",
+      "title": "Delegent: A Multi-Agent Harness That Reduces Cost without Sacrificing Performance",
+      "url": "https://arxiv.org/abs/2611.33098v1",
+      "authors": [
+        "Lingwei Gu",
+        "Jimmy Lin"
+      ],
+      "abstract": "Agents built on frontier language models are expensive. At every step, the frontier model re-reads its entire context and executes every subtask regardless of its difficulty. This paper explores the simple thesis that much of this cost can be removed by delegating easy subtasks to a small language model, or SLM, that runs on hardware one already owns. To test it, we build Delegent, a simple and effective agent harness built on Claude Code, in which the frontier model stays in charge of every task but hands focused subtasks, such as investigating code, running tests, and searching a corpus, to SLM subagents. Existing approaches such as cascades and model routers usually choose which model executes the entire task, whereas in Delegent, the frontier model always leads the execution and delegates easy subtasks to the SLM. No router or model is trained, so either model can be swapped freely. With the help of a 27B FP8 SLM, Delegent reduces the frontier cost of long-horizon coding by 67% and of agentic search by 59%, with no loss in task performance, and even a 2B SLM that fits on a laptop reduces the coding cost by 66%. The savings grow with the legwork that the frontier model would otherwise do itself, and a short instruction, which leaves the main coding tasks to the frontier model, accounts for most of the saving and keeps the 2B SLM from losing tasks. Code: https://github.com/castorini/delegent",
+      "theme": "AI agents",
+      "emoji": "🤖",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.55,
+      "card": {
+        "in_short": "The authors created Delegent, a system that cuts the operational cost of frontier language model agents by routing easy subtasks to cheap, locally-run small language models.",
+        "picture_it": "Like a senior partner handling case strategy while delegating routine document reviews and phone calls to junior associates.",
+        "key_term": "SLM subagents: small language models that handle focused background subtasks while a frontier model maintains overall task execution control.",
+        "why_it_matters": "Companies can deploy sophisticated multi-agent AI systems for long-horizon tasks at a fraction of current API costs without losing performance.",
+        "future_signal": "AI architectures are shifting from monolithic frontier models to cost-effective hybrid clusters that dynamically balance capability against local compute expenses.",
+        "ask": "What prevents the frontier model from wasting tokens trying to fix subtle errors introduced by the small language model during delegation?"
+      },
+      "date": "2026-11-27"
+    },
+    {
+      "arxiv_id": "2611.34065v1",
+      "title": "How AI Is Reconfiguring Work in India: A Task-Based Framework for Understanding Augmentation, Displacement, New Roles and the Changing Structure of Jobs",
+      "url": "https://arxiv.org/abs/2611.34065v1",
+      "authors": [
+        "Balaraman Ravindran",
+        "V. S. Srividhya",
+        "K. S. Venkatraghavan",
+        "Gokul S Krishnan"
+      ],
+      "abstract": "Public debate on AI and Indian employment tends to compress a complicated phenomenon into a single binary: will AI take a given job, or not. This paper argues that the accurate picture is a taxonomy rather than a binary. AI rarely replaces a job wholesale; more often it automates a bundle of tasks within a job, and the size of that bundle varies with task structure, sector, regulatory setting, and, distinctively in India's case, the economics of AI access itself. We propose a four-level framework (task, job, occupation, labour-market outcome) and classify Indian job impact into two broad regimes: jobs where AI has automated most of the skill bundle and the human is reduced largely to validation, and jobs where the human remains the primary driver and AI functions as a productivity tool. Each regime splits further into policy-relevant sub-types. Drawing on Indian evidence from business process outsourcing, manufacturing, MSMEs, sanitation, financial services, law, and software engineering, we show that every job in our sample has had to be reimagined, through task-level augmentation, task reallocation, or a genuinely new role built around operating the machine, rather than simply eliminated or defended unchanged. We close with a distributional analysis of who bears the cost of this reimagining and a three-pronged policy recommendation: continue encouraging AI diffusion, invest in India-specific labour-market research, and pair adoption with structured worker-transition pathways.",
+      "theme": "Policy & society",
+      "emoji": "🏛️",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.55,
+      "card": {
+        "in_short": "This paper analyzes how AI impacts employment in India across a four-level framework, showing that jobs are rarely destroyed outright but are instead fundamentally reimagined through task augmentation and new operational roles.",
+        "picture_it": "Like an office upgrading from manual typewriters to word processors, transforming typists into editors and layout specialists rather than erasing their employment.",
+        "key_term": "Task-based framework: a taxonomy analyzing how AI automates or augments specific bundles of duties within a job rather than replacing entire occupations.",
+        "why_it_matters": "Businesses and policymakers can design targeted workforce training programs and regulatory strategies based on realistic task-level disruptions rather than broad automation panics.",
+        "future_signal": "Labor markets are increasingly valuing human validation and machine-operating competencies over rote procedural execution across developing economies.",
+        "ask": "Which specific sectors in your study show the highest risk of complete human displacement versus pure task augmentation?"
+      },
+      "date": "2026-11-27"
+    },
+    {
+      "arxiv_id": "2611.32663v1",
+      "title": "Economic World Model",
+      "url": "https://arxiv.org/abs/2611.32663v1",
+      "authors": [
+        "Qirui Mi",
+        "Yujia Ming",
+        "Bo Li",
+        "Haifeng Zhang"
+      ],
+      "abstract": "Can artificial intelligence reproduce the economic dynamics that emerge as households, firms and governments interact and adapt through markets and institutions? To answer this question, we define an economic world model (EWM) as an agent's internal representation of how an economic system works, enabling counterfactual simulation and decision-making under resource constraints. We then propose a general framework for studying EWMs that links three tasks: simulating agent behaviour, learning economic transitions and systematically evaluating the dynamics. As an initial implementation, we learn household policies from microeconomic data and calibrate a structural economic transition model using macroeconomic data, linking individual decisions to aggregate dynamics. Our micro-to-macro evaluation framework compares simulated individual actions and group distributions with observed microdata and assesses macroeconomic dynamics through forecasting and counterfactual experiments. Results show that simulated and observed household consumption distributions overlap by 94.9%, while EWM forecasts closely track real GDP and several other aggregate levels. In government-borrowing counterfactuals, the EWM reproduces the benchmark life-cycle model's short-run transmission from borrowing to consumption. For ex ante planning, the EWM enables an LLM agent to achieve 10.29% higher simulated GDP under the epidemic shock than direct LLM decisions. This initial EWM is only a starting point. We invite economists and AI researchers to build a stronger EWM together. Economists can contribute richer economic models and knowledge, while AI researchers can develop stronger data-driven methods for simulating agent behaviour and learning economic transitions. Together, we aim not only to reproduce real economic dynamics, but also to discover and test new mechanisms that support better decisions and benefit society.",
+      "theme": "AI for science & deeptech",
+      "emoji": "🔬",
+      "scores": {
+        "novelty": 5,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 4
+      },
+      "overall": 4.35,
+      "card": {
+        "in_short": "The researchers developed an economic world model that combines microeconomic household data with macroeconomic transitions to accurately simulate complex market dynamics and test policy counterfactuals.",
+        "picture_it": "Like a flight simulator for an entire national economy, allowing policymakers to test the turbulence of fiscal shocks before they happen in reality.",
+        "key_term": "Economic world model: an agent's internal representation of how an economic system works that enables counterfactual simulation and resource-constrained decision-making.",
+        "why_it_matters": "Governments and financial institutions can simulate the societal impacts of economic shocks and policy interventions with unprecedented fidelity before deploying them.",
+        "future_signal": "Macroeconomics is merging with multi-agent simulation, turning static econometric forecasting into interactive, counterfactual computational experimentation.",
+        "ask": "How do you prevent the simulated household behaviors from drifting away from empirical ground truth over long-horizon macroeconomic forecasts?"
+      },
+      "date": "2026-11-27"
+    },
+    {
+      "arxiv_id": "2611.32131v1",
+      "title": "Rethinking Reasoning Effort Training in Large Language Models: On-Policy Distillation or Reinforcement Learning?",
+      "url": "https://arxiv.org/abs/2611.32131v1",
+      "authors": [
+        "Tianliang Lv",
+        "Hao Li",
+        "Xinchao Xu",
+        "Zhengkun Zhang",
+        "Ju Huo"
+      ],
+      "abstract": "Large language models have shown strong capabilities on complex tasks, yet how to control their reasoning effort remains a significant challenge for practical deployment. This paper provides a systematic investigation of reasoning-effort training, contrasting reinforcement learning (RL) with on-policy distillation (OPD). We find that compressing reasoning and separating effort tiers are governed by different signals. Length-penalized RL reliably compresses a single policy, reducing thinking on AIME25 by 70\\% without accuracy loss, but collapses the tiers when they are trained jointly. Multi-teacher OPD separates them: across 33 benchmarks, low and medium use 58\\% and 43\\% fewer thinking tokens than high, while high improves on the reference policy by 3.1 points. We trace this difference to the training signal. A sequence-level reward cannot tell tier-specific behavior from shared behavior, whereas OPD supplies a tier-specific target at every visited state, including the decision to stop. Building on this analysis, we show that a single token-level KL anchor on the high tier is sufficient to learn separated tiers within one RL stage, and that natural-language effort instructions make this separation emerge from the start of training, yielding a policy competitive with multi-teacher OPD at matched thinking length. Finally, the separation built by dense targets holds only on the states seen in training: it does not carry over to unseen agentic tasks, where effort acts mainly through the number of interaction turns, whereas the compression induced by sequence-level rewards does.",
+      "theme": "Frontier LLMs & reasoning",
+      "emoji": "🧠",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 4
+      },
+      "overall": 4.2,
+      "card": {
+        "in_short": "The study investigates how to control reasoning effort in large language models, showing that sequence-level reinforcement learning compresses thinking while multi-teacher distillation separates distinct effort tiers.",
+        "picture_it": "Like training a student to either quickly skim an exam question or deeply deliberate depending on how many points the question is worth.",
+        "key_term": "On-policy distillation: a training method using targeted supervision at every visited state to help models learn distinct reasoning effort tiers.",
+        "why_it_matters": "AI developers can dynamically adjust how much compute an LLM spends thinking based on task complexity, saving massive inference costs.",
+        "future_signal": "Inference-time compute is becoming a modular, adjustable dial rather than a fixed computational tax per token generated.",
+        "ask": "Why does the reasoning separation learned through dense distillation fail to transfer smoothly to unseen interactive agentic environments?"
+      },
+      "date": "2026-11-27"
+    },
+    {
+      "arxiv_id": "2611.31588v1",
+      "title": "One Phase Is Enough: Sim-to-Real Transfer with Direct Visual Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2611.31588v1",
+      "authors": [
+        "John Marangola",
+        "Antonia Bronars",
+        "Younghyo Park",
+        "Stephen Andrews",
+        "Kushal Kedia",
+        "Pulkit Agrawal"
+      ],
+      "abstract": "Sim-to-real reinforcement learning (RL) has enabled impressive robotic behaviors, yet deploying policies directly from vision remains challenging. A common approach first trains a teacher policy with RL using privileged state observations, then distills its behavior into a vision-based student via imitation. However, the resulting student can substantially underperform its teacher. Directly training visual policies with RL offers a promising alternative, but learning task-relevant visual representations from scratch can be sample-inefficient, making one-phase visual RL intractable. We propose DRIFT, a simple recipe for efficient one-phase visual RL using image observations available at test time. Our key insight is to use frozen, pretrained foundation vision encoders, allowing RL to focus on learning control from existing visual representations. Freezing the encoder avoids costly backpropagation through the vision backbone, while its pretrained representations enable real-world transfer from fast, rasterized simulation rendering. Under matched architectures, observations, and compute budgets, DRIFT outperforms two-phase distillation and achieves a 58.8% relative improvement in average real-world success rate across three manipulation tasks. Controlled simulation evaluations demonstrate that DRIFT's relative advantage grows from roughly 9% in-distribution to over 61% under out-of-distribution shifts, suggesting that stronger generalization contributes to superior real-world transfer. Project website: https://jmarangola.github.io/one-phase-visual-rl/",
+      "theme": "Robotics & embodied AI",
+      "emoji": "🦾",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 4
+      },
+      "overall": 4.2,
+      "card": {
+        "in_short": "The authors introduce DRIFT, a method that trains visual robot policies directly using reinforcement learning by freezing pretrained foundation vision encoders to achieve efficient sim-to-real transfer.",
+        "picture_it": "Like teaching a human to drive a car using a pair of high-end commercial sunglasses that never change, letting the brain focus entirely on steering rather than optics.",
+        "key_term": "DRIFT: a recipe for one-phase visual reinforcement learning that freezes pretrained foundation vision encoders to learn robust robotic control directly from images.",
+        "why_it_matters": "It eliminates the fragile two-stage teacher-student distillation pipeline, making it significantly easier and cheaper to deploy vision-based robots in the real world.",
+        "future_signal": "Embodied AI is bypassing custom vision training, relying instead on frozen general-purpose visual foundation models to power direct physical control.",
+        "ask": "How sensitive is DRIFT's sim-to-real transfer to domain gaps between the rasterized simulation renderer and real-world camera optics?"
+      },
+      "date": "2026-11-27"
+    },
+    {
+      "arxiv_id": "2611.34132v1",
+      "title": "Agent-as-a-Verifier: From Scores to Evidence for General Verification",
+      "url": "https://arxiv.org/abs/2611.34132v1",
+      "authors": [
+        "Yuxuan Sun",
+        " Hao",
+        " Chen",
+        "Nagarajan Natarajan",
+        "Sushrut Karmalkar",
+        "Niranjani Prasad",
+        "Amit Sharma",
+        "Hongxiang Fan"
+      ],
+      "abstract": "Verification is increasingly critical across various inference and learning paradigms, such as test-time scaling, recursive intelligence and automated research, where feedback can improve efficiency and optimization. Common score-based verifiers, or discriminative reward models, predict a scalar reward for an output. While useful for filtering, rewarding, and ranking, such scores provide no explicit, auditable evidentiary basis for the judgment. In parallel, although existing generative process reward models offer text feedback, most designs do not fully exploit agentic capabilities, such as tool use and iterative reasoning, which are essential for fact-checking and fine-grained claim verification. In this paper, we address these limitations by introducing Agent-as-a-Verifier, an agentic, certificate-producing verification system that places role-separated LLM agents inside a formal-methods-inspired claim-obligation-certificate protocol. Given a generation candidate, Agent-as-a-Verifier produces a certificate by extracting a verdict-blind dependency graph of claims, independently compiling the task's acceptance contract, and deriving checkable obligations. On Terminal-Bench 2.1, Agent-as-a-Verifier achieves higher accuracy than the state-of-the-art approach. Across different downstream applications, the augmented agent also outperforms the plain agent on FrontierMath and CyberGym. More importantly, Agent-as-a-Verifier is able to identify reward-hacking solutions that deceive the benchmark evaluator, highlighting its broader potential for iterative and recursive agent optimization. Code is available at https://github.com/sunyxedu/General-Verifier",
+      "theme": "AI agents",
+      "emoji": "🤖",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 4
+      },
+      "overall": 4.2,
+      "card": {
+        "in_short": "This paper presents Agent-as-a-Verifier, a protocol that replaces simple scalar reward scores with auditable, evidence-backed dependency graphs and verification certificates to improve agent safety and reasoning.",
+        "picture_it": "Like a meticulous financial auditor who doesn't just grade a company's balance sheet with a single letter, but provides a comprehensive audit trail of verified receipts.",
+        "key_term": "Certificate-producing verification: an automated protocol that extracts claim dependency graphs and checkable obligations to validate AI outputs transparently.",
+        "why_it_matters": "It prevents reward hacking and hallucination in high-stakes autonomous systems by forcing AI agents to prove their reasoning with verifiable evidence.",
+        "future_signal": "AI oversight is shifting from opaque scalar scoring models to rigorous, formal-methods-inspired verification protocols that produce auditable proof chains.",
+        "ask": "How much overhead does generating and checking the claim dependency graph add to total inference latency in real-time agent deployments?"
+      },
+      "date": "2026-11-27"
+    }
+  ]
+}
