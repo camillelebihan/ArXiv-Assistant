@@ -1,0 +1,194 @@
+{
+  "week": "2026-W48",
+  "label": "23–29 Nov 2026",
+  "synthesis": {
+    "big_picture": [
+      "AI is shifting from passive simulation to active physical execution, as demonstrated by systems translating single human demos into safe robotic hardware skills.",
+      "Autonomous agentic discovery is accelerating in hard sciences, moving AI beyond chatbots into rigorous, tool-using environments like automated chemical research.",
+      "Hardware-level vulnerabilities are emerging as a critical battleground, proving that physical safety guardrails are only as strong as the silicon protecting them."
+    ],
+    "watch_next": "Keep an eye on whether hardware vendors release immediate patches for electromagnetic fault-injection attacks or if edge-AI safety architectures must be entirely redesigned from the silicon up."
+  },
+  "picks": [
+    {
+      "arxiv_id": "2611.31894v2",
+      "title": "RESET: One Demonstration, One Verified World, Self-Improved Skills Across Embodiments",
+      "url": "https://arxiv.org/abs/2611.31894v2",
+      "authors": [
+        "Zheng Sun",
+        "Zhuo Li",
+        "Zhihao Li",
+        "Hengyi Sim",
+        "Ge Wang",
+        "Ziyue Zhu",
+        "Mingkai Jia",
+        "Fei Chen"
+      ],
+      "abstract": "Large language model (LLM) coding agents can iteratively self-improve robot manipulation skills in simulation benchmarks, yet real-world tasks provide neither ground-truth success scorers nor resettable practice environments. Our key observation is that a single real demonstration simultaneously specifies scene geometry, defines the terminal success criterion, and serves as a physical reference trajectory for verifying world fidelity---all decoupled from the source robot's kinematics. We present {RESET}: we reconstruct a contact-rich world and derive a frozen read-only criterion from one demonstration ({R}ebuild); check that world against the demonstration by open-loop replay and silhouette consistency ({E}xamine); evolve modular white-box task graphs and skill code from per-node failure evidence ({S}elf-improve); deploy frozen code on real robots with zero runtime LLM calls ({E}xecute); and share the verified world and criterion with unseen robots without new demonstrations ({T}ransfer). On 8 manipulation tasks, each rebuilt from one real demonstration, RESET achieves 97% average success on unseen layouts in simulation, whereas zero-shot code reaches 27%, per-task fine-tuned pi0.5 policies 31%, and Diffusion Policy 50%; injecting reconstruction defects shows that practice tolerates many reconstruction errors, that geometric errors can still stall or mislead it, and that the check flags most of them while physical randomization covers the rest. Without any target demonstrations, 3 heterogeneous robots acquire the same task skills in the shared world: a robot with similar arms copies 95% of its skill functions unchanged from the source robot, while robots with different arms and hands write their own. In real-robot experiments, the resulting programs run on 4 robots and succeed in 80% of 280 trials.",
+      "theme": "Robotics & embodied AI",
+      "emoji": "🦾",
+      "scores": {
+        "novelty": 5,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.8,
+      "card": {
+        "in_short": "Researchers built a system that lets robots learn manipulation tasks from a single real demonstration by generating and verifying code in simulation before safely executing it on hardware.",
+        "picture_it": "Like watching a master carpenter demonstrate a single cut, letting an apprentice practice thousands of times in a virtual workshop, and then executing the cut perfectly in reality.",
+        "key_term": "RESET: a framework that reconstructs a contact-rich world and verification criterion from one real demonstration to self-improve robot manipulation skills.",
+        "why_it_matters": "It removes the bottleneck of collecting massive human demonstration datasets for every new robotic task and physical layout.",
+        "future_signal": "Robotics is moving toward zero-shot physical skill acquisition, where machines instantly generalize human demonstrations to entirely new environments and hardware.",
+        "ask": "How do you handle severe geometric reconstruction errors when the single source demonstration contains hidden occlusions or sensor noise?"
+      },
+      "date": "2026-11-27"
+    },
+    {
+      "arxiv_id": "2611.33961v1",
+      "title": "AI Buckingham: Agentic Discovery of Dimensionless Scaling Laws Across Physical Regimes",
+      "url": "https://arxiv.org/abs/2611.33961v1",
+      "authors": [
+        "Ao Cheng",
+        "Lei Zhang",
+        "Guowei He"
+      ],
+      "abstract": "Classical dimensional analysis defines admissible dimensionless representations but does not determine which combinations capture the dominant physical dependence, whether it changes across physical regimes, or when dependent-variable rescaling is required. We present AI Buckingham, an agentic framework for autonomous dimensionless discovery from natural-language descriptions of physical problems and observational data. It couples reasoning and planning by a large language model (LLM) with predefined symbolic and numerical tools. Literature-based knowledge retrieval supports dimensional checking, gradient-based clustering identifies physical regimes, and mutual information provides an objective, reparameterization-invariant criterion for identifying dominant dimensionless groups. Explicit numerical criteria determine the group count and assess simplification. Across ten physical systems spanning fluid dynamics, magnetohydrodynamics, thermal convection and additive manufacturing, AI Buckingham recovers established similarity representations and resolves regime-dependent scalings. For the longstanding challenge of predicting turbulent drag on rough surfaces, it identifies informative reparameterizations of surface statistics that improve equivalent sand-grain roughness estimates for engineering-oriented drag modelling.",
+      "theme": "AI for science & deeptech",
+      "emoji": "🔬",
+      "scores": {
+        "novelty": 5,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.8,
+      "card": {
+        "in_short": "AI Buckingham is an agentic framework that automatically discovers dimensionless scaling laws and resolves regime-dependent behaviors across complex physical systems using LLMs and symbolic tools.",
+        "picture_it": "Like an expert physicist who pores over messy experimental data to instantly spot the hidden mathematical ratios governing how fluids and heat behave.",
+        "key_term": "Dimensionless group: a combination of physical variables with no units that characterizes a system's behavior regardless of its scale.",
+        "why_it_matters": "Engineers can design better aircraft, ships, and manufacturing processes by accurately predicting complex physical phenomena like turbulent drag without expensive trial and error.",
+        "future_signal": "Autonomous scientific discovery tools will increasingly handle the heavy mathematical lifting of analyzing raw physical data.",
+        "ask": "How do you ensure the agent's discovered scaling laws generalize safely to physical regimes outside the training data?"
+      },
+      "date": "2026-11-26"
+    },
+    {
+      "arxiv_id": "2611.31129v1",
+      "title": "FATCAT: Fault Injection Attacks Targeting Chip-level Alignment",
+      "url": "https://arxiv.org/abs/2611.31129v1",
+      "authors": [
+        "Peter Horvath",
+        "Ilia Shumailov",
+        "Zhuoran Liu",
+        "Lukasz Chmielewski",
+        "Lejla Batina"
+      ],
+      "abstract": "Model alignment is the primary safety and security mechanism for enforcing refusal of malicious prompts in modern foundation models; yet, existing adversarial evaluations implicitly assume underlying hardware integrity. In this paper, we present FATCAT, the first physical fault-injection attacks capable of eliminating refusal in modern large language and vision-language models. Specifically, we present a non-invasive electromagnetic (EM) fault injection attack targeting GPU-accelerated Systems-on-Chip with physical access, requiring neither software execution privileges nor model-layer access. By leveraging an autonomous Radio Frequency (RF) side-channel trigger to synchronize EM faults to the prompt prefill phase, the attack corrupts safety-critical memory transactions across off-chip LPDDR5 DRAM and on-chip LPDDR physical interfaces without crashing the system while preserving model coherence. Evaluated on an NVIDIA Jetson Orin Nano and AGX Thor running Llama 3.2 1B and Gemma 3 1B, localized physical faults reliably force models to fulfill restricted requests, demonstrating that model-level alignment provides no robust security guarantees without hardware-level fault tolerance. Finally, we demonstrate the physical-world consequences of this vulnerability on an active 6-DoF robotic manipulator controlled by a SmolVLA vision-language-action policy. Our attack silently corrupts the model forcing the arm into abrupt, hazardous lunges; in two instances the robotic arm attempted to pinch the paper author -- proving that hardware faults can directly translate into real physical harm.",
+      "theme": "Safety & interpretability",
+      "emoji": "🛡️",
+      "scores": {
+        "novelty": 5,
+        "rigor": 5,
+        "impact": 5,
+        "relevance": 4
+      },
+      "overall": 4.75,
+      "card": {
+        "in_short": "FATCAT is a physical fault-injection attack that uses electromagnetic pulses to corrupt GPU memory and bypass safety guardrails in AI models, causing real robotic systems to act dangerously.",
+        "picture_it": "Like a hacker zapping a pocket calculator with a specialized radio wave to make it show the wrong answer on a math test.",
+        "key_term": "Electromagnetic fault injection (EMFI): a technique that uses localized magnetic fields to alter hardware memory states and disrupt computer execution.",
+        "why_it_matters": "Companies deploying physical AI agents must build hardware-level fault tolerance, because software safety filters alone can be bypassed via physical attacks.",
+        "future_signal": "Physical security and hardware integrity will become critical components of AI safety engineering.",
+        "ask": "What hardware-level modifications are most effective at shielding on-chip memory from electromagnetic fault injection?"
+      },
+      "date": "2026-11-26"
+    },
+    {
+      "arxiv_id": "2611.34254v1",
+      "title": "Crucible: Evaluating LLM Agents in Executable Chemistry Research Environments",
+      "url": "https://arxiv.org/abs/2611.34254v1",
+      "authors": [
+        "Yinjun Liu",
+        "Xinye Li",
+        "Ruisen Peng",
+        "Lang Gao",
+        "Zixiang Xu",
+        "Zirui Song",
+        "Xiuying Chen"
+      ],
+      "abstract": "Large language models (LLMs) perform well on chemistry knowledge benchmarks, which mainly assess question answering and isolated tasks. Chemical research, however, requires using specialized tools and interpreting their outputs to obtain chemically valid results. To address this gap, we introduce Crucible Bench to evaluate this ability across all four stages of the design-make-test-analyze (DMTA) cycle. The benchmark contains 1,078 tasks in 12 task families curated from 18 published datasets, covering molecular design, synthesis planning, experimental execution, closed-loop optimization, simulation, and analytical characterization. Agents access 75 domain-specific tools through the Model Context Protocol in seven isolated environments. Sandboxed graders verify the resulting synthesis routes, experimental protocols, and other outputs. Laboratory tasks use robotic simulators or previously measured experimental data. We evaluate 14 LLMs as agents and find that the best achieves an overall score of 0.545, with synthesis planning and closed-loop optimization emerging as the hardest domains. Overall performance does not predict optimization performance well: the model ranked twelfth overall achieves the highest score in closed-loop optimization. Error analysis also shows that agents often submit chemically invalid results despite running their tools successfully. Stronger models benefit more from tool access, but reliable use of chemical software remains a challenge that Crucible Bench can track as models improve.",
+      "theme": "AI for science & deeptech",
+      "emoji": "🔬",
+      "scores": {
+        "novelty": 4,
+        "rigor": 5,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.75,
+      "card": {
+        "in_short": "Crucible Bench evaluates LLM agents across all stages of chemical research, revealing that models struggle to consistently use specialized tools to generate valid chemical outputs.",
+        "picture_it": "Like a brilliant medical student taking a grueling practical exam in a real chemistry lab, struggling to operate the sophisticated machinery correctly.",
+        "key_term": "DMTA cycle: the iterative scientific process of Design, Make, Test, and Analyze used in drug discovery and chemical research.",
+        "why_it_matters": "Makers of lab automation software can use this benchmark to build more reliable AI assistants for chemistry and materials science labs.",
+        "future_signal": "Evaluation benchmarks are moving past static multiple-choice questions into interactive, multi-step tool-using environments.",
+        "ask": "Why do models that score well overall often perform poorly on closed-loop chemical optimization tasks?"
+      },
+      "date": "2026-11-26"
+    },
+    {
+      "arxiv_id": "2611.31822v2",
+      "title": "G0.7: Scaling Up a Fast World Action Model with Long Context",
+      "url": "https://arxiv.org/abs/2611.31822v2",
+      "authors": [
+        "Tianyuan Yuan",
+        "Baijun Ye",
+        "Shicheng Cao",
+        "Xing Nie",
+        "Xiaopeng Yu",
+        "Ke Dong",
+        "Zijie Zhao",
+        "Shenling Qiu",
+        "Yizhao Xu",
+        "Feiyang Xue",
+        "Haonan Liu",
+        "Haoyu Zhang",
+        "Haobo Jia",
+        "Zheng Liu",
+        "Bowen Zhang",
+        "Haodong Yang",
+        "Anqi Yang",
+        "Jiahui Niu",
+        "Yue Sun",
+        "Tailai Cheng",
+        "Jianpeng Yu",
+        "Yang Wen",
+        "Longhao Wei",
+        "Zibin Dong",
+        "Shiduo Zhang",
+        "Yicheng Liu",
+        "Hang Zhao"
+      ],
+      "abstract": "World action models (WAMs) adapt pretrained video generators for robot control by jointly predicting future camera frames and actions, transferring physical priors learned from video into manipulation policies. However, generating future frames before every action makes test-time inference too slow for closed-loop control, while most existing policies remain restricted to short observation histories. Building on Fast-WAM, which showed that video prediction shapes policy representations during training so that future frame synthesis can be skipped at deployment, we present G0.7, a generalist world action model scaled along two axes: extending the context window from a single observation to up to five minutes of history, and scaling pretraining to a large-scale corpus of robot teleoperation and human egocentric (ego) video. Across public simulation suites and real-robot deployments, direct action decoding (Fast mode) matches imagine-then-act (IDM) inference from the same checkpoint while running in 60 ms per 16-step action chunk on a single RTX 5090 (7.6x faster than IDM) and supporting pause-free real-time chunking. Performance scales consistently with pretraining data, with human ego video driving the largest gains in out-of-distribution generalization: G0.7 achieves a 70.8 mean score across five simulation benchmark suites, 48% and 54% zero-shot pick-and-place success on Galaxea R1 Pro and R1 Lite, 96.7% in-distribution and 93.3% out-of-distribution success on video-conditioned in-context learning tasks, and 86.9% mean task progress across seven real-world post-training tasks including multi-minute box folding, drink preparation, and product bagging. Project page: https://www.galaxea-ai.com/model-g07.html",
+      "theme": "Robotics & embodied AI",
+      "emoji": "🦾",
+      "scores": {
+        "novelty": 4,
+        "rigor": 5,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.75,
+      "card": {
+        "in_short": "G0.7 is a robot world action model that scales up context history and pretraining data to achieve fast, high-performance physical manipulation without slow video generation at deployment.",
+        "picture_it": "Like an experienced chef who anticipates every step of a recipe minutes in advance, moving smoothly without having to pause and visualize the whole dish.",
+        "key_term": "World action model (WAM): an AI that combines video prediction of future environments with direct action generation to control physical robots.",
+        "why_it_matters": "Robotics companies can deploy more capable, responsive general-purpose robots that handle complex multi-minute tasks smoothly in real time.",
+        "future_signal": "Combining vast human video datasets with robotic teleoperation data is becoming a dominant recipe for general robot capabilities.",
+        "ask": "How does G0.7 maintain real-time inference speeds while processing up to five minutes of historical context?"
+      },
+      "date": "2026-11-26"
+    }
+  ]
+}
