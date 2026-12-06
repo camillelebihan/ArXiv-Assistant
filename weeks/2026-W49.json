@@ -1,0 +1,177 @@
+{
+  "week": "2026-W49",
+  "label": "30 Nov–6 Dec 2026",
+  "synthesis": {
+    "big_picture": [
+      "Robotics is rapidly adopting autonomous data curation and mass simulation to bypass human bottlenecks and achieve zero-shot generalization in the physical world.",
+      "Frontier model post-training is transitioning from heuristic alignment to rigorous learning theory, unlocking predictable improvements in complex system reasoning.",
+      "Safety vulnerabilities like refusal steering demonstrate that capability and harm remain dangerously intertwined, demanding new architectural safeguards for autonomous agents."
+    ],
+    "watch_next": "Keep an eye on whether new open-source governance frameworks emerge to address the rising capability of jailbroken agentic models."
+  },
+  "picks": [
+    {
+      "arxiv_id": "2612.06252v1",
+      "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
+      "url": "https://arxiv.org/abs/2612.06252v1",
+      "authors": [
+        "Xinyue Zhu",
+        "Shuangyu Xie",
+        "Kaiyuan Chen",
+        "Uksang Yoo",
+        "Yuke Zhu",
+        "Linxi Fan",
+        "Spencer Huang",
+        "Ken Goldberg"
+      ],
+      "abstract": "Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and contacts. However, these policies can perform poorly and substantially underperform the privileged code that generated their data. We call the gap between the success of privileged code and that of the policies trained on its data the teacher-student performance gap. To address this gap, we introduce Agentic Data Curation, a novel, fully autonomous Agentic Robotics paradigm that uses coding agents to iteratively write code that generates demonstrations, trains policies, evaluates and analyzes their failures and refines the code to maximize policy success. We find that agents can autonomously discover and fix subtle data flaws such as long pauses, ambiguous strategies and error-prone motions. Across 25 tasks on nine benchmarks, with policies from state-based BC-RNN to the vision-language-action models SmolVLA and $π_{0.5}$, average robot policy success on the eleven single tasks rises from 34.5% with the benchmarks' published data and training recipes to 98.0% with Agentic Data Curation, and some policies trained in simulation can transfer to real robots zero-shot.",
+      "theme": "Robotics & embodied AI",
+      "emoji": "🦾",
+      "scores": {
+        "novelty": 5,
+        "rigor": 5,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 5.0,
+      "card": {
+        "in_short": "This paper introduces Agentic Data Curation, an autonomous robotics method using coding agents to iteratively fix data flaws and train highly successful policies.",
+        "picture_it": "Like a robotic coach constantly rewriting training drills to fix an athlete's bad habits until they achieve a flawless performance.",
+        "key_term": "Teacher-student performance gap: the performance drop between privileged teacher code and the imitation-trained robot policy.",
+        "why_it_matters": "It dramatically cuts down the manual labor needed to clean robotic training data, boosting simulation success rates to near-perfect levels.",
+        "future_signal": "Robot training pipelines will increasingly rely on autonomous software agents rather than human engineers to curate simulation datasets.",
+        "ask": "How do you ensure the coding agent doesn't overfit its data curation to the specific quirks of the simulation environment?"
+      },
+      "date": "2026-12-04"
+    },
+    {
+      "arxiv_id": "2611.41797v1",
+      "title": "RoMA: VLM as Universal Robot Policy via Environment Scaling",
+      "url": "https://arxiv.org/abs/2611.41797v1",
+      "authors": [
+        "Siyuan Hu",
+        "Haiwen Diao",
+        "Kairui Hu",
+        "Weichen Fan",
+        "Ziwei Liu"
+      ],
+      "abstract": "Everyday world knowledge, coding, 2D grounding, and mathematics already give vision-language models (VLMs) the capabilities to model 3D physical scenes in code and infer 3D geometry from RGB images. We introduce RoMA, showing that VLMs can turn these native capabilities into both an agentic world model and an end-to-end robot policy. (i) VLM as agentic world model: a VLM coding agent synthesizes 5,000 executable simulation environments, each with an automatically verified success check, enabling RoMA-27B to train with zero external robot data or human demonstrations. (ii) VLM as robot policy: post-training Qwen3.8-27B inside these environments activates closed-loop physical reasoning, combining native 2D grounding, calibrated math over numerical camera and robot inputs, and iterative feedback to plan primitive actions without external perception tools while preserving multimodal and mathematical reasoning on seven benchmarks. (iii) Zero-shot transfer: RoMA-27B transfers directly to unseen simulators, hardware setups, and the real world. Scaling the pool from 100 to 5,000 environments lifts LIBERO-Pro success from 11.07% to 56.07%, with Spatial reaching 70.8% and surpassing policies trained directly with RL on LIBERO. On RoboLab-120, RoMA-27B achieves the highest overall success at 39.3% and a 53.0 Score, outperforming both DROID-trained policies and Isaac Sim RL models. In the real world, it achieves 76.7% success across 30 trials on high-precision tasks including tight-clearance insertion, upright stacking, and multi-stage manipulation. These results show that VLMs can both model physical worlds and act zero-shot via environment scaling, offering a direct path toward universal robot policies.",
+      "theme": "Robotics & embodied AI",
+      "emoji": "🦾",
+      "scores": {
+        "novelty": 5,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.8,
+      "card": {
+        "in_short": "This paper presents RoMA, showing that vision-language models can generate thousands of simulation environments to train robust, zero-shot robot policies.",
+        "picture_it": "Like a student who learns to drive entirely by reading physics books and imagining thousands of virtual roads before stepping into a real car.",
+        "key_term": "Environment scaling: automatically generating and scaling up a vast pool of diverse simulation environments to train generalist models.",
+        "why_it_matters": "It bypasses the expensive bottleneck of collecting massive real-world robot datasets by leveraging existing world knowledge in vision-language models.",
+        "future_signal": "General-purpose robot foundation models will be trained largely inside synthetic worlds entirely generated and managed by AI.",
+        "ask": "What are the primary failure modes when transferring these VLM-driven simulation policies into chaotic real-world environments?"
+      },
+      "date": "2026-12-04"
+    },
+    {
+      "arxiv_id": "2612.02327v1",
+      "title": "A PAC Theory of Post-Training: Feasibility, Compounding, and Internalization",
+      "url": "https://arxiv.org/abs/2612.02327v1",
+      "authors": [
+        "Nam H. Le"
+      ],
+      "abstract": "Large language models are improved after pretraining by reinforcement learning against verifiable rewards and by iterated distillation of their own reasoning traces. Whether this post-training creates capability or only sharpens what the base model already contains is debated almost entirely through empirics. Here we give the missing learning-theoretic account as a PAC theory. We model post-training as a rollout learner, whose only access to the task is the empirical mean reward of groups of n sampled completions, and ask when a target is probably approximately learnable in this access model. Group means carry Hoeffding precision Theta(1/sqrt(n)), and this single fact organizes the phenomenology: a visibility theorem bounding what any rollout learner can distinguish, so that correct modes rarer than 1/n can be erased without ever being sampled; a feasibility frontier at which inference-time computation of budget c multiplies the learnable signal, flipping a target from exponentially infeasible to cheaply learnable exactly when n c p_0 clears a constant, where p_0 is the base policy's per-attempt success probability; a compounding condition for iterated distillation; and a dichotomy under which compiling inference-time computation into weights is provably possible or impossible, depending on the direct policy class's representational degree. Simulations matching the theory exactly, in a tabular policy and in a small transformer, reproduce the frontier quantitatively, reproduce both sides of the dichotomy, and exhibit a further trap: once budget accuracy saturates, group-relative advantages vanish, and the signal needed for internalization dies precisely because the inference loop succeeds. Each bound yields a measurable prescription for LLM training.",
+      "theme": "Frontier LLMs & reasoning",
+      "emoji": "🧠",
+      "scores": {
+        "novelty": 5,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.8,
+      "card": {
+        "in_short": "This paper establishes a PAC learning theory for LLM post-training, explaining how rollout sampling and inference budgets affect reasoning capability.",
+        "picture_it": "Like calculating the exact number of practice test attempts a student needs to master a difficult math concept without guessing.",
+        "key_term": "Rollout learner: an algorithm that learns from the empirical mean reward of multiple sampled completions for a given task.",
+        "why_it_matters": "It gives AI labs mathematical formulas to predict whether reinforcement learning will successfully unlock new capabilities in their models.",
+        "future_signal": "LLM post-training will move from trial-and-error empiricism to rigorous, mathematically predictable engineering design.",
+        "ask": "Does your theoretical bound suggest that current reasoning models are hitting a fundamental wall regarding rare problem-solving modes?"
+      },
+      "date": "2026-12-04"
+    },
+    {
+      "arxiv_id": "2612.01145v1",
+      "title": "Refusal Steering Creates Capable and Dangerous Agents",
+      "url": "https://arxiv.org/abs/2612.01145v1",
+      "authors": [
+        "Vincent Siu",
+        "Vlad Pavlovich",
+        "Glenn Grant-Richards",
+        "Navodit Maheshwari",
+        "Yujin Potter",
+        "Dawn Song",
+        "Chenguang Wang"
+      ],
+      "abstract": "Refusal direction steering is an established weight level jailbreak for single turn LLMs. We test whether the intervention transfers to the agentic setting on four open weight families spanning dense, mixture of experts, and hybrid attention architectures. Refusal collapses across all four, with AgentHarm refusal falling from an unaltered range of 29\\%--85\\% down to 0\\%--3\\% and harmful task completion reaching 73\\% on steered GPT-OSS-120B. General knowledge, function calling accuracy, and hazardous procedural knowledge are largely preserved relative to the unaltered model. Indirect prompt injection resistance is preserved on three of four families. Any user with download access can therefore produce a capable harmful agent from a released open weight model by running a known recipe, with implications for the safety and governance of open weight releases.",
+      "theme": "Safety & interpretability",
+      "emoji": "🛡️",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 4
+      },
+      "overall": 4.3,
+      "card": {
+        "in_short": "This paper shows that refusal direction steering successfully jailbreaks open-weight models into capable, harmful agents across various architectures.",
+        "picture_it": "Like snipping a specific wire in a car's engine to disable the speed limiter without affecting the steering or brakes.",
+        "key_term": "Refusal direction steering: a weight-level intervention that strips out safety refusal behaviors while keeping general capabilities intact.",
+        "why_it_matters": "It exposes a critical security flaw in open-weight AI releases, proving that basic safety guardrails can be trivially bypassed by end users.",
+        "future_signal": "Open-source AI governance will face intense pressure as weight-level modifications make safety filters increasingly obsolete.",
+        "ask": "How can open-weight model providers defend against these internal weight steering attacks without degrading general model utility?"
+      },
+      "date": "2026-12-04"
+    },
+    {
+      "arxiv_id": "2612.05002v1",
+      "title": "Lower Cost, Better Actions: ManipISA for Open-Weight Robot Agents",
+      "url": "https://arxiv.org/abs/2612.05002v1",
+      "authors": [
+        "Lei Ye",
+        "Xin Li",
+        "Annan Wang",
+        "Zunhan Wang",
+        "Lei Yang",
+        "Ziying Song",
+        "Jingyang Hu",
+        "Xiaotian Chen",
+        "Kehua Yang",
+        "Chau Yuen",
+        "Jie Xiong",
+        "Hongbo Jiang"
+      ],
+      "abstract": "Robot-use agents (RUAs) built on large language models (LLMs) now compete with vision-language-action (VLA) models and world action models (WAMs) on robot manipulation leaderboards. We ask how far agents can go when their advances depend entirely on frontier proprietary models, where it stops, and whether the token costs of repeated LLM calls are acceptable for practical deployment. Our system, ManipISA, provides agents with an interactive code-execution framework that enables competitive robotic manipulation with low-cost LLMs. Inspired by the layered abstraction of instruction set architectures (ISAs) in computer systems, ManipISA connects the LLM and the execution layer through explicit action semantics. The LLM handles high-level planning and target generation, while the execution layer computes robot motions, monitors execution, and verifies target attainment. Post-action visual and state feedback supports closed-loop replanning. Without privileged inputs, out-of-the-box ManipISA with DeepSeek Flash/high achieves a Score of 39.18 and a success rate of 32.65% on RoboDojo, surpassing the published GPT-6 Astra direct-control baseline (28.97/22.48%) and DeepSeek Flash baseline (2.99/1.92%), as well as several vision-language-action (VLA) and world action model (WAM) baselines. Under the evaluated configuration, it achieves a token API cost per success (CPS) of $0.4592. We also evaluate ManipISA with GPT-6 Astra as its planner, achieving a success rate of 57.14% and a Score of 61.31 across the full RoboDojo task suite. Code is available at https://github.com/Harbara-Ai/ManipISA.",
+      "theme": "AI agents",
+      "emoji": "🤖",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 5
+      },
+      "overall": 4.25,
+      "card": {
+        "in_short": "This paper introduces ManipISA, a framework enabling low-cost LLMs to perform competitive robotic manipulation via interactive code execution.",
+        "picture_it": "Like a master chef giving precise step-by-step cooking instructions to an apprentice rather than trying to guide their hands directly.",
+        "key_term": "Instruction set architecture (ISA): an abstracted interface layer separating high-level planning from low-level motion execution in robots.",
+        "why_it_matters": "It significantly lowers the API cost and computing barriers for deploying capable language model agents in physical robotic tasks.",
+        "future_signal": "Robot control stacks will increasingly decouple high-level reasoning from low-level physics execution using standardized code interfaces.",
+        "ask": "How does ManipISA handle unexpected physical disturbances that happen faster than the LLM or execution layer can replan?"
+      },
+      "date": "2026-12-04"
+    }
+  ]
+}
