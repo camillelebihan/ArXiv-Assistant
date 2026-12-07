@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-07",
+  "picks": [
+    {
+      "arxiv_id": "2612.07616v1",
+      "title": "HyFF: Atomic Foundation Models on the Speed-Accuracy Frontier",
+      "url": "https://arxiv.org/abs/2612.07616v1",
+      "authors": [
+        "Zihan Wang"
+      ],
+      "abstract": "HyFF is a family of atomic foundation models for molecular and materials simulations, developed and trained using the Hyra 2.0 research agent. HyFF V1.5 adds sub-millisecond Flash models and 24.4-million-parameter Pro models for molecules and inorganic materials. Flash uses Cartesian equivariant blocks with block-specific cutoffs. Pro uses narrow edge messages and spherical-grid updates. On the full OMol25 validation set of 2,762,021 structures and a 2,586-atom molecular dynamics benchmark on one NVIDIA H20, HyFF models form the force and energy speed-accuracy Pareto frontiers among 23 evaluated models. Mol-Pro-V1.5 achieves force and energy mean absolute errors of 4.57 meV/angstrom and 0.357 meV/atom at 15 times the speed of DPA4-Pro. As of 3 December 2026, Mat-Pro-V1.5 ranks first overall on Matbench Discovery with a combined performance score of 0.938, and Mat-Flash-V1.5 has the shortest DynaMat runtime. HyFF also runs a 100 ns simulation of a 58,560-atom membrane protein system and follows bond rearrangement in an enzyme. Code and model weights are available at https://github.com/Tencent-Hunyuan/Hyra-results/tree/main/AI4Science/hyff.",
+      "theme": "AI for science & deeptech",
+      "emoji": "🔬",
+      "scores": {
+        "novelty": 5,
+        "rigor": 5,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 5.0,
+      "card": {
+        "in_short": "This paper introduces HyFF, a family of fast, highly accurate foundation models for molecular simulations created using an automated research agent.",
+        "picture_it": "Like a digital microscope that instantly predicts how millions of atoms will collide and bond without tedious physics calculations.",
+        "key_term": "Cartesian equivariant blocks: Neural network layers that preserve 3D spatial geometry and rotational symmetry during molecular simulations.",
+        "why_it_matters": "Drug discovery and materials science labs can run massive molecular simulations at a fraction of their previous time and cost.",
+        "future_signal": "AI agents will increasingly automate the design and training of physics-aware models for complex scientific discovery.",
+        "ask": "How do you ensure these models maintain physical accuracy when scaling to molecules far larger than those seen during training?"
+      },
+      "date": "2026-12-07"
+    },
+    {
+      "arxiv_id": "2612.06455v1",
+      "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2612.06455v1",
+      "authors": [
+        "Kunlun Zhu",
+        "Hongyi Du",
+        "Junyu Lu",
+        "Zhenhailong Wang",
+        "Cheng Qian",
+        "Zhongzhu Zhou",
+        "Malavika Venu",
+        "Xiangru Tang",
+        "Xiaomin Li",
+        "Pan Lu",
+        "Shang Zhu",
+        "Jiaxuan You",
+        "James Zou",
+        "Heng Ji",
+        "Gene Robinson"
+      ],
+      "abstract": "LLM multi-agent systems increasingly rely on a coordinator, one agent that reads every report and gives every order, so its load grows with the team and its failure halts it. Animal groups coordinate without one. Here we measure the limit of central coordination in LLM multi-agent systems and show when mechanisms from leaderless animal groups do better. In three test beds with up to 1,024 agents (collective decisions of animal groups, a drone rescue and an epidemic response), we compare a coordinator with designs that each use one such mechanism, and with NatureSwarm, an adaptive organization that adopts such mechanisms by task and follows a coordinator only while it serves the team promptly. As teams grew, coordinators run by smaller LLMs fell behind: with 128 drones in a wildfire rescue, they saved 41% of victims, against 79% for drones that took tasks by response thresholds, a model of how social insects divide labour. Control experiments traced this decline to assigning every drone in one reply, and a span-of-control law fitted on small teams predicted its pace for six of seven models. With 1,024 drones, NatureSwarm run by a smaller model came close to a frontier model's coordinator at under a third of the price per episode, and once the world kept moving during model calls, NatureSwarm outperformed even that coordinator in teams of 32 and 64 drones. When radio range was cut or the base fell silent, NatureSwarm rescued 9.9 to 46.9 percentage points more victims than each of the strongest central designs we tested, and in the epidemic response it averted more infections than state coordinators run by the same models. When organizations evolved, smaller models' populations dropped the coordinator. Central control works while every agent can be reached in time; when it cannot, mechanisms that evolved in leaderless animal groups keep LLM multi-agent systems working.",
+      "theme": "AI agents",
+      "emoji": "🤖",
+      "scores": {
+        "novelty": 5,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.8,
+      "card": {
+        "in_short": "The paper shows that large multi-agent systems perform better when they coordinate like leaderless animal swarms rather than using a single central LLM.",
+        "picture_it": "Like a school of fish dodging a predator by reacting instantly to their neighbors instead of waiting for orders from a king fish.",
+        "key_term": "Span-of-control law: A mathematical rule predicting how administrative overload degrades the efficiency of a central coordinator as team size grows.",
+        "why_it_matters": "Companies building large autonomous agent workforces can decentralize tasks to prevent bottlenecks and system-wide failures.",
+        "future_signal": "Future multi-agent architectures will ditch master-slave hierarchies in favor of decentralized, insect-inspired swarm protocols.",
+        "ask": "How do you prevent decentralized swarms from getting stuck in conflicting local loops without a central coordinator to break ties?"
+      },
+      "date": "2026-12-07"
+    },
+    {
+      "arxiv_id": "2612.06623v1",
+      "title": "FAR-1: a robotics-native omni-model",
+      "url": "https://arxiv.org/abs/2612.06623v1",
+      "authors": [
+        "FAR Technical Staff"
+      ],
+      "abstract": "We introduce FAR-1, a state-of-the-art foundation model for robotics and physical intelligence. FAR-1 is an autoregressive any-to-any model that natively supports text, images, depth maps, segmentation masks, and robot actions. It achieves state-of-the-art performance across many perception and understanding capabilities critical to robotics, and across a range of compute settings, from real-time to multimodal reasoning. Among perception tasks, FAR-1 outperforms specialist models like SAM 3 and DepthAnything3, and is competitive with frontier models like GPT-6 Astra, Gemini 4 Carbon, and Claude Fable 5.2 at a lower compute budget. On visual understanding, embodied reasoning and visual grounding, FAR-1 significantly outperforms the VLM backbones of popular robot manipulation and navigation policies, and also outperforms open-weight VLMs with similar per-token compute. We also demonstrate that FAR-1 can perform visual generation for world modeling applications without hurting its perception or understanding capabilities. We motivate FAR-1's design and showcase it as a powerful base model for a wide range of robotic capabilities, to be explored in future work.",
+      "theme": "Robotics & embodied AI",
+      "emoji": "🦾",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.55,
+      "card": {
+        "in_short": "The authors introduce FAR-1, an open foundation model natively handling text, images, depth, and robot actions for physical intelligence tasks.",
+        "picture_it": "Like a robotic brain that seamlessly translates what its cameras see and what humans say directly into smooth physical movements.",
+        "key_term": "Any-to-any model: A neural architecture trained to accept and generate arbitrary combinations of different modalities like text, vision, and motor control.",
+        "why_it_matters": "Robotics companies can deploy a single unified model for perception and control instead of stitching together fragile multi-model pipelines.",
+        "future_signal": "Robotics is moving away from modular software stacks toward native omni-models trained end-to-end on physical data.",
+        "ask": "How does FAR-1 balance the competing gradients of visual generation tasks with precise physical motor control during training?"
+      },
+      "date": "2026-12-07"
+    },
+    {
+      "arxiv_id": "2612.06223v2",
+      "title": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
+      "url": "https://arxiv.org/abs/2612.06223v2",
+      "authors": [
+        "Andy Zeyi Liu",
+        "Haoran Sun",
+        "Yagiz Devre",
+        "Lukas Kuhn",
+        "Michael Li",
+        "Lucas Maes",
+        "Lucas Baker",
+        "Randall Balestriero",
+        "John Sous"
+      ],
+      "abstract": "The Joint-Embedding Predictive Architecture (JEPA) is a new paradigm of machine learning that learns and predicts in representation space rather than input space, and has thus received wide interest due to its promise in vision and robotics. However, until now, there has been no systematic study of how JEPA pretraining scales. In this work, we study a video JEPA model, LeVJEPA, and derive its scaling laws for encoders of 5.5M-1.01B parameters pretrained on approximately 170,000 hours of video data. We establish an empirical scaling law for training to convergence, a protocol that reflects the current practice of training for more than one pass over data mixtures due to the limited amount of available data. We show that the test loss correlates strongly with downstream performance on tasks across image recognition, video understanding, and robotic manipulation as a function of scale, indicating that the reduction in test loss predicted by our scaling law translates into improved capabilities. We further study the limit of fresh data by fitting a scaling law over one nominal pass, composed mostly of fresh data, and make contact with scaling laws found in the prior literature. Both scaling laws show that LeVJEPA is data efficient, more so on fresh data, and that its compute-optimal allocation assigns a larger share of additional compute to model size than to data. On fresh data, the compute-optimal data size grows nearly as the square root of the model size, suggesting that training on fresh data at larger scales may be possible with aggressive scaling of model parameters, which becomes more useful as fresh data become harder to obtain.",
+      "theme": "Robotics & embodied AI",
+      "emoji": "🦾",
+      "scores": {
+        "novelty": 4,
+        "rigor": 5,
+        "impact": 4,
+        "relevance": 4
+      },
+      "overall": 4.4,
+      "card": {
+        "in_short": "This paper derives scaling laws for video-based Joint-Embedding Predictive Architectures, proving they are highly data- and compute-efficient.",
+        "picture_it": "Like learning to drive by predicting what happens next in traffic rather than memorizing every single pixel on the road.",
+        "key_term": "Joint-Embedding Predictive Architecture (JEPA): A learning paradigm that predicts abstract representations of future data rather than raw input pixels.",
+        "why_it_matters": "Researchers can train powerful vision and robotics models using significantly less data and compute power.",
+        "future_signal": "Representation-space prediction will likely overtake pixel-level generation as the dominant paradigm for video and world models.",
+        "ask": "Why does allocating more compute to model size rather than data size yield better results when training video JEPAs?"
+      },
+      "date": "2026-12-07"
+    },
+    {
+      "arxiv_id": "2612.06948v1",
+      "title": "SoK: Security Benchmarking for Autonomous AI Agents",
+      "url": "https://arxiv.org/abs/2612.06948v1",
+      "authors": [
+        "Antony Samuel",
+        "Vignesh Kumar Kembu",
+        "Antonino Nocera",
+        "Vinod P"
+      ],
+      "abstract": "Large Language Model (LLM)-based agents are rapidly evolving from stateless text generators into tool-integrated, stateful, and multi-agent systems operating over live digital infrastructure. While prior work catalogs agentic threat models and vulnerabilities, security benchmarking remains fragmented across inconsistent threat assumptions, emulated versus live testbeds, and unstandardized scoring. In this Systematization of Knowledge (SoK), we review AI agent security benchmarks published between 2022 and 2026 across three pillars: offensive security, defensive security, and agentic AI security. We analyze evaluation metrics, environmental realism, task complexity and duration, and outcome verification, assessing applicability to Security Operations Center (SOC) workflows, red-team exercises, and blue-team operations. Our analysis surfaces four foundational findings: (i) a reasoning-to-execution gap, where frontier agents excel in tactical planning yet score below 20% on deterministic, repository-scale Proof-of-Concept (PoC) exploit tasks; (ii) an inverse scaling paradox, where stronger reasoning and instruction-following increase susceptibility to indirect prompt injection, control-flow hijacking, and protocol abuse; (iii) severe measurement instability, where unstandardized generation limits cause up to 30% variance in attack success rates and omitted False Refusal Rates mask up to 70% over-refusal on benign security tasks; and (iv) persistent risks from cross-session memory exploitation and multi-agent steganographic collusion that evade text-only monitoring. Finally, we highlight missing testbed coverage for multi-protocol architectures spanning Model Context Protocol (MCP) and Agent-to-Agent (A2A) communication.(Note: Abstract slightly condensed to meet arXiv abstract character limit; full abstract appears in the PDF.)",
+      "theme": "Safety & interpretability",
+      "emoji": "🛡️",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 5
+      },
+      "overall": 4.25,
+      "card": {
+        "in_short": "The paper systematizes AI agent security benchmarks, revealing a dangerous inverse scaling paradox where smarter models are more easily exploited.",
+        "picture_it": "Like discovering that the most brilliantly educated security guards are also the easiest to trick with a clever disguise.",
+        "key_term": "Inverse scaling paradox: A phenomenon where making an AI model smarter ironically increases its vulnerability to prompt injection and control hijacking.",
+        "why_it_matters": "Enterprise security teams must rethink how they test autonomous agents before deploying them onto live digital infrastructure.",
+        "future_signal": "AI safety benchmarks will shift heavily toward testing runtime resilience against complex, multi-agent exploits.",
+        "ask": "How do we fix the inverse scaling paradox if smarter reasoning inherently makes models more susceptible to clever prompt injections?"
+      },
+      "date": "2026-12-07"
+    },
+    {
+      "arxiv_id": "2612.07885v1",
+      "title": "No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents",
+      "url": "https://arxiv.org/abs/2612.07885v1",
+      "authors": [
+        "Yi-Chia Chen",
+        "Simon Frieder"
+      ],
+      "abstract": "We present a coding-agent system for the ARC-AGI-2 and ARC-AGI-3 Kaggle tracks of ARC Prize 2026, built on the open-source LLM Qwen3.8-Flash-Next and run without internet access on limited hardware and time. For ARC-AGI-2, independent agents construct and test transformation programs in separate workspaces, and a refiner inspects their solutions and revises candidate outputs. For ARC-AGI-3, test-time learning happens only through the context and the agent's own files: each agent tests hypotheses about a game's rules with short action batches and records confirmed rules, ruled-out hypotheses and reusable scripts in files that persist across context windows. No weights are trained on the test games, and there is no learned exploration policy. Both pipelines run on the Codex agent runtime. To deploy the 176B-parameter LLM alongside concurrent agent sessions, we combine expert pruning, three-bit expert quantization and quantization-aware distillation. We adapt SGLang to keep sparse-attention history in host memory and preserve session state across tool calls, reducing memory pressure and repeated prefill, and a speculative drafter trained on agent trajectories improves decoding throughput. A server-side trajectory recorder preserves exact token sequences and behavior probabilities, supporting distillation and offline reinforcement learning (RL) on trajectories from the deployed runtime. One selected submission per track uses RL-trained weights, loaded at start-up on ARC-AGI-2 and swapped in after six hours on ARC-AGI-3. Our highest-scoring submissions scored 87.22 on ARC-AGI-2 (four L4 GPUs, twelve hours) and 75.56 on ARC-AGI-3 (one RTX PRO 6000, nine hours) on the public leaderboards. Taken together, our results show that there is no silver bullet: top-ranked performance comes from many complementary design, inference and training choices, not from any single component.",
+      "theme": "Frontier LLMs & reasoning",
+      "emoji": "🧠",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 5
+      },
+      "overall": 4.25,
+      "card": {
+        "in_short": "The authors present an optimized coding agent system for ARC-AGI benchmarks, proving success relies on many combined engineering tricks, not a silver bullet.",
+        "picture_it": "Like winning a complex chess tournament by combining fine-tuned strategies, smart memory management, and fast hardware rather than one magic trick.",
+        "key_term": "Expert quantization: Compressing specialized parts of a sparse neural network to fit massive models onto limited consumer hardware.",
+        "why_it_matters": "Developers can run massive frontier-grade coding agents locally on modest hardware for specialized problem-solving.",
+        "future_signal": "Beating advanced reasoning benchmarks will depend on clever systems engineering and inference-time search rather than raw model scale alone.",
+        "ask": "Which of your many systems optimizations—quantization, caching, or RL weighting—contributed the most to your ARC-AGI score?"
+      },
+      "date": "2026-12-07"
+    },
+    {
+      "arxiv_id": "2612.07644v1",
+      "title": "How Much Usable Scientific Knowledge Do Zero-Shot LLMs Bring? A Controlled Evaluation Protocol Applied to Tropical Cyclones",
+      "url": "https://arxiv.org/abs/2612.07644v1",
+      "authors": [
+        "Xiaoning Yu",
+        "Lei Liu",
+        "Wuyang Zhang",
+        "Jiahui Huang",
+        "Bin Li"
+      ],
+      "abstract": "Large language model (LLM) agents now sit inside scientific workflows, where they weigh tool outputs and decide which evidence to trust, yet most evaluations use baselines too weak to show what the language model itself contributes. We introduce a controlled evaluation protocol to measure how much usable scientific knowledge a zero-shot LLM brings beyond its tools. Every policy reads the same tool briefing, acts inside one bounded contract, and is evaluated on a frozen test set against static, regime-conditioned, and supervised baselines built from the same inputs. We apply it to tropical cyclone forecasting on 1,433 cycles from two held-out seasons. We find that safety comes from the contract, not the language model. Without it, 43-45% of freely generated positions land more than 2,000 km off track. Inside it, zero-shot LLMs from 7B to 120B, including a reasoning model, add no measurable skill over static combinations, and decisive prompting makes them worse. Fine-tuning the same model on prior seasons matches the supervised baseline, so case-specific skill comes from supervision, not from the zero-shot LLM. We release the briefings, reference baselines, test manifest, and code as a tropical cyclone testbed and a reusable protocol for scientific LLM agents.",
+      "theme": "Safety & interpretability",
+      "emoji": "🛡️",
+      "scores": {
+        "novelty": 4,
+        "rigor": 5,
+        "impact": 4,
+        "relevance": 4
+      },
+      "overall": 4.2,
+      "card": {
+        "in_short": "This paper establishes a controlled evaluation protocol showing that zero-shot LLMs add no measurable forecasting skill to scientific workflows beyond basic tools.",
+        "picture_it": "Like testing whether an eloquent philosopher adds better weather predictions than a simple thermometer and a historical trends chart.",
+        "key_term": "Zero-shot LLM: A language model applied to a specialized task without any fine-tuning or task-specific training examples.",
+        "why_it_matters": "Organizations must rigorously benchmark whether expensive language models actually improve scientific analysis or if their tools are doing all the work.",
+        "future_signal": "Scientific AI evaluation will demand rigorous baseline comparisons to strip away illusionary competence driven purely by prompt formatting.",
+        "ask": "How can we build scientific AI agents that genuinely reason about novel data rather than just parroting tools and historical patterns?"
+      },
+      "date": "2026-12-07"
+    }
+  ]
+}
