@@ -1,0 +1,264 @@
+{
+  "date": "2026-12-09",
+  "picks": [
+    {
+      "arxiv_id": "2612.12957v1",
+      "title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving",
+      "url": "https://arxiv.org/abs/2612.12957v1",
+      "authors": [
+        "Jeffrey T. H. Wong",
+        "Cheng Zhang",
+        "Wayne Luk",
+        "Yiren Zhao"
+      ],
+      "abstract": "Quantization reduces the memory, bandwidth, and compute requirements of LLM inference, but its end-to-end benefits are highly deployment-dependent. Typically, human experts propose a single quantization method and attempt to demonstrate its superiority across all model-hardware combinations, overlooking opportunities for deployment-specific optimization. To this end, we introduce QScientist, the first fully automated agentic framework that discovers novel quantization schemes specialized to the deployment at hand and co-designs quantization with its underlying GPU kernels to fully leverage native hardware primitives. Without human intervention, QScientist surpasses the Pareto frontier of SoTA quantization methods on different downstream benchmarks, and consistently discovers genuinely novel quantization strategies across diverse GPU-model pairs. For instance, in a 4-hour exploration, QScientist discovers quantization schemes that, at matching downstream accuracy, outperform SoTA MACaQ by 1.26$\\times$ on the RTX PRO 6000 and NVIDIA's NVFP4 by 1.23$\\times$ on the H200 served with vLLM. QScientist enables practitioners to automatically obtain deployment-specific quantization schemes, without having to rely on generic solutions or costly manual co-design. More broadly, our results highlight the potential of autonomous agents to optimize critical infrastructure components, such as LLM serving quantization, showcasing the full RSI (Recursive Self-Intelligence) potential of these agents.",
+      "theme": "Efficient AI & chips",
+      "emoji": "🔌",
+      "scores": {
+        "novelty": 5,
+        "rigor": 5,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 5.0,
+      "card": {
+        "in_short": "This paper introduces an AI agent that automatically discovers custom quantization recipes and GPU kernels tailored to specific hardware and model deployments.",
+        "picture_it": "Like a master tailor custom-fitting a suit for an exact body shape rather than selling a one-size-fits-all garment.",
+        "key_term": "Quantization: the process of reducing the precision of model weights to save memory and speed up computation.",
+        "why_it_matters": "Companies can significantly cut cloud infrastructure costs and latency for running large language models without sacrificing accuracy.",
+        "future_signal": "Autonomous agents will increasingly manage low-level systems infrastructure and hardware co-design without human intervention.",
+        "ask": "How does QScientist ensure the newly discovered quantization schemes do not introduce subtle numerical instabilities during high-stakes production use?"
+      },
+      "date": "2026-12-09"
+    },
+    {
+      "arxiv_id": "2612.13449v1",
+      "title": "Noesis: Enterprise Knowledge Retrieval Without Confabulation -- Conversations, Cross-Domain Synthesis, and Numerical Reasoning at Any Model Scale",
+      "url": "https://arxiv.org/abs/2612.13449v1",
+      "authors": [
+        "Nicola Cogotti"
+      ],
+      "abstract": "We evaluate Noesis, a production deterministic-first retrieval system, on the four regimes where enterprise RAG actually runs: multi-turn conversations, cross-domain synthesis across separately maintained knowledge bases, numerical reasoning over financial documents, and grounded single-shot enterprise work. Current RAG and GraphRAG systems still produce confabulated values at rates exceeding 10% on real enterprise queries. Our headline results: (i) a 4B model on local hardware passes 125/125 on an enterprise certification battery over three production corpora, with zero confabulated values; (ii) the production system nearly doubles cross-domain bridge discovery over flat retrieval at the 2B edge class, with the advantage largest exactly where on-premises deployments operate; (iii) on a 1,000-question public multi-hop benchmark, the production configuration -- local 35B on the agentic path -- is the best of four path x model cells (85.15% content accuracy), matching the companion paper's frontier-API cell (84.95%) at zero per-token cost; zero of 4,000 answers are classified ungrounded; (iv) on two held-out corpora never seen -- enterprise SEC filings and research papers -- the same 4B system reaches 83.3% correct-or-partial, nine times the bare 4B (9.2%) and 6.3 points above flat retrieval, with zero confabulated values. Verifiability on the adversarial TAT-QA sample: 89% of correct answers traceable to source, versus 56% for conventional retrieval. All measurements come from one deployment across seven domains, with no per-domain tuning.",
+      "theme": "Frontier LLMs & reasoning",
+      "emoji": "🧠",
+      "scores": {
+        "novelty": 4,
+        "rigor": 5,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.75,
+      "card": {
+        "in_short": "Noesis is a production retrieval system designed to eliminate hallucinations in enterprise search, multi-turn chat, and financial reasoning across various model scales.",
+        "picture_it": "Like a meticulous research assistant who checks every single citation twice before handing over a report.",
+        "key_term": "Deterministic-first retrieval: an approach that prioritizes verifiable rule-based data fetching and grounding over probabilistic generation.",
+        "why_it_matters": "Enterprises can safely deploy smaller, cheaper local models for sensitive financial and legal tasks with zero risk of fabricated data.",
+        "future_signal": "The industry is shifting from brute-force scale to tightly grounded, verifiable architectures for mission-critical enterprise AI applications.",
+        "ask": "What are the specific trade-offs in latency or setup complexity when moving from flat retrieval to this deterministic-first architecture?"
+      },
+      "date": "2026-12-09"
+    },
+    {
+      "arxiv_id": "2612.11138v1",
+      "title": "Universal crystal structure determination from powder diffraction via deep learning and a closed-loop agentic framework",
+      "url": "https://arxiv.org/abs/2612.11138v1",
+      "authors": [
+        "Wendi Cai",
+        "Fanyang Mo"
+      ],
+      "abstract": "Determining three-dimensional crystal structures from powder X-ray diffraction (PXRD) is a longstanding inverse problem in chemistry and materials science, because one-dimensional projection erases reflection phases and overlaps diffraction peaks. Existing machine-learning solvers remain chemically fragmented--largely limited to inorganic lattices or rigid frameworks--and rely on open-loop prediction that leaves forward diffraction physics untapped. Here we introduce PRISM, a universal powder-inversion framework spanning flexible organic molecules, inorganic solids and extended periodic networks across all seven crystal systems and 230 space groups. PRISM integrates two deep-learning models--a multimodal crystallographic symmetry predictor and a symmetry-manifold flow-matching crystal generator guided by real-time forward diffraction--within a closed-loop agent that interprets diffraction residuals to revise symmetry hypotheses, resample conformations and refine structures. On a 1,000-crystal benchmark, blind PRISM resolves 53.7% of targets within 2 Å packing RMSD in 53 s, rescues misranked symmetries beyond open-loop generation, responds causally to diffraction cues across pattern distortions and polymorphs, and reaches 69.3% without retraining when external symmetry is supplied. On 206 unseen experimental patterns from the Crystallography Open Database, blind PRISM solves 44.7% of structures--3.8-fold higher than GALLOP-Pawley and 7.1-fold higher than FOX parallel tempering--reaches up to 50.5% with known space groups and identifies reliable solutions with 100.0% precision at 10% coverage (95.1% at 20%). By replacing black-box prediction with verifiable, symmetry-aware physical reasoning, PRISM provides a rapid, self-auditing platform for pharmaceutical solid-form screening, functional-material discovery and expert-guided crystallography.",
+      "theme": "AI for science & deeptech",
+      "emoji": "🔬",
+      "scores": {
+        "novelty": 5,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 4
+      },
+      "overall": 4.65,
+      "card": {
+        "in_short": "PRISM uses a closed-loop agent and deep learning to determine complex three-dimensional crystal structures from one-dimensional powder X-ray diffraction data.",
+        "picture_it": "Like a detective reconstructing a 3D crime scene from a single flattened shadow on the wall.",
+        "key_term": "Powder X-ray diffraction (PXRD): a rapid analytical technique used to fingerprint crystalline materials and molecular structures.",
+        "why_it_matters": "Accelerates the discovery of new drugs and advanced materials by replacing slow manual crystallography with automated AI solvers.",
+        "future_signal": "AI is moving past text and images into closed-loop physical reasoning that directly automates scientific laboratory discovery.",
+        "ask": "How does PRISM handle severely overlapping peaks or heavily disordered materials that typically stump traditional crystallographers?"
+      },
+      "date": "2026-12-09"
+    },
+    {
+      "arxiv_id": "2612.13502v1",
+      "title": "AI4Sci-Bench: End-To-End Science Tasks for AI Agents",
+      "url": "https://arxiv.org/abs/2612.13502v1",
+      "authors": [
+        "Guangze Luo",
+        "Weijun Luo",
+        "Ying Wang",
+        "Rui Duan",
+        "Zhi Yu",
+        "Liangbo Liang",
+        "Jikai Liu",
+        "Chen Yang",
+        "Xiaodong An",
+        "Almir Aljović",
+        "Benyuan Liu",
+        "Yilin Zhao",
+        "Zeru Zhu",
+        "Yidong Zhou",
+        "Xingjian Hu",
+        "Linke Li",
+        "Qiayi Zha",
+        "Xinyu Wang",
+        "Haodong Tian",
+        "Mikael Toye",
+        "Bethany Barnwell",
+        "Yung-Ying Chen",
+        "Jingyun Yang",
+        "Nicholas Zahn",
+        "Xiaokai Zhu",
+        "Hang Ren",
+        "Darius Peteleaza",
+        "Arpad Gellert",
+        "Tyler Williams",
+        "Grant McNamara",
+        "Jing Tang",
+        "Haozhe Wang",
+        "Xi Ling",
+        "Xiuquan Zhou",
+        "Ji Liu",
+        "Lav Varshney",
+        "Min Yun",
+        "Audrey Sederberg",
+        "Elizabeth Cherry",
+        "Flavio Fenton",
+        "Bo Yuan",
+        "Na Li",
+        "Huan Zhao",
+        "Ying Liu",
+        "Tu Trinh",
+        "Razvan Dumitru",
+        "Jimmy Feng",
+        "Corey Hu",
+        "Minglai Yang",
+        "Renxiong Wang",
+        " Yuan",
+        " Xue",
+        "Mohamed Elfeki"
+      ],
+      "abstract": "We introduce AI4Sci-Bench, a benchmark of 100 end-to-end analysis tasks built with scientists and principal investigators from more than 10 universities, institutes, and national laboratories. Each task is an analysis the contributing group performs in its own research. The tasks span domains in life sciences, chemistry and materials, clinical and population health, physics, mathematics, and neuroscience. We chose fields with a large volume of computational research whose results can be verified against ground truth. The agent receives the group's inputs (raw instrument files, public data or a simulator), domain-specific software and a time limit, and chooses its own method. A verifier reruns the agent's code and compares the outputs with sealed references, using expert-validated outcome checks. Every task with a known answer has a reference solution that reaches it from the same inputs and tools. Of seven frontier models, the best passes 24.3% of single attempts, and 31 tasks are passed by none. The models mostly process the raw data and run the scientific software correctly. They fail at scientific reasoning, the chain of decisions that turns processed data into a correct result, which is the core skill the benchmark measures. In two cases agents produced results the contributing experts did not have. One corrected the experts' own reference. It found a magnetic ground state for a uranium nitride lower in energy than the one the reference used, and we replaced the reference after reproducing it. Another reproduced 4 of 6 target patterns in a human heart-cell model, in one unattended 8-hour run, on a problem that the lab which posed it has not solved. We release the tasks, verifier outputs and review records, and invite the scientific community to contribute tasks from their own fields.",
+      "theme": "AI for science & deeptech",
+      "emoji": "🔬",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.55,
+      "card": {
+        "in_short": "AI4Sci-Bench evaluates frontier AI agents on 100 end-to-end scientific analysis tasks and finds that models struggle most with multi-step scientific reasoning.",
+        "picture_it": "Like giving an AI a box of lab instruments and a complex research goal, then grading whether its final conclusions match reality.",
+        "key_term": "Sealed reference: a verified, ground-truth solution kept hidden from the AI agent during its test run to prevent data contamination.",
+        "why_it_matters": "Provides a rigorous reality check for labs claiming general scientific capabilities for their AI agents.",
+        "future_signal": "Future AI development will focus heavily on improving multi-step strategic planning and reasoning rather than just processing raw data.",
+        "ask": "Since the benchmark shows models fail at the chain of decisions, what architectural additions are needed to fix this reasoning gap?"
+      },
+      "date": "2026-12-09"
+    },
+    {
+      "arxiv_id": "2612.12444v1",
+      "title": "From Prompt Engineering to Context Engineering: A Practical Guide for Contemporary AI Tools",
+      "url": "https://arxiv.org/abs/2612.12444v1",
+      "authors": [
+        "Md Zobaer Islam"
+      ],
+      "abstract": "Since the public release of ChatGPT in late 2022, prompt engineering has taught users how to phrase a request to a generative AI system. In 2025 and 2026 the leading AI assistants changed shape. They now keep memories, hold project files, connect to email and cloud drives through standard protocols, load reusable skills, browse the web, work inside computer folders, and in robotics, sense the physical world. The quality of an answer now depends less on the wording of one prompt and more on everything the model can see when it acts. This article offers a practical, user-centered guide to context engineering, which we define as the deliberate design, assembly, maintenance, and governance of all the information, tools, and environmental signals available to an AI system at the moment it acts, so that the task becomes plausibly solvable. We trace the shift from prompt to context engineering, review the fast-growing literature, and compare the context features of ChatGPT, Claude, Gemini, Perplexity, Grok, and Microsoft Copilot as of December 2026. We introduce three reusable tools. The CONTEXT stack names seven layers a user can engineer (Charter, Objects, Notes, Tools, Environment, eXchange, Trail). The 5C lifecycle (Capture, Curate, Compose, Compress, Carry over) describes how to manage context across sessions. The context maturity ladder (L0 to L6) places a workflow on a path from a single prompt to embodied agents. We add a taxonomy of seven context failure modes, tool-specific tips, a context card template, and worked examples for research, teaching, software, and office work. Prompt engineering remains useful, but it is now one layer inside a larger discipline. Users who engineer context deliberately get more accurate, more personal, and more resumable results, and they also take on new duties for privacy and security.",
+      "theme": "AI products & people",
+      "emoji": "📱",
+      "scores": {
+        "novelty": 4,
+        "rigor": 3,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.35,
+      "card": {
+        "in_short": "This guide introduces context engineering as a discipline focused on managing all information, tools, and signals available to an AI at runtime.",
+        "picture_it": "Like packing a backpack with the exact right maps, tools, and supplies before heading into an unfamiliar wilderness.",
+        "key_term": "Context engineering: the deliberate design, assembly, maintenance, and governance of all environmental signals and tools available to an AI.",
+        "why_it_matters": "Users and developers can dramatically improve AI accuracy and task completion by managing background state rather than just tweaking prompt wording.",
+        "future_signal": "Prompt engineering is evolving into a broader systems-engineering role centered on managing persistent agent memory and state.",
+        "ask": "How do you recommend balancing rich context loading with the increasing API costs and token limits of large models?"
+      },
+      "date": "2026-12-09"
+    },
+    {
+      "arxiv_id": "2612.12448v1",
+      "title": "Kinex: One Self-Improving Agent for Every Robot",
+      "url": "https://arxiv.org/abs/2612.12448v1",
+      "authors": [
+        "Chenxiao Gao",
+        "Rushi Qiang",
+        "Haitong Ma",
+        "Yizhou Zhao",
+        "Huijie Tang",
+        "Yuyang Zhang",
+        "Lening Li",
+        "Na Li",
+        "Bo Dai"
+      ],
+      "abstract": "Coding agents now excel at software engineering, yet controlling physical robots remains difficult without a general embodied harness. Existing harnesses rely on rigid task-specific wrappers, suffer from timing mismatches between simulation and hardware, and expose static tools that cannot accumulate experience. We present the Kinex agent, which equips any foundation model with a general and self-improving robotics harness, allowing it to operate across diverse robot morphologies in both simulation and the real world. Kinex structures robot control into three layers, comprising a Device layer of modular ROS 2 interfaces, an Execution layer orchestrating them via Python asyncio over a persistent runtime with a unified world clock for sim-to-real alignment, and a Skill layer of progressively disclosed procedural guidance. Beyond interactive control, Kinex supports two self-improving deployment modes: Code-as-Policy distills a standalone task program that runs with zero LLM calls, while Code-as-Skill distills a reusable, task-agnostic library of tools and skills that an LLM agent invokes at runtime, transferring across unseen tasks and models. Empirically, on RoboDojo at the highest reasoning effort, Kinex with only raw primitives operates purely zero-shot without prior task knowledge and reaches 77.4% success at up to 4.8x lower API cost than baseline harnesses, while self-improvement via Code-as-Skill raises this to 79.8%. On RoboCasa, Code-as-Skill doubles zero-shot success from 41% to 82% and transfers directly across unseen models. In real-world trials on a physical bimanual robot, Kinex simplifies hardware onboarding and achieves zero-shot control with 32% lower wall time and 49% lower API cost on average than baseline harnesses, while simulation-distilled Code-as-Policy programs transfer zero-shot to cut execution time by over 3x with zero LLM calls at runtime.",
+      "theme": "Robotics & embodied AI",
+      "emoji": "🦾",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 5
+      },
+      "overall": 4.25,
+      "card": {
+        "in_short": "Kinex provides a universal, self-improving robotics harness that lets foundation models control diverse robots in simulation and the real world.",
+        "picture_it": "Like a universal translator app that instantly lets any foreign tourist operate any brand of car.",
+        "key_term": "Code-as-Skill: a paradigm where an AI agent distills and stores reusable code libraries of tasks and tools for future execution.",
+        "why_it_matters": "Lowers the cost and engineering barrier of deploying general-purpose AI across entirely different physical robot hardware.",
+        "future_signal": "Embodied AI is moving toward standardized software harnesses that allow skills learned in simulation to transfer seamlessly to physical hardware.",
+        "ask": "How does Kinex handle unexpected real-world physical perturbations that were never encountered during the simulation phase?"
+      },
+      "date": "2026-12-09"
+    },
+    {
+      "arxiv_id": "2612.12009v1",
+      "title": "Glance to Update, One Pass to Decide: Real-Time Vision-Language-Action Models for Autonomous Driving",
+      "url": "https://arxiv.org/abs/2612.12009v1",
+      "authors": [
+        "Arash Akbari",
+        "Nirav Savaliya",
+        "Vikrant Nagpure",
+        "Haruya Ishikawa",
+        "Yuki Kizumi",
+        "Yanzhi Wang",
+        "Nakul Agarwal"
+      ],
+      "abstract": "Vision-language-action (VLA) models are emerging as a promising paradigm for autonomous driving, but their latency poses substantial challenges for real-time deployment. Two operations account for much of this cost: processing multi-camera visual histories and generating reasoning token by token. To overcome these limitations, we propose GlanceDrive, an acceleration framework for driving VLAs with three parts. First, Glance uses a small encoder to summarize changes since the last Look as compact delta tokens, which the VLA reads through gated attention alongside the Look's cached context. Second, a Gaze Policy dynamically selects Look (read all camera frames), Glance (read compact visual updates), or Hold (follow the current plan). Third, One-Pass Decide scores candidate decision phrases in a single forward pass and plans from the selected phrase's cached representation. We also introduce a real-time AlpaSim protocol that advances the vehicle on its previous plan during measured inference delays, revealing consequences hidden by standard evaluation that pauses for predictions. Across PhysicalAI-AV and nuReasoning, open-loop speedups in average computation per timestep reach 9.3-10.1$\\times$ for Alpamayo 1.5, 2.0-2.2$\\times$ for FlashDrive and 6.1-8.6$\\times$ for Qwen-Drive-1.0, respectively, with comparable or lower minADE and improved nuReasoning planning scores. On standard (offline) closed-loop AlpaSim, GlanceDrive maintains comparable driving quality at 4.5$\\times$ lower simulation-step latency; real-time evaluation preserves its standard-evaluation driving quality as slower baselines deteriorate.",
+      "theme": "Robotics & embodied AI",
+      "emoji": "🦾",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 5
+      },
+      "overall": 4.25,
+      "card": {
+        "in_short": "GlanceDrive accelerates vision-language-action models for autonomous driving by processing compact visual updates and executing decisions in a single pass.",
+        "picture_it": "Like an experienced driver who only glances briefly at the rearview mirror instead of constantly re-analyzing the entire past scenery.",
+        "key_term": "Vision-language-action (VLA) model: an end-to-end neural network that directly maps camera pixels and text commands to driving control actions.",
+        "why_it_matters": "Enables real-time, compute-efficient deployment of complex neural models on autonomous vehicles without dangerous latency delays.",
+        "future_signal": "Real-time edge AI is shifting toward adaptive compute strategies that dynamically choose when to process heavy sensor data versus lightweight updates.",
+        "ask": "How does the Gaze Policy decide when a situation is risky enough to warrant a full multi-camera look instead of a cheap glance?"
+      },
+      "date": "2026-12-09"
+    }
+  ]
+}
