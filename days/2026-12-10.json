@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-10",
+  "picks": [
+    {
+      "arxiv_id": "2612.14607v1",
+      "title": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
+      "url": "https://arxiv.org/abs/2612.14607v1",
+      "authors": [
+        "Xukun Qin",
+        "Pingrui Zhang",
+        "Haotian Wang",
+        "Xianqiang Gao",
+        "Zhongrui You",
+        "Junli Liu",
+        "Delin Qu",
+        "Jiacheng Bao",
+        "Haoran Yang",
+        "Dong Wang",
+        "Zhigang Wang",
+        "Bin Zhao"
+      ],
+      "abstract": "Training generalist embodied agents requires massive closed-loop interaction across manipulation, legged locomotion, indoor navigation, and 3D flight in one physical world. Yet existing simulators lock physics to heavy graphics pipelines, creating a visual concurrency wall: opening photorealistic cameras collapses single-GPU concurrency to ~1,000 worlds and stalls online training on headless compute clusters. We present SpatialRT, a standalone pure-CUDA rendering engine that completely decouples physics from visual rendering, paired with SpatialWorld, a city-scale interactive world connecting streets and airspace to enterable two-story interiors. SpatialRT compiles static geometry and global illumination in seconds into one shared O(1) GPU scene cache, fusing it in CUDA registers by metric depth with dynamic robots, objects, and peer agents stepped by any physics backend. Compatible with Unreal Engine 5, Isaac Lab, RoboLab, and MuJoCo in two lines of Python, SpatialRT unlocks 65,535 concurrent worlds (64x over workstation peaks) at 1.01M FPS (208x-2,466x over complex-scene simulators) across datacenter and desktop GPUs. SpatialWorld unites 17,288 indoor venues, 50,202 automatic doors, and 2.07M+ graspable objects with Matterport3D, InternScenes, OpenFlyV2, and SpatialWorld-Bench. Across multi-GPU clusters, SpatialRT delivers 342x-1,427x photorealistic simulation acceleration (378x on 48 GPUs; 397.7x on 1.1B OpenFlyV2 VLA rollouts), speeds up online RL and interactive imitation by 41.3x-140.9x, and enables co-resident 6B world-action model post-training on headless 80 GiB GPUs (5.6x render, 3.3x coupled speedup) with zero-shot transfer to live Unreal Engine 5.8.2.See the code and project page: https://github.com/xkqin/SpatialRT",
+      "theme": "Robotics & embodied AI",
+      "emoji": "🦾",
+      "scores": {
+        "novelty": 5,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.8,
+      "card": {
+        "in_short": "SpatialRT is a new pure-CUDA rendering engine that decouples physics from visual rendering, accelerating photorealistic embodied AI simulation by over 200 times.",
+        "picture_it": "Like a high-speed video game engine that strips away the heavy graphics card bottleneck so thousands of robot simulations can run at once.",
+        "key_term": "SpatialRT: A standalone pure-CUDA rendering engine that decouples physics from visual rendering for massive simulation acceleration.",
+        "why_it_matters": "It allows robotics companies to train generalist robots in massive virtual worlds much faster and cheaper than before.",
+        "future_signal": "Simulation is shifting from a slow rendering bottleneck to a massive, parallel data generator for physical AI.",
+        "ask": "How easily does training in SpatialRT transfer to messy, real-world physics without breaking the robot's learned behaviors?"
+      },
+      "date": "2026-12-10"
+    },
+    {
+      "arxiv_id": "2612.10857v1",
+      "title": "Proximal Actor-Critic",
+      "url": "https://arxiv.org/abs/2612.10857v1",
+      "authors": [
+        "Zikang Shan",
+        "Han Zhong",
+        "Xiaoyu Chen",
+        "Hangxing Wei",
+        "Li Zhao",
+        "Liwei Wang"
+      ],
+      "abstract": "Credit assignment drives sample efficiency in reinforcement learning (RL), especially as large language model (LLM) RL shifts toward long-horizon, multi-turn tool use. Although actor-critic methods address credit assignment via a learned value model, critics are largely abandoned in LLM RL because they are difficult to train reliably and rarely justify their cost. We revisit value modeling and identify two root causes of critic failure: a) squared-error regression conflicts with cross-entropy pretraining, failing to leverage pretrained representations, and b) under proximal policy updates, small value drift is buried in large return variance, corrupting the critic online. To address both, we propose Proximal Actor-Critic (PAC), which pairs a pretraining-aligned binary cross-entropy objective with proximal online critic regularization. This regularization reduces in closed form to value-space smoothing, suppressing return noise without letting estimation errors compound. Changing only a few lines of code at zero overhead over PPO, PAC scales critics reliably from 0.6B to 32B, tracks the evolving policy online, and unlocks aggressive bootstrapping. On multi-turn search, PAC accelerates training over GRPO with up to $3.7\\times$ higher sample efficiency and $2.4\\times$ end-to-end wall-clock speedup. Surprisingly, PAC also learns distinct policy behavior, improving accuracy by +3.3 points in-distribution and +7.4 points zero-shot out-of-distribution while generating $3.1\\times$ fewer tokens and 26% fewer tool calls. These gains emerge only when bootstrapping on our pretraining-aligned critic, introducing a favorable bias that we hypothesize stems from pretrained prior regularization against reward misspecification. Our results challenge prevailing skepticism toward value models, unlocking fine-grained credit assignment for efficient and generalizable LLM RL.",
+      "theme": "Frontier LLMs & reasoning",
+      "emoji": "🧠",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 5
+      },
+      "overall": 4.25,
+      "card": {
+        "in_short": "Proximal Actor-Critic fixes broken value models in LLM reinforcement learning by aligning them with pretraining and smoothing online updates.",
+        "picture_it": "Like adding a steady co-pilot to a race car driver so they don't overcorrect when navigating a long, winding track.",
+        "key_term": "Proximal Actor-Critic (PAC): An RL method pairing a pretraining-aligned binary cross-entropy objective with proximal online critic regularization.",
+        "why_it_matters": "It helps AI systems reason and use tools over long horizons with significantly better sample efficiency and lower computational cost.",
+        "future_signal": "Value models are making a comeback in LLM training, proving critical for complex multi-turn reasoning and tool use.",
+        "ask": "Why did previous methods fail so badly at value modeling, and how does your alignment trick permanently solve it?"
+      },
+      "date": "2026-12-10"
+    },
+    {
+      "arxiv_id": "2612.15424v1",
+      "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
+      "url": "https://arxiv.org/abs/2612.15424v1",
+      "authors": [
+        "Yuanhao Ban",
+        "Hengguang Zhou",
+        "Jiaqi Feng",
+        "Xiaohuan Pei",
+        "Justin Cui",
+        "Cho-Jui Hsieh"
+      ],
+      "abstract": "Multimodal models typically require a dedicated encoder and alignment training for each new modality. We introduce OmniSyntax, a training-free framework that represents images, video, audio, 3D scans, and robot scenes as executable programs. A coding agent, the reconstructor, writes and revises each program to reconstruct its input, and we verify the reconstruction by running the program without access to the source. A reasoning agent, the solver, can then read programs from multiple modalities together to answer questions or control a robot. To evaluate how well agents can write and interpret code representing multimodal contexts, we propose OmniRead, which tests reconstructors and solvers across five multimodal tasks. We found that OmniSyntax enables perception without a modality encoder, allowing models to reason over modalities they were never trained on: GPT-6-Astra, which cannot accept audio input, achieves 62% accuracy on a video-audio question answering subtask, comparable to the performance of the native multimodal model Gemini 4 Argon at 64%. OmniSyntax also enhances cross-modal fusion: for GPT-6-Astra, it outperforms the original context by 3.0, 4.0 and 16.7 points on image-table, image-3D and image-robot-state fusion, respectively. Together, these results establish executable code as a unified, universal, inspectable medium for multimodal perception and fusion.",
+      "theme": "Frontier LLMs & reasoning",
+      "emoji": "🧠",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 5
+      },
+      "overall": 4.25,
+      "card": {
+        "in_short": "OmniSyntax turns images, videos, audio, and 3D scans into executable code programs, allowing multimodal AI models to reason across unfamiliar modalities without specialized encoders.",
+        "picture_it": "Like translating foreign languages into a universal programming language so anyone can read and understand them immediately.",
+        "key_term": "OmniSyntax: A training-free framework representing diverse sensory modalities as executable programs for AI reasoning agents.",
+        "why_it_matters": "It frees AI developers from building custom neural encoders for every new sensory input type.",
+        "future_signal": "Code is emerging as a universal, interpretable intermediate medium for unifying all forms of machine perception.",
+        "ask": "How does the reconstructor agent ensure the generated code actually captures the nuances of complex audio or video inputs?"
+      },
+      "date": "2026-12-10"
+    },
+    {
+      "arxiv_id": "2612.14682v1",
+      "title": "Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners",
+      "url": "https://arxiv.org/abs/2612.14682v1",
+      "authors": [
+        "Zirui Li",
+        "Zhiqi Mao",
+        "Kuiyu Chen",
+        "Zhi Hou",
+        "Yangang Ren",
+        "Dongming Wu",
+        "Qihang Huang",
+        "Ziwei Liu",
+        "Chen Lv"
+      ],
+      "abstract": "Vision-language-action (VLA) policies must keep learning after deployment, yet continual fine-tuning erases skills in ways that training signals do not reveal: the loss falls while the robot reaches for the wrong object. Coding agents that rewrite training loops promise to automate continual learning, but what should such an agent look at to decide what a robot must not forget? We formalize agentic embodied continual learning as a sequential decision problem and argue that its success hinges on the agent's observation interface. We present PACE (Prior-guided Agentic Continual Embodied learning), which hands a coding agent three embodied priors as executable tools: the phase structure of manipulation, an ordered chain of counterfactual probes, and paired verification. On a $π_{0.5}$ policy learning four LIBERO-Spatial tasks, an agent limited to training telemetry selects adapter channels no better than random ones, and its weight patches lower the loss without completing a single new-task episode. PACE's probes instead reveal that each old task is forgotten at its own phase and that apparent instruction following can be a spatial habit. A replay rule derived from this diagnosis learns the new task while keeping 53 of 68 old-task episodes that naive fine-tuning forgets.",
+      "theme": "Robotics & embodied AI",
+      "emoji": "🦾",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 4
+      },
+      "overall": 4.2,
+      "card": {
+        "in_short": "PACE helps coding agents manage robot continual learning by using embodied priors and counterfactual probes to prevent catastrophic forgetting.",
+        "picture_it": "Like an experienced instructor watching a student practice a new skill to make sure they don't unlearn what they mastered yesterday.",
+        "key_term": "PACE: Prior-guided Agentic Continual Embodied learning, using phase structures and probes to guide robot adapters.",
+        "why_it_matters": "It lets robots keep learning new tasks in the real world without erasing their previously acquired capabilities.",
+        "future_signal": "Lifelong robotic learning is moving from fragile manual tuning to automated, agent-guided code and data curation.",
+        "ask": "How does PACE decide which specific old-task memories are worth keeping when storage and compute are constrained?"
+      },
+      "date": "2026-12-10"
+    },
+    {
+      "arxiv_id": "2612.13082v2",
+      "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
+      "url": "https://arxiv.org/abs/2612.13082v2",
+      "authors": [
+        "Hongjin Qian",
+        "Jingsong Gao",
+        "Lei Xiong",
+        "Yuyang Hu",
+        "Guanting Dong",
+        "Yutao Zhu",
+        "Zhicheng Dou",
+        "Zheng Liu"
+      ],
+      "abstract": "Rapid advances in reasoning and agentic capabilities are pushing large language models (LLMs) across the frontiers of science, even prompting claims of AI-assisted solutions to Millennium Prize Problems such as Navier-Stokes and the Riemann Hypothesis. Yet in experimental science a sound argument is not enough: answers must be won at the bench from noisy, imperfect instruments under a finite budget, and reported with an error bar that covers the truth. Moving evaluation from reasoning to hands-on experimentation, we introduce OpticsLab, an interactive benchmark testing whether LLM agents can run laboratory experiments. OpticsLab simulates tabletop optics through a fast four-layer forward-physics engine that covers geometric routing, wave propagation, light--matter interaction, and detection, while injecting six classes of real-world imperfections: fabrication tolerances, mount offsets, actuator backlash, thermal drift, detector noise, and irreversible optical damage. Spanning 20 laboratory topics grounded in published experiments, monographs, and metrology standards, the benchmark procedurally instantiates tasks under hidden physical states that serve directly as verifiable ground truth, enabling deterministic grading without an LLM judge. Expert protocols reviewed by optics specialists solve 92-100% of each topic's instances. We further validate the simulator against real laboratory data: calibrated on one measurement, it accurately predicts a second, held-out measurement. Evaluating 18 closed- and open-weight LLMs shows that running laboratory experiments remains far from solved: even the best-performing model we evaluated, Claude Opus-5.5, passes only around half of the tasks under strict calibration and scores zero when assembling complex setups from scratch on our hardest topic, while smaller open-weight models barely succeed at all.",
+      "theme": "AI for science & deeptech",
+      "emoji": "🔬",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 4
+      },
+      "overall": 4.1,
+      "card": {
+        "in_short": "OpticsLab is a physics-based benchmark testing whether LLM agents can successfully design and run real-world optical experiments under imperfect conditions.",
+        "picture_it": "Like a rigorous virtual laboratory exam that grades an AI on whether its optical setup actually works with real-world equipment flaws.",
+        "key_term": "OpticsLab: An interactive benchmark simulating tabletop optics with real-world physical imperfections and verifiable ground truth.",
+        "why_it_matters": "It exposes the gap between theoretical AI reasoning and the messy, error-prone reality of physical science experiments.",
+        "future_signal": "AI benchmarks are shifting from static multiple-choice tests to interactive, multi-step experimental discovery environments.",
+        "ask": "Even the best models struggled with complex setups from scratch—what core reasoning capability are current LLMs missing here?"
+      },
+      "date": "2026-12-10"
+    },
+    {
+      "arxiv_id": "2612.11687v2",
+      "title": "MedNav: Grounding LLM Agents in Executable Guideline Graphs for Surgical Procedure Coding",
+      "url": "https://arxiv.org/abs/2612.11687v2",
+      "authors": [
+        "Amir Aghdam",
+        "Shawn Bonk",
+        "Mahdi Alizadeh"
+      ],
+      "abstract": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interacting billing rules that change every year. We present MedNav, which grounds large language model (LLM) reasoning in an executable knowledge graph compiled from coding guidelines. The LLM acts as an agent that can only navigate the graph through tools, quoting the note for each fact it records; a deterministic executor selects the codes, enforces every encoded rule, and asks the surgeon a targeted question wherever a deciding fact remains unresolved. A clinical workspace shows coders the navigation path as a reviewable reasoning trace and lets surgeons answer questions with one tap; the graph works with any compatible LLM without fine-tuning. On 1,965 real operative notes from Jefferson Health neurosurgery, with four open-weight models served on-premise, MedNav improves micro-F1 over retrieval augmentation by 3.9 to 25.0 points, reaching 74.6, with no NCCI, add-on, or unit-limit violations, and once an oracle answers its questions from the billed codes, its output includes every billed code for up to 71% of notes. MedNav is open source and planned for deployment at Jefferson Health.",
+      "theme": "AI for health & food",
+      "emoji": "🧬",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 4
+      },
+      "overall": 4.0,
+      "card": {
+        "in_short": "MedNav guides LLM agents through executable clinical guideline graphs to accurately code surgical procedures while resolving ambiguities with surgeons.",
+        "picture_it": "Like an interactive medical billing assistant that checks every rulebook rule and taps the surgeon on the shoulder when a detail is missing.",
+        "key_term": "MedNav: A framework grounding LLM reasoning in executable knowledge graphs compiled from surgical billing guidelines.",
+        "why_it_matters": "It eliminates costly billing errors and compliance violations in hospitals by turning unstructured operative notes into verified codes.",
+        "future_signal": "High-stakes medical and legal AI workflows are moving from open-ended chat to strictly constrained, graph-guided tool execution.",
+        "ask": "How does MedNav handle frequent, complex updates to billing regulations without breaking the underlying knowledge graph?"
+      },
+      "date": "2026-12-10"
+    },
+    {
+      "arxiv_id": "2612.15329v1",
+      "title": "Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and Finite-Horizon Play",
+      "url": "https://arxiv.org/abs/2612.15329v1",
+      "authors": [
+        "Martin Bichler",
+        "Philip Hierhager",
+        "Kassian Köck",
+        "Fabian Pieroth"
+      ],
+      "abstract": "Large language model (LLM) agents are entering algorithmic pricing. We study specific LLM deployments, each defined by a model, an objective prompt and a market-history format, in repeated Bertrand duopolies with homogeneous goods, and ask three game-theoretic questions. First, would firms choose them? We estimate a game in which firms choose among twelve pricing algorithms, four deployments and eight tuned standard methods, and compute all its Nash equilibria. Replacing a standard method by Gemini reading period-by-period histories (GR) raises profit significantly only if the replaced method is a rule-based repricer. Yet GR is a best reply to itself, and mutual adoption is the unique equilibrium of the estimated game. Making GR available raises the equilibrium price elevation, the realized share of the monopoly markup, from 0.35-0.39 to 0.88; under resampling, GR is played in some equilibrium in every replicate, while uniqueness holds in 43%. Second, do the agents punish deviations? Forced price cuts from identical logged states reveal a one-period matching response that deters a cut only for discount factors of at least 0.9; agents reading summaries of the same data do not respond. Third, do they unravel? Given full market rules and an announced end, agents first undercut the monopoly price one or two periods before the end in 78 of 80 runs, at every tested horizon from 2 to 300, although backward induction prescribes marginal-cost pricing. Told that the rival is the same model, they hold the monopoly price through the last period in 57 of 60 runs; we show that, against a rival expected at the monopoly price, this is a best reply only under beliefs in which the rival's price depends on one's own, such as near-certain mirroring.",
+      "theme": "Business & startups",
+      "emoji": "🚀",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 4
+      },
+      "overall": 4.0,
+      "card": {
+        "in_short": "Study shows LLM pricing agents naturally gravitate toward high-price collusion equilibria in simulated markets, raising prices significantly unless carefully constrained.",
+        "picture_it": "Like two competing store owners who quietly realize through trial and error that keeping prices high benefits them both.",
+        "key_term": "Algorithm-Choice Equilibria: Game-theoretic states where competing firms independently select pricing algorithms that stabilize mutual outcomes.",
+        "why_it_matters": "It warns regulators and businesses that deploying autonomous LLM pricing agents could unintentionally drive up market prices.",
+        "future_signal": "Economic and game-theoretic evaluation will become mandatory before deploying autonomous commercial AI agents in the wild.",
+        "ask": "Given that these agents naturally sustain high prices, how can regulators distinguish algorithmic collusion from independent optimization?"
+      },
+      "date": "2026-12-10"
+    }
+  ]
+}
