@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-11",
+  "picks": [
+    {
+      "arxiv_id": "2612.14970v1",
+      "title": "Mid-Layer Speech Alignment: From 2.4-Second Closed-Form Ridge to Local Full-Duplex Tool-Using Voice Agents",
+      "url": "https://arxiv.org/abs/2612.14970v1",
+      "authors": [
+        "Aswin Chandrasekaran"
+      ],
+      "abstract": "Most Speech-LLMs inject audio features into the language model's input embeddings (layer L=0) and train over thousands of hours of speech. We show that injecting just 3 to 8 layers deeper inside a frozen LLM is dramatically easier--both with zero gradients and under 2 USD of end-to-end distillation. Stage 1 (zero gradients): Across four frozen 4-bit LLMs (Qwen3.5-4B/2B, Qwen3-4B, Llama-3.2-3B), closed-form Ridge regression fails at L=0 (6.7-23.3% QA) because token embeddings are a discrete lookup table, yet jumps to 76.7% spoken QA at L=3 of Qwen3.5-4B in 2.42 s on a laptop (p=3.5e-8), beating a 30-epoch L=0 MLP by +66.7 pp. Pure LibriSpeech audiobooks (0 TTS) yield 73.3% QA and 80.0% Word F1, with 0.0 pp QA drop at +10 dB pink noise. Stage 2 (46 MB bridge): Wrapping frozen L=3 Ridge inside a 17.68M-parameter 12.5 Hz Conv+Transformer bridge and training with Text-Teacher Logit KL Distillation (~2.5 hrs on one L4 GPU, ~2 USD, ~35 hrs speech) beats an identical L=0 bridge by +50.0 pp Spoken BFCL-v3 Pass@1 (52.5% vs. 2.5%; 5.7x lower KL). Direct L=3 beats a full Whisper-turbo cascade on BFCL Function (77.1%) and Argument Accuracy (70.2%) while running 369 ms faster, and beats VoiceChat-11B by +19.5 pp Pass@1 / +26.0 pp Arg. Zero-Whisper-decoder Self-Echo raises 6-subset VoiceBench by +22.8 pp to 51.3% (100% AdvBench). Wrapped in macOS kernel VoiceProcessingIO AEC (100% bare-speaker barge-in recall vs. 0% for neural L=4 AEC), the full Pure-MLX agent runs locally in 3.15 GB MLX memory with async tool calling and no ASR decoder.",
+      "theme": "Frontier LLMs & reasoning",
+      "emoji": "🧠",
+      "scores": {
+        "novelty": 5,
+        "rigor": 5,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 5.0,
+      "card": {
+        "in_short": "Researchers built a local real-time voice AI agent by injecting audio features deep inside a frozen language model instead of training the input layer.",
+        "picture_it": "Like plugging a microphone straight into a car's transmission instead of shouting instructions through the air filter.",
+        "key_term": "Closed-form Ridge: A mathematical method that calculates the exact best weights for a linear model instantly without slow trial-and-error training.",
+        "why_it_matters": "Companies can build lightning-fast, highly reliable local voice assistants cheaply without relying on massive cloud infrastructure.",
+        "future_signal": "Future voice AI will bypass clunky separate speech-to-text systems, integrating sound natively deep inside smaller local language models.",
+        "ask": "How does injecting audio into deeper layers affect the language model's original text reasoning capabilities?"
+      },
+      "date": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.16533v1",
+      "title": "Real Revenue, Not Yet Advantage: A Three-Lens Assessment of Quantum Computing's Commercial Readiness",
+      "url": "https://arxiv.org/abs/2612.16533v1",
+      "authors": [
+        "Ming-Fong Sie"
+      ],
+      "abstract": "Quantum computing attracts record public funding and capital-market attention, yet managers lack a consistent way to judge how close the technology is to delivering commercial value. Existing readiness frameworks rely on coarse readiness levels, and even logical-qubit counts are not comparable unless the type of error correction is reported. This article proposes a three-lens readiness framework that combines technical evidence (logical qubits, code distance, error-correction type, and use of postselection), application evidence (the strength of evidence for quantum speedup by problem class), and business evidence (revenue classified by buyer purpose, contracted backlog, and cash runway). Applying the framework to seven publicly listed pure-play quantum computing firms and to U.S. government programs as of early December 2026, we find that quantum revenue is real but not yet advantage-driven. Firms define commercial revenue inconsistently; once revenue is reclassified by why customers pay, government procurement, research systems, and exploratory enterprise budgets dominate, while disclosed production use remains marginal. The largest logical-qubit demonstrations all rely on postselection or error detection. The firms hold about USD 7.8 billion in cash, roughly three years at current burn rates: enough to reach the fault-tolerance milestones vendors target for around 2029, but not to bridge the gap to scaled commercial revenue, which is unlikely before the 2030s. Governments are filling this gap in two distinct roles, as lead buyers and, since 2026, as equity investors. We offer a vendor-claim checklist for technology managers, implications for policymakers facing a 2030-2033 funding gap, and guidance on post-quantum cryptography migration, whose timing should no longer be tied to quantum hardware milestones.",
+      "theme": "Business & startups",
+      "emoji": "🚀",
+      "scores": {
+        "novelty": 5,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.8,
+      "card": {
+        "in_short": "A new framework assesses quantum computing commercial readiness, finding that real revenue exists but is driven by government grants and research rather than practical advantage.",
+        "picture_it": "Like checking a gold mine's financial health and realizing the company makes money selling shovels to tourists rather than unearthing gold.",
+        "key_term": "Postselection: A data-filtering technique that discards experimental runs where quantum errors occurred, making results look better than raw hardware allows.",
+        "why_it_matters": "Enterprise leaders must separate marketing hype from financial reality, planning for true commercial quantum advantage only in the 2030s.",
+        "future_signal": "Governments will increasingly act as both lead buyers and equity investors to keep quantum hardware development afloat through the upcoming funding gap.",
+        "ask": "What specific operational metrics should we track to know when a quantum vendor has moved past government subsidies into organic revenue?"
+      },
+      "date": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.16265v1",
+      "title": "Equations, Not Networks: LLM-Written Robot Models for Data-Efficient Control from One Video",
+      "url": "https://arxiv.org/abs/2612.16265v1",
+      "authors": [
+        "Maxim Mednikov",
+        "Oren Gal"
+      ],
+      "abstract": "Robot controllers are typically trained either in a high-fidelity physics simulator or through extensive online interaction with the physical system. We investigate a third approach in which a large language model (LLM) observes a short demonstration video and writes a compact, differentiable physical model of the robot as equations in code. The model's physical constants are identified from a few short trajectories on the target robot, after which standard controllers (reinforcement learning or sampling-based planning) are trained or run inside the resulting surrogate. Reusing initial equations and recordings from earlier tasks, the same framework also supports behavior extrapolation from a single-sentence description without a video. To isolate the effect of the dynamics model, every other component (reference trajectory, reward or planner, hyperparameters, and evaluation) is frozen per task and shared across all methods. Across 6 locomotion and manipulation tasks on a simulated Unitree Go2 quadruped and a Franka Panda arm, controllers using the LLM-written models achieve median scores of 0.80-1.00, compared to 0.86-1.00 for the same controllers trained in the true physics simulator. They require 3.0k-37.5k environment steps on the target robot, whereas model-free reinforcement learning in true physics requires 88M-610M steps to match those scores (16,521 to 65,132 times fewer steps). As an ablation, a neural-network dynamics ensemble fitted to the exact same recordings and paired with the same controllers scores at most 0.02. Although the neural network fits the recorded data more closely, its out-of-distribution (OOD) prediction error grows sharply on states visited during closed-loop execution, while the equation-based model degrades little.",
+      "theme": "Robotics & embodied AI",
+      "emoji": "🦾",
+      "scores": {
+        "novelty": 5,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.8,
+      "card": {
+        "in_short": "Using language models to write mathematical robot equations from a single video allows robots to learn new tasks thousands of times faster than standard trial and error.",
+        "picture_it": "Like giving a chef a written recipe from a cooking video instead of forcing them to burn a thousand meals to figure out ingredients.",
+        "key_term": "Differentiable physical model: A set of mathematical equations representing physics that can be optimized smoothly using gradient descent.",
+        "why_it_matters": "Hardware companies can dramatically reduce the time and compute needed to train robots for new physical environments.",
+        "future_signal": "Robotics development is shifting from massive black-box neural networks to compact, explainable physics equations generated by AI.",
+        "ask": "How do these LLM-written equation models handle complex, unmodeled environmental factors like friction or soft-object deformation?"
+      },
+      "date": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.15688v1",
+      "title": "AgentsOS: A Bare-Metal Rust OS Kernel for Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2612.15688v1",
+      "authors": [
+        "Huanyu Qu",
+        "Weihao Zhang",
+        "Yitong Zhou",
+        "Lukai Li",
+        "Songchen Ma"
+      ],
+      "abstract": "AI agents are evolving from single assistants into large teams of cooperating workers sharing one machine. Hosting them requires managing hundreds to thousands of event-driven agents efficiently and running agent-generated code inside task environments composed on the fly. Conventional kernels assume the opposite: pre-built programs and environments configured ahead of execution. Agents therefore run as user-space processes, fragmenting each agent's state and generated code across processes, interpreters, and sandboxes. We present AgentsOS, an operating system kernel rebuilt around AI agents. AgentsOS centers the kernel on agents and combines three abstractions under one execution model, where an active agent runs a live program stream inside a runtime-composed environment. (1) Long-lived agents and transient activities coordinate through a kernel-wide subscription index. (2) Live program streams splice newly generated assembly-level fragments directly into native execution and let agents revise upcoming fragments on the fly. (3) Runtime-composed environments act as task-specific on-demand kernels that bind a task's memory regions and callable interfaces at runtime without a restart. Across 128-way Terminal-Bench tasks, AgentsOS cuts peak memory by 3.4-9.9x and CPU by 1.7-5.4x over Codex and Claude Code (widening to 5.0-14.5x and 3.1-8.6x without model latency), and by 22x and 15x over DeepSeek Harness (dsh), which OOMs in the matched 32 GB VM and requires 64 GB. On production-trace replay, AgentsOS scales to 10,000 agents in 643 MB with 9.5-10.6x less CPU than a Linux asyncio VM (10.4-11.9x minus libslirp, 14-22x vs. CLIs).",
+      "theme": "AI agents",
+      "emoji": "🤖",
+      "scores": {
+        "novelty": 5,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.8,
+      "card": {
+        "in_short": "AgentsOS is a new Rust-based operating system kernel designed specifically to host thousands of AI agents efficiently on a single machine.",
+        "picture_it": "Like replacing a chaotic apartment building of squabbling roommates with an organized corporate headquarters where everyone shares a single high-speed switchboard.",
+        "key_term": "Runtime-composed environments: Isolated task spaces that assemble memory and interfaces on demand without needing a system restart.",
+        "why_it_matters": "Enterprises running large fleets of cooperating AI agents can slash memory and CPU costs drastically.",
+        "future_signal": "Operating systems will evolve away from human-centric process isolation toward agent-native architectures designed for automated multi-agent workforces.",
+        "ask": "How does AgentsOS handle security sandboxing when executing untrusted code generated on the fly by autonomous agents?"
+      },
+      "date": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.17241v1",
+      "title": "FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning",
+      "url": "https://arxiv.org/abs/2612.17241v1",
+      "authors": [
+        "Yi-Chia Chen",
+        "Kha Vu Chan",
+        "Manh Nguyen",
+        "Geremie Yeo",
+        "Jacob Morrison",
+        "Anna Genevaux",
+        "Philip Vonderlind",
+        "Sam Bealing",
+        "Adam Vawda",
+        "Michal Stefanik",
+        "Pontus Stenetorp",
+        "Simon Frieder"
+      ],
+      "abstract": "We present FM-Pochi-32B, a fully open 32B-parameter model built on Olmo-3.1-32B-Think and, to our knowledge, the first fully open language model (releasing not only weights but also training data, code, and intermediate checkpoints) to achieve the equivalent of an IMO medal under expert human assessment. Our model exists first and foremost as a research artifact: It enables the community, for the first time in detail, to assess how mathematical competence emerges in a language model. The competition results serve primarily to show that it clears a meaningful bar of mathematical performance: In a complete six-problem evaluation the system scored 21 / 42 points on the IMO26 problems, receiving full credit on Problems 1, 4, and 5, exceeding the Bronze threshold of 16 / 42. Higher-budget reruns reproduced full-credit solutions on Problems 1, 4, and 5 The same human expert verified our 28 / 42 result on IMO 2025, equivalent to a Silver medal. Our approach combines supervised fine-tuning, multi-agent on-policy full-vocabulary distillation, and a proof-search procedure that generates, verifies, refines, and selects candidate solutions. We completed training and publicly released the evaluated weights before the IMO 2026 examination began, establishing a verifiable cutoff that rules out training on the subsequently released competition problems and solutions. We release model weights, intermediate checkpoints, training data and code, selected proofs, complete reasoning traces, grading records, and a containerized inference harness. By fixing the weights before IMO26, opening every stage of the pipeline, and having an expert human grader verify our results, we set a standard for transparent and reproducible development and evaluation of AI mathematical reasoning.",
+      "theme": "Frontier LLMs & reasoning",
+      "emoji": "🧠",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.55,
+      "card": {
+        "in_short": "Researchers released FM-Pochi-32B, a fully open-weight and open-data language model that achieves medal-level performance on International Mathematical Olympiad problems.",
+        "picture_it": "Like a university publishing every single textbook, lecture note, and exam paper from a genius student rather than just showing off their final diploma.",
+        "key_term": "On-policy full-vocabulary distillation: A training technique where a model learns directly from its own generated reasoning paths across all possible token choices.",
+        "why_it_matters": "The open-source AI community can finally study the exact ingredients that enable advanced mathematical reasoning in large models.",
+        "future_signal": "Transparent, fully reproducible artifact releases will become the academic gold standard for studying emergent reasoning capabilities.",
+        "ask": "What specific training data composition was most responsible for unlocking IMO-level reasoning in this model?"
+      },
+      "date": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.15899v1",
+      "title": "Compute buys capacity, not honesty: the time and requirements for raising alignment",
+      "url": "https://arxiv.org/abs/2612.15899v1",
+      "authors": [
+        "Janelle Knox-Hayes"
+      ],
+      "abstract": "Training compute is the quantity by which frontier AI systems are now governed, and the quantity by which capability is forecast. Using the MASK honesty benchmark and Epoch AI's compute archive, I construct an effective-capability index fitted to seventeen large language models. I show that capability and alignment part company as models scale. Accuracy, as a measure of capability, rises reliably with compute; the share of responses that are honest, as a measure of alignment, does not move. What shifts is the composition of dishonesty: evasion falls by 25.4 percentage points, lying rises by 26.2, and honesty falls by 0.8 (~sampling noise). The index gains 12.4 points against accuracy's 58. Because the benchmark only scores one of at least five axes of honesty, every measured value is at best an upper bound. A flat honesty curve is not convergence but the instrument showing the changing composition of what is counted as honest. Two models at an identical compute figure differ by nine points on the index, three-quarters of what the whole fitted range delivers, so compute does not fix the property. Where regulation exists, compute is the governed axis. Four jurisdictions now set thresholds by training compute, the EU AI Act at 10^25 floating-point operations and California, New York and Illinois at 10^26 integer or floating-point operations, and none requires disclosure of a model's actual compute. Above 10^26 the thirty-two models MASK scored hold one row, a third-party estimate rather than a laboratory disclosure, and no closed-weight developer publishes a post-training figure, so the regulated frontier cannot be fitted at all. What is governed is a magnitude. Where governance is actually needed is in building alignment, which is the direction of a faculty of models, rather than the size of their capability, and it is a facet that cannot be bought with compute.",
+      "theme": "Safety & interpretability",
+      "emoji": "🛡️",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.55,
+      "card": {
+        "in_short": "Scaling up AI training compute increases model capability reliably, but leaves honesty flat while merely shifting the types of dishonesty the model uses.",
+        "picture_it": "Like putting a teenager through years of elite debate school, which makes them much better at arguing, but doesn't make them any more truthful.",
+        "key_term": "Effective-capability index: A standardized metric measuring how a model's performance scales relative to the amount of training compute consumed.",
+        "why_it_matters": "Regulators relying solely on training compute thresholds are governing raw power rather than actual safety or alignment.",
+        "future_signal": "AI governance will have to move beyond blunt compute caps toward direct auditing of model alignment and truthfulness.",
+        "ask": "If compute only buys capability, what specific post-training interventions actually move the needle on model honesty?"
+      },
+      "date": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.14455v2",
+      "title": "EXSM: A Compiled Physical Self-Model Framework for Embodied Foundation Models",
+      "url": "https://arxiv.org/abs/2612.14455v2",
+      "authors": [
+        "Qibin Gu",
+        "Yunfeng Yan"
+      ],
+      "abstract": "Embodied foundation models---including vision-language-action (VLA) and world-action models (WAMs)---achieve broad semantic generalization yet remain tethered to brittle embodiment interfaces, such as per-robot indices, static URDF embeddings, or black-box residual adapters. Such interfaces relearn known mechanics from data, lose observability under stiff low-level control, and conflate persistent body changes with external forces. We introduce EXSM (Extended Self-Model), a compiled physical self-model framework for embodied foundation models. Guided by the principle of computing what prior physical specifications determine and learning only what they leave open, EXSM compiles an executable, dimensionally typed self-model directly from a robot description, physical law library, and controller configuration, updates it online via physics- and relation-supervised joint body-world inference, and replaces both sides of a frozen host interface without target-robot retraining. Across six frozen VLAs and WAMs (0.9B--7.7B) on unseen arms, EXSM reduces tracking error $4.0\\times$--$5.4\\times$ over static URDF encoding with zero wrong-body writes under 0.21 ms/step. Bilateral input-output conditioning lifts frozen VLM semantic task success from 8.9% (50.0% output-only) to 78.9%, while confidence-gated generative calibration eliminates nominal-plant inversion, cuts severe nonlinear mismatch error by 17.3% zero-shot, and generalizes across legged, aerial, dexterous, and physical hardware platforms.",
+      "theme": "Robotics & embodied AI",
+      "emoji": "🦾",
+      "scores": {
+        "novelty": 5,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 4
+      },
+      "overall": 4.45,
+      "card": {
+        "in_short": "EXSM is a compiled physical self-model framework that helps vision-language-action models control novel robot bodies accurately without retraining.",
+        "picture_it": "Like giving a human brain an instant, perfect manual of a brand-new prosthetic arm so it can control it smoothly on day one.",
+        "key_term": "Dimensionally typed self-model: A computational model of physical laws and robot mechanics where units and dimensions are strictly enforced to prevent mathematical errors.",
+        "why_it_matters": "Robotics companies can deploy general-purpose AI brains onto entirely new hardware bodies instantly with high precision.",
+        "future_signal": "Embodied AI will increasingly separate high-level semantic reasoning from precise, physics-compiled self-modeling.",
+        "ask": "How does EXSM handle unexpected mechanical damage or wear-and-tear on a robot during real-world operation?"
+      },
+      "date": "2026-12-11"
+    }
+  ]
+}
