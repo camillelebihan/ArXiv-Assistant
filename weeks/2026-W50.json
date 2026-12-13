@@ -1,0 +1,153 @@
+{
+  "week": "2026-W50",
+  "label": "7–13 Dec 2026",
+  "synthesis": {
+    "big_picture": [
+      "AI agents are rapidly moving from software assistants to autonomous researchers that optimize hardware, models, and science in a closed loop.",
+      "Bypassing traditional training bottlenecks with direct mid-layer integration and physics-backed equations unlocks radical real-time efficiency gains.",
+      "The quantum computing market is shifting toward pragmatic commercialization metrics, forcing founders to prove actual utility over theoretical hype."
+    ],
+    "watch_next": "Keep an eye on how these automated agentic discovery methods begin to recursively design even faster, self-improving next-generation models."
+  },
+  "picks": [
+    {
+      "arxiv_id": "2612.14970v1",
+      "title": "Mid-Layer Speech Alignment: From 2.4-Second Closed-Form Ridge to Local Full-Duplex Tool-Using Voice Agents",
+      "url": "https://arxiv.org/abs/2612.14970v1",
+      "authors": [
+        "Aswin Chandrasekaran"
+      ],
+      "abstract": "Most Speech-LLMs inject audio features into the language model's input embeddings (layer L=0) and train over thousands of hours of speech. We show that injecting just 3 to 8 layers deeper inside a frozen LLM is dramatically easier--both with zero gradients and under 2 USD of end-to-end distillation. Stage 1 (zero gradients): Across four frozen 4-bit LLMs (Qwen3.5-4B/2B, Qwen3-4B, Llama-3.2-3B), closed-form Ridge regression fails at L=0 (6.7-23.3% QA) because token embeddings are a discrete lookup table, yet jumps to 76.7% spoken QA at L=3 of Qwen3.5-4B in 2.42 s on a laptop (p=3.5e-8), beating a 30-epoch L=0 MLP by +66.7 pp. Pure LibriSpeech audiobooks (0 TTS) yield 73.3% QA and 80.0% Word F1, with 0.0 pp QA drop at +10 dB pink noise. Stage 2 (46 MB bridge): Wrapping frozen L=3 Ridge inside a 17.68M-parameter 12.5 Hz Conv+Transformer bridge and training with Text-Teacher Logit KL Distillation (~2.5 hrs on one L4 GPU, ~2 USD, ~35 hrs speech) beats an identical L=0 bridge by +50.0 pp Spoken BFCL-v3 Pass@1 (52.5% vs. 2.5%; 5.7x lower KL). Direct L=3 beats a full Whisper-turbo cascade on BFCL Function (77.1%) and Argument Accuracy (70.2%) while running 369 ms faster, and beats VoiceChat-11B by +19.5 pp Pass@1 / +26.0 pp Arg. Zero-Whisper-decoder Self-Echo raises 6-subset VoiceBench by +22.8 pp to 51.3% (100% AdvBench). Wrapped in macOS kernel VoiceProcessingIO AEC (100% bare-speaker barge-in recall vs. 0% for neural L=4 AEC), the full Pure-MLX agent runs locally in 3.15 GB MLX memory with async tool calling and no ASR decoder.",
+      "theme": "Frontier LLMs & reasoning",
+      "emoji": "🧠",
+      "scores": {
+        "novelty": 5,
+        "rigor": 5,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 5.0,
+      "card": {
+        "in_short": "Researchers built a local real-time voice AI agent by injecting audio features deep inside a frozen language model instead of training the input layer.",
+        "picture_it": "Like plugging a microphone straight into a car's transmission instead of shouting instructions through the air filter.",
+        "key_term": "Closed-form Ridge: A mathematical method that calculates the exact best weights for a linear model instantly without slow trial-and-error training.",
+        "why_it_matters": "Companies can build lightning-fast, highly reliable local voice assistants cheaply without relying on massive cloud infrastructure.",
+        "future_signal": "Future voice AI will bypass clunky separate speech-to-text systems, integrating sound natively deep inside smaller local language models.",
+        "ask": "How does injecting audio into deeper layers affect the language model's original text reasoning capabilities?"
+      },
+      "date": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.12957v1",
+      "title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving",
+      "url": "https://arxiv.org/abs/2612.12957v1",
+      "authors": [
+        "Jeffrey T. H. Wong",
+        "Cheng Zhang",
+        "Wayne Luk",
+        "Yiren Zhao"
+      ],
+      "abstract": "Quantization reduces the memory, bandwidth, and compute requirements of LLM inference, but its end-to-end benefits are highly deployment-dependent. Typically, human experts propose a single quantization method and attempt to demonstrate its superiority across all model-hardware combinations, overlooking opportunities for deployment-specific optimization. To this end, we introduce QScientist, the first fully automated agentic framework that discovers novel quantization schemes specialized to the deployment at hand and co-designs quantization with its underlying GPU kernels to fully leverage native hardware primitives. Without human intervention, QScientist surpasses the Pareto frontier of SoTA quantization methods on different downstream benchmarks, and consistently discovers genuinely novel quantization strategies across diverse GPU-model pairs. For instance, in a 4-hour exploration, QScientist discovers quantization schemes that, at matching downstream accuracy, outperform SoTA MACaQ by 1.26$\\times$ on the RTX PRO 6000 and NVIDIA's NVFP4 by 1.23$\\times$ on the H200 served with vLLM. QScientist enables practitioners to automatically obtain deployment-specific quantization schemes, without having to rely on generic solutions or costly manual co-design. More broadly, our results highlight the potential of autonomous agents to optimize critical infrastructure components, such as LLM serving quantization, showcasing the full RSI (Recursive Self-Intelligence) potential of these agents.",
+      "theme": "Efficient AI & chips",
+      "emoji": "🔌",
+      "scores": {
+        "novelty": 5,
+        "rigor": 5,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 5.0,
+      "card": {
+        "in_short": "This paper introduces an AI agent that automatically discovers custom quantization recipes and GPU kernels tailored to specific hardware and model deployments.",
+        "picture_it": "Like a master tailor custom-fitting a suit for an exact body shape rather than selling a one-size-fits-all garment.",
+        "key_term": "Quantization: the process of reducing the precision of model weights to save memory and speed up computation.",
+        "why_it_matters": "Companies can significantly cut cloud infrastructure costs and latency for running large language models without sacrificing accuracy.",
+        "future_signal": "Autonomous agents will increasingly manage low-level systems infrastructure and hardware co-design without human intervention.",
+        "ask": "How does QScientist ensure the newly discovered quantization schemes do not introduce subtle numerical instabilities during high-stakes production use?"
+      },
+      "date": "2026-12-09"
+    },
+    {
+      "arxiv_id": "2612.07616v1",
+      "title": "HyFF: Atomic Foundation Models on the Speed-Accuracy Frontier",
+      "url": "https://arxiv.org/abs/2612.07616v1",
+      "authors": [
+        "Zihan Wang"
+      ],
+      "abstract": "HyFF is a family of atomic foundation models for molecular and materials simulations, developed and trained using the Hyra 2.0 research agent. HyFF V1.5 adds sub-millisecond Flash models and 24.4-million-parameter Pro models for molecules and inorganic materials. Flash uses Cartesian equivariant blocks with block-specific cutoffs. Pro uses narrow edge messages and spherical-grid updates. On the full OMol25 validation set of 2,762,021 structures and a 2,586-atom molecular dynamics benchmark on one NVIDIA H20, HyFF models form the force and energy speed-accuracy Pareto frontiers among 23 evaluated models. Mol-Pro-V1.5 achieves force and energy mean absolute errors of 4.57 meV/angstrom and 0.357 meV/atom at 15 times the speed of DPA4-Pro. As of 3 December 2026, Mat-Pro-V1.5 ranks first overall on Matbench Discovery with a combined performance score of 0.938, and Mat-Flash-V1.5 has the shortest DynaMat runtime. HyFF also runs a 100 ns simulation of a 58,560-atom membrane protein system and follows bond rearrangement in an enzyme. Code and model weights are available at https://github.com/Tencent-Hunyuan/Hyra-results/tree/main/AI4Science/hyff.",
+      "theme": "AI for science & deeptech",
+      "emoji": "🔬",
+      "scores": {
+        "novelty": 5,
+        "rigor": 5,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 5.0,
+      "card": {
+        "in_short": "This paper introduces HyFF, a family of fast, highly accurate foundation models for molecular simulations created using an automated research agent.",
+        "picture_it": "Like a digital microscope that instantly predicts how millions of atoms will collide and bond without tedious physics calculations.",
+        "key_term": "Cartesian equivariant blocks: Neural network layers that preserve 3D spatial geometry and rotational symmetry during molecular simulations.",
+        "why_it_matters": "Drug discovery and materials science labs can run massive molecular simulations at a fraction of their previous time and cost.",
+        "future_signal": "AI agents will increasingly automate the design and training of physics-aware models for complex scientific discovery.",
+        "ask": "How do you ensure these models maintain physical accuracy when scaling to molecules far larger than those seen during training?"
+      },
+      "date": "2026-12-07"
+    },
+    {
+      "arxiv_id": "2612.16533v1",
+      "title": "Real Revenue, Not Yet Advantage: A Three-Lens Assessment of Quantum Computing's Commercial Readiness",
+      "url": "https://arxiv.org/abs/2612.16533v1",
+      "authors": [
+        "Ming-Fong Sie"
+      ],
+      "abstract": "Quantum computing attracts record public funding and capital-market attention, yet managers lack a consistent way to judge how close the technology is to delivering commercial value. Existing readiness frameworks rely on coarse readiness levels, and even logical-qubit counts are not comparable unless the type of error correction is reported. This article proposes a three-lens readiness framework that combines technical evidence (logical qubits, code distance, error-correction type, and use of postselection), application evidence (the strength of evidence for quantum speedup by problem class), and business evidence (revenue classified by buyer purpose, contracted backlog, and cash runway). Applying the framework to seven publicly listed pure-play quantum computing firms and to U.S. government programs as of early December 2026, we find that quantum revenue is real but not yet advantage-driven. Firms define commercial revenue inconsistently; once revenue is reclassified by why customers pay, government procurement, research systems, and exploratory enterprise budgets dominate, while disclosed production use remains marginal. The largest logical-qubit demonstrations all rely on postselection or error detection. The firms hold about USD 7.8 billion in cash, roughly three years at current burn rates: enough to reach the fault-tolerance milestones vendors target for around 2029, but not to bridge the gap to scaled commercial revenue, which is unlikely before the 2030s. Governments are filling this gap in two distinct roles, as lead buyers and, since 2026, as equity investors. We offer a vendor-claim checklist for technology managers, implications for policymakers facing a 2030-2033 funding gap, and guidance on post-quantum cryptography migration, whose timing should no longer be tied to quantum hardware milestones.",
+      "theme": "Business & startups",
+      "emoji": "🚀",
+      "scores": {
+        "novelty": 5,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.8,
+      "card": {
+        "in_short": "A new framework assesses quantum computing commercial readiness, finding that real revenue exists but is driven by government grants and research rather than practical advantage.",
+        "picture_it": "Like checking a gold mine's financial health and realizing the company makes money selling shovels to tourists rather than unearthing gold.",
+        "key_term": "Postselection: A data-filtering technique that discards experimental runs where quantum errors occurred, making results look better than raw hardware allows.",
+        "why_it_matters": "Enterprise leaders must separate marketing hype from financial reality, planning for true commercial quantum advantage only in the 2030s.",
+        "future_signal": "Governments will increasingly act as both lead buyers and equity investors to keep quantum hardware development afloat through the upcoming funding gap.",
+        "ask": "What specific operational metrics should we track to know when a quantum vendor has moved past government subsidies into organic revenue?"
+      },
+      "date": "2026-12-11"
+    },
+    {
+      "arxiv_id": "2612.16265v1",
+      "title": "Equations, Not Networks: LLM-Written Robot Models for Data-Efficient Control from One Video",
+      "url": "https://arxiv.org/abs/2612.16265v1",
+      "authors": [
+        "Maxim Mednikov",
+        "Oren Gal"
+      ],
+      "abstract": "Robot controllers are typically trained either in a high-fidelity physics simulator or through extensive online interaction with the physical system. We investigate a third approach in which a large language model (LLM) observes a short demonstration video and writes a compact, differentiable physical model of the robot as equations in code. The model's physical constants are identified from a few short trajectories on the target robot, after which standard controllers (reinforcement learning or sampling-based planning) are trained or run inside the resulting surrogate. Reusing initial equations and recordings from earlier tasks, the same framework also supports behavior extrapolation from a single-sentence description without a video. To isolate the effect of the dynamics model, every other component (reference trajectory, reward or planner, hyperparameters, and evaluation) is frozen per task and shared across all methods. Across 6 locomotion and manipulation tasks on a simulated Unitree Go2 quadruped and a Franka Panda arm, controllers using the LLM-written models achieve median scores of 0.80-1.00, compared to 0.86-1.00 for the same controllers trained in the true physics simulator. They require 3.0k-37.5k environment steps on the target robot, whereas model-free reinforcement learning in true physics requires 88M-610M steps to match those scores (16,521 to 65,132 times fewer steps). As an ablation, a neural-network dynamics ensemble fitted to the exact same recordings and paired with the same controllers scores at most 0.02. Although the neural network fits the recorded data more closely, its out-of-distribution (OOD) prediction error grows sharply on states visited during closed-loop execution, while the equation-based model degrades little.",
+      "theme": "Robotics & embodied AI",
+      "emoji": "🦾",
+      "scores": {
+        "novelty": 5,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.8,
+      "card": {
+        "in_short": "Using language models to write mathematical robot equations from a single video allows robots to learn new tasks thousands of times faster than standard trial and error.",
+        "picture_it": "Like giving a chef a written recipe from a cooking video instead of forcing them to burn a thousand meals to figure out ingredients.",
+        "key_term": "Differentiable physical model: A set of mathematical equations representing physics that can be optimized smoothly using gradient descent.",
+        "why_it_matters": "Hardware companies can dramatically reduce the time and compute needed to train robots for new physical environments.",
+        "future_signal": "Robotics development is shifting from massive black-box neural networks to compact, explainable physics equations generated by AI.",
+        "ask": "How do these LLM-written equation models handle complex, unmodeled environmental factors like friction or soft-object deformation?"
+      },
+      "date": "2026-12-11"
+    }
+  ]
+}
