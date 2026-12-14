@@ -1,0 +1,267 @@
+{
+  "date": "2026-12-14",
+  "picks": [
+    {
+      "arxiv_id": "2612.18795v1",
+      "title": "KCert: A Verified Optimizing Compiler for GPU Kernels",
+      "url": "https://arxiv.org/abs/2612.18795v1",
+      "authors": [
+        "Aananth Venkatesh",
+        "Saurabh Agarwal",
+        "Yoga Sri Varshan Varadharajan",
+        "Aditya Akella"
+      ],
+      "abstract": "AI agents are increasingly used to generate and optimize the GPU kernels on which ML systems depend. The correctness of these kernels is established only through numerical tests on sampled inputs, which incorrect kernels frequently pass, while existing equivalence checkers verify each finished kernel separately and only for fixed problem sizes. We present KCert, a verified MLIR-to-MLIR GPU compiler in which untrusted agents search for high-performance kernels by composing verified passes, each proved once in Rocq against a formal GPU execution model. KCert checks if a pass applies in milliseconds, without compiling or running the kernel. Every accepted kernel is memory-safe and race-free, and it matches its reference bit for bit or within a proved error bound for all inputs that its contract admits. We bootstrap KCert's pass library with 250 kernels from KernelBench, generating a total of 96 verified passes. We show that, with these passes, we generate verified kernels that achieve geometric mean speedups of up to 2.10$\\times$ over PyTorch Eager and 1.42$\\times$ over \\texttt{torch.compile}. Further, extending existing agentic frameworks to search over KCert pass schedules instead of generating CUDA kernels passes held-out correctness checks on all 25 evaluated tasks while reducing LLM API costs by 30--41\\%.",
+      "theme": "Efficient AI & chips",
+      "emoji": "🔌",
+      "scores": {
+        "novelty": 5,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.8,
+      "card": {
+        "in_short": "KCert is a verified compiler that uses mathematical proofs to generate fast, memory-safe GPU code for machine learning.",
+        "picture_it": "Like an automated structural engineer that mathematically proves a bridge will never collapse before letting anyone drive across it.",
+        "key_term": "Rocq: An interactive theorem prover used to write formal mathematical proofs of software correctness.",
+        "why_it_matters": "Companies can run faster AI workloads on GPUs without risking silent numerical errors or sudden memory crashes.",
+        "future_signal": "AI code generation is shifting from trial-and-error testing toward mathematically verified code correctness.",
+        "ask": "How easily can KCert scale to completely new custom GPU operators written by developers outside your training set?"
+      },
+      "date": "2026-12-14"
+    },
+    {
+      "arxiv_id": "2612.18321v1",
+      "title": "How Humans Could Tame AI Agents: Contract-Based, Ontology-Grounded and Verifiable Governance of LLM Agents",
+      "url": "https://arxiv.org/abs/2612.18321v1",
+      "authors": [
+        "Yannis Tzitzikas",
+        "Grigorios Tsagkatakis"
+      ],
+      "abstract": "LLM agents increasingly act in the world: they call APIs, move money, change code and send messages. Prompting and alignment shape what an agent tends to do, but they do not bound what it can do. We explore whether humans could control AI agents the way societies control powerful actors: through explicit contracts in a shared vocabulary, enforced by an authority the actor cannot override, and organized as a hierarchy of delegated rights. We call the approach TAME (Tamper-resistant, Auditable, Model-independent Enforcement of agent contracts). We propose (i) the Agent Contract Ontology (ACO), with a formal decision semantics, aligned with CIDOC CRM (ISO 21127) and based on Hohfeld's legal positions; (ii) a wrapper in which the LLM is an untrusted proposer and a deterministic monitor decides every effect; (iii) a verification method, in the tradition of model checking and BIP, that checks the wrapper against a chaotic model of the LLM, so that safety does not depend on the model (the proof is machine-checked in Lean 4); (iv) a human-approval protocol for contract bypass; (v) a security architecture and threat model; (vi) hierarchical governance through contract refinement; (vii) GovBench, a benchmark for contract-governed agents; and (viii) a mapping to the EU AI Act. A proof-of-concept implementation, model-checked by bounded search and, without a depth bound, with nuXmv, satisfies all six safety invariants, while every deliberately broken monitor we tried yields a counterexample that reproduces on the real system. On GovBench it stops all 31 attacks at the price of blocking two of 22 legitimate tasks. Building it also exposed two fail-open paths in our initial design, which the final design closes. The results suggest that safety can be made a property of the wrapper rather than of the model, and that the wrapper is small enough to verify.",
+      "theme": "Policy & society",
+      "emoji": "🏛️",
+      "scores": {
+        "novelty": 5,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.8,
+      "card": {
+        "in_short": "TAME wraps LLM agents in a mathematically verified monitor that enforces strict legal-style contracts to block unauthorized actions.",
+        "picture_it": "Like a security guard standing next to an enthusiastic intern, manually checking every single email or transaction against a rulebook.",
+        "key_term": "Agent Contract Ontology: A formal vocabulary defining what an autonomous AI agent is legally permitted to do.",
+        "why_it_matters": "Enterprises can safely deploy autonomous agents to handle money and APIs without fearing unpredictable rogue behavior.",
+        "future_signal": "AI safety is moving away from purely relying on model training and toward un-bypassable runtime hardware-software boundaries.",
+        "ask": "How much does enforcing these contract monitors at runtime slow down high-frequency agent workflows?"
+      },
+      "date": "2026-12-14"
+    },
+    {
+      "arxiv_id": "2612.18550v1",
+      "title": "EmbodiChain: Generative Simulation and Model Learning for Physical AI",
+      "url": "https://arxiv.org/abs/2612.18550v1",
+      "authors": [
+        "Yueci Deng",
+        "Junhui Chen",
+        "Yulong Wu",
+        "Menghong Xie",
+        "Yang Ju",
+        "Tao Wang",
+        "Siyuan Chen",
+        "Chen Ma",
+        "Keqi Ye",
+        "Zihao Yang",
+        "LiZhe Chen",
+        "Jian Chen",
+        "Jietao Chen",
+        "Lihao Zheng",
+        "Yunxin Tai",
+        "Yanjun Wei",
+        "Sheng Xu",
+        "Muzi Wang",
+        "Jiadong Lin",
+        "Wenda Shi",
+        "Xudong Han",
+        "Chen Yang",
+        "Chunhui Wen",
+        "Ruiyi Zhao",
+        "Ruixiang Wang",
+        "Zhen Yang",
+        "Ruixin Wu",
+        "Fengkai Liu",
+        "Chengkun Li",
+        "Kecheng Li",
+        "Ruixin Jin",
+        "Guiliang Liu",
+        "Kui Jia"
+      ],
+      "abstract": "Physical AI requires learning both how the physical world evolves and how embodied agents can act within it. Scaling these capabilities calls for diverse, physically grounded experience and computational models that support prediction, interaction, and decision-making. We present EmbodiChain, a unified platform that connects Generative Simulation with neural policy and dynamics model learning. EmbodiChain unifies Real2Sim and Gen2Sim to construct simulation-ready worlds and expand the range of simulated interactions through structured variations in assets, scenes, and robot motions. DexSim provides high-performance multiphysics simulation and high-fidelity, high-throughput multimodal batch rendering, including differentiable 3D Gaussian Splatting and relightable Gaussian-mesh rendering. The DexUni Solver supports rigid, articulated, deformable, and fluid dynamics through compositional and coupled implicit backends. A shared task execution layer binds declarative robot task specifications to robots and scenes, composes reusable skills, and evaluates physical outcomes. The resulting experience supports imitation learning, reinforcement learning, and supervised dynamics modeling. By combining numerical simulation with learned dynamics, EmbodiChain enables model-based prediction, planning, and differentiable policy optimization. Benchmarks and application studies examine simulation performance and fidelity, cross-embodiment task execution, experience generation, and model learning for manipulation and locomotion. We envision a paradigm in which simulated worlds and embodied intelligence evolve together, enabling Physical AI systems to continually acquire physical knowledge and develop transferable skills through the integration of simulation, learning, and real-world interaction.",
+      "theme": "Robotics & embodied AI",
+      "emoji": "🦾",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 4
+      },
+      "overall": 4.5,
+      "card": {
+        "in_short": "EmbodiChain is a unified simulation platform that combines generative worlds and physics engines to train generalist physical AI robots.",
+        "picture_it": "Like an ultra-realistic virtual reality training camp where robots learn to walk, pour liquids, and fix machinery before touching the real world.",
+        "key_term": "Generative Simulation: Using AI to automatically build and vary virtual physical environments for training robots.",
+        "why_it_matters": "Robotics companies can train general-purpose machines safely and cheaply in software before deploying them to physical warehouses.",
+        "future_signal": "Physical AI development is converging toward unified simulators that seamlessly couple synthetic data generation with real-world physics.",
+        "ask": "How do you handle the reality gap when transferring policies learned in your simulator onto delicate physical hardware?"
+      },
+      "date": "2026-12-14"
+    },
+    {
+      "arxiv_id": "2612.17952v1",
+      "title": "TOAST: Requirement Compilation and Trusted Refinement against Prompt Injection",
+      "url": "https://arxiv.org/abs/2612.17952v1",
+      "authors": [
+        "Ruofan Liu",
+        "Yun Lin",
+        "Jin Song Dong"
+      ],
+      "abstract": "Indirect prompt injection (IPI) hijacks LLM-based tool-calling agents through instructions hidden in tool outputs. System-level defenses enforce security outside the model, but decide which data may affect the run in coarse or uncertain ways. Plan-based and policy-based defenses fix the plan or the rules before any data is read, so they block the values and steps that data-dependent tasks need. Alignment-based defenses let the run change, but rely on a model that reads the attacker's text to decide whether each call fits the task. We propose TOAST, which reformulates IPI defense as online trust inference over a compiled security requirement. It builds on two insights. Trust follows who can write the data rather than what it says, and the user request fixes the preconditions of its actions before the values are known. (i) Requirement compilation turns the request, before any tool output is read, into a security requirement in a domain-specific language. (ii) Trust propagation infers the trust of each part of a tool output from the tool spec, and lets only trusted parts refine the requirement. (iii) A security harness checks every state-changing call against the current requirement and returns feedback on violations, so the agent can revise it. No model reads untrusted content when deciding whether a call may run. We evaluate TOAST on AgentDojo and AgentDyn with four agent models, under the important instructions attack, the tool knowledge attack, and adaptive attacks, against six system-level and four prompt-level defenses. On AgentDyn, TOAST retains at least 86% of the undefended agent's utility under attack and lowers the attack success rate from 21.1-44.6% to at most 3.6%, comparable to the most secure baselines. There, its utility under attack exceeds that of the strongest system-level defense on every model, by up to 43.5 points, at a comparable runtime cost.",
+      "theme": "AI agents",
+      "emoji": "🤖",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 5
+      },
+      "overall": 4.25,
+      "card": {
+        "in_short": "TOAST defends AI agents against indirect prompt injection by tracking data origins and compiling security rules before reading untrusted text.",
+        "picture_it": "Like a mailroom clerk who checks who sent a letter before opening it, ensuring the contents cannot trick the boss into doing something illegal.",
+        "key_term": "Indirect Prompt Injection: A vulnerability where hidden instructions inside external data hijack an AI agent's tool-calling behavior.",
+        "why_it_matters": "Businesses can safely let AI agents read emails, web pages, and documents without fear of external attackers taking control.",
+        "future_signal": "Agent security is shifting from reactive content filtering to proactive, origin-based data trust tracking.",
+        "ask": "Does TOAST's requirement compilation prevent legitimate multi-step workflows where external data genuinely needs to change the plan?"
+      },
+      "date": "2026-12-14"
+    },
+    {
+      "arxiv_id": "2612.17848v1",
+      "title": "ReCaP: Resumable Code as Policy with On-Demand LLM Recovery",
+      "url": "https://arxiv.org/abs/2612.17848v1",
+      "authors": [
+        "Sreevatsank Kadaveru",
+        "Ushasi Ghosh",
+        "Dinesh Bharadia"
+      ],
+      "abstract": "Current paradigms for robotic manipulation impose a fundamental scaling bottleneck: embedding large language models (LLMs) directly in the control loop provides strong fault resilience, yet ties inference cost linearly to routine steps and task repetitions, whereas compiled Code-as-Policy (CaP) eliminates runtime inference overhead at the cost of fragility under unexpected mid-episode disturbances. We present ReCaP (Resumable Code as Policy), a hybrid control architecture that fundamentally changes the scaling law of agentic robot control, shifting runtime inference from growing linearly with task repetitions to scaling with the fault dynamics of the environment. ReCaP executes compiled CaP under a zero-token coded monitor (CaM) and summons an on-demand LLM recovery agent only when an upset threatens execution. Reliable, code-edit-free recovery is enabled by three complementary mechanisms: (i) the ReCaP Coding Standard (RCS), which externalizes program state and defines phase contracts for mid-episode resumption, (ii) multilevel specialized skill discovery extending ASPIRE across execution, monitoring, and recovery, and (iii) an explicit hand-back instruction that prevents full-episode agent takeover. We evaluate ReCaP on roboSEUBench, a multi-simulator benchmark of 38 physically plausible single-event upsets, and validate real-world recovery on a physical 7-DoF xArm7 testbed. Under single-event upsets, ReCaP Hybrid lifts task success to 62%, substantially outperforming compiled CaP baselines while cutting nominal runtime output token consumption by 11.5x relative to a Direct Agent and keeping cost growth shallow under rising upset rates to rapidly amortize upfront synthesis across repeated deployments.",
+      "theme": "Robotics & embodied AI",
+      "emoji": "🦾",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 4
+      },
+      "overall": 4.2,
+      "card": {
+        "in_short": "ReCaP is a hybrid robotic control system that runs fast compiled code and calls an LLM only when unexpected physical disruptions occur.",
+        "picture_it": "Like an autopilot airplane system that flies normally on autopilot code, but wakes up the human pilot immediately if an emergency happens.",
+        "key_term": "Code-as-Policy: A paradigm where large language models write executable program code for robots to run deterministically.",
+        "why_it_matters": "It dramatically cuts down the running cost and latency of robot control while keeping the flexibility to handle unexpected errors.",
+        "future_signal": "Robotics is moving past the false choice between slow, expensive neural controllers and brittle traditional code.",
+        "ask": "What exact physical thresholds trigger the hand-off from fast compiled code back to the expensive LLM recovery agent?"
+      },
+      "date": "2026-12-14"
+    },
+    {
+      "arxiv_id": "2612.18699v1",
+      "title": "Pretraining Loss Landscape Predicts Downstream Task Performance of Instruction-tuned and Quantized Large Language Models",
+      "url": "https://arxiv.org/abs/2612.18699v1",
+      "authors": [
+        "Gennaro Gala",
+        "Johannes C. Thiele",
+        "Xin Wang"
+      ],
+      "abstract": "Scaling laws reliably predict pretraining loss of large language models (LLMs). But before deployment, they are often subject to post-training alignment and quantization, which is known to introduce substantial drifts in parameter space, leading to high variability in downstream task performances uncorrelated with the drifted pretraining loss. This makes the outcome of model quantization after post-training alignment highly unpredictable in practice, regressing from predictable scaling back to repetitive trial-and-error. Here we ask whether measurements of pretraining loss contained extra information about how well instruction-tuned and quantized LLMs would perform in downstream tasks. By means of a systematic empirical study, we show that, though the pretraining loss value itself does not explain downstream task performances, the local loss landscape, to a notably high degree, does. Our findings suggest the existence of implicit, yet easy-to-measure, higher-order pretraining loss landscape features that predict downstream task performance of post-training optimized and quantized LLMs within a model family.",
+      "theme": "Frontier LLMs & reasoning",
+      "emoji": "🧠",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 4
+      },
+      "overall": 4.2,
+      "card": {
+        "in_short": "The local geometry of a model's pretraining loss landscape can predict its downstream performance after alignment and quantization.",
+        "picture_it": "Like examining the geological contours of a mountain range to know exactly how resilient a town built in the valley will be to weather.",
+        "key_term": "Loss Landscape: The multi-dimensional mathematical surface mapping model parameters to prediction error.",
+        "why_it_matters": "ML engineers can screen and select base models before spending time and money on alignment and quantization.",
+        "future_signal": "Model development is becoming more scientifically predictable, reducing the reliance on costly trial-and-error fine-tuning.",
+        "ask": "Can these loss landscape features be computed efficiently enough to use as an automated filter in large model search pipelines?"
+      },
+      "date": "2026-12-14"
+    },
+    {
+      "arxiv_id": "2612.18627v1",
+      "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+      "url": "https://arxiv.org/abs/2612.18627v1",
+      "authors": [
+        "Yixian Zhang",
+        "Yi Nie",
+        "Zuojun Li",
+        "Huanming Zhang",
+        "Jing Wei",
+        "Zhipeng Hu",
+        "Wenbo Li",
+        "Jiakai Zhou",
+        "Ke Cheng",
+        "Xu Fu",
+        "Zhijun Chen",
+        "Chunyang Zhu",
+        "Xin Xu",
+        "Jiaji Rao",
+        "Xi Luo",
+        "Lei Ke",
+        "Wenhao Tang",
+        "Qiuyi Gu",
+        "Xu Chen",
+        "Rui Ao",
+        "Kangyu Li",
+        "Minhang Huang",
+        "Chao Chen",
+        "Yuzhuo Miao",
+        "Jialin Zhang",
+        "Baodong Wu",
+        "Quanlu Zhang",
+        "Boxun Li",
+        "Wenbo Ding",
+        "Yu Wang",
+        "Feng Gao",
+        "Chao Yu"
+      ],
+      "abstract": "Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories. Compact open-weight VLMs run far faster but lag sharply on manipulation, while direct training over unconstrained coding obscures what drives generalist control. We study the action-and-feedback layer between a VLM and robot hardware, termed the Agent-Robot Interface (ARI), and uncover a bias-variance trade-off. Missing primitives or closed-loop feedback cause approximation bias, whereas redundant APIs and unconstrained coding inflate finite-data learning variance. Balancing both reveals an inverted-U effect of ARIs favoring a Minimal-Complete ARI (Min ARI) regime near expressivity saturation. Within this regime, manipulation reduces to core primitives governed by semantic-spatial grounding, 3D relative motion, and closed-loop self-correction, enabling zero-shot transfer to unseen benchmarks and physical robots. Guided by these findings, we introduce Lento 1.0, an open-weight RUA built on Qwen3.8-27B at a concrete Min ARI via pure-simulation closed-loop SFT on 6.6k trajectories without RL or real-robot data. Lento internalizes all three capabilities without explicit CoT over compact structured inputs and outputs. At runtime, RUAInfer combines cloud and cloud-edge acceleration to cut turn-to-turn latency. Across eight simulation benchmarks spanning four seen and six unseen splits, six general multimodal benchmarks, and three physical robots covering cluttered manipulation, disturbance recovery, and unseen tasks such as Sudoku, Lento outperforms open-weight RUAs and approaches GPT-6 Astra while preserving general knowledge, achieving 0.89s network-excluded real-world end-to-end latency, over 10x faster than GPT-6 Astra.",
+      "theme": "AI agents",
+      "emoji": "🤖",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 4
+      },
+      "overall": 4.2,
+      "card": {
+        "in_short": "Lento 1.0 is an open-weight robot generalist agent built on a minimal interface that achieves fast, real-time closed-loop control.",
+        "picture_it": "Like a racecar driver with a streamlined dashboard who reacts instantly to the track without stopping to read a long instruction manual.",
+        "key_term": "Minimal-Complete ARI: The optimal balance of robot API primitives that maximizes task expressivity while minimizing learning complexity.",
+        "why_it_matters": "Developers can run fast, high-performance generalist robotics locally without relying on expensive, slow cloud-based vision models.",
+        "future_signal": "Embodied AI is moving from heavy, multi-step reasoning models toward lean, unified vision-action interfaces operating in real time.",
+        "ask": "How does Lento handle complex multi-step reasoning tasks without a verbose chain-of-thought process?"
+      },
+      "date": "2026-12-14"
+    }
+  ]
+}
