@@ -1,0 +1,253 @@
+{
+  "date": "2026-12-18",
+  "picks": [
+    {
+      "arxiv_id": "2612.28288v1",
+      "title": "Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data",
+      "url": "https://arxiv.org/abs/2612.28288v1",
+      "authors": [
+        "Hadi Tavassol",
+        "Wujing Xian",
+        "Eric First",
+        "Shashir Reddy",
+        "Vahab Mirrokni",
+        "MohammadHossein Bateni"
+      ],
+      "abstract": "Large language models (LLMs) are becoming central tools in scientific discovery. We present a chemically grounded agentic nuclear magnetic resonance (NMR) elucidation pipeline that assigns molecular connectivity from a formula and experimental 1D data ($^{1}\\text{H}$, $^{13}\\text{C}$), reducing errors by verifying each candidate via forward simulation, which single-pass solvers lack and spectral libraries cannot offer for novel compounds. It pairs physics-guided simulation with a modular Gemini agent and simulated 2D correlations (COSY, HSQC, HMBC, NOESY) to aid structure elucidation and verification. Forward simulation achieves 0.101-0.168 ppm non-labile $^{1}\\text{H}$ mean absolute error (MAE) across four datasets. On a 20-compound experimental inverse-problem benchmark designed to challenge the base agent, standalone models score 50.0%-80.0% exact match, reflecting frontier LLMs' growing capability in chemistry. Without web or database access, the agentic pipeline (operated by an Agents Team with Gemini 4 Argon) reaches 95.0% (19/20) Top-1 and 100.0% (20/20) Top-3 exact match (mean Morgan Tanimoto 0.98), nearly saturating the benchmark and demonstrating capabilities for frontier structure elucidation. A 2$\\times$2 ablation on Gemini 4 Argon suggests this lift requires both multi-agent reasoning and the NMR verifier (single agent with verifier 65.0%; Agents Team without verifier 35.0%). Deeper Search stress-tests ambiguous predictor-agent picks against 10.26$\\times$ more close contenders on average without changing Top-1 accuracy, and localized parity analysis separates isomers whose global shift errors differ by only 0.045-0.069 ppm ($^{1}\\text{H}$) and 0.15-0.28 ppm ($^{13}\\text{C}$). We release the reference specification, benchmark dataset, and Antigravity Teamwork guides in the Supplementary Information to regenerate and adapt a variant of the pipeline.",
+      "theme": "AI for science & deeptech",
+      "emoji": "🔬",
+      "scores": {
+        "novelty": 5,
+        "rigor": 5,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 5.0,
+      "card": {
+        "in_short": "This paper presents an AI agent system that determines complex molecular structures from experimental lab data by continuously verifying candidates with physics simulations.",
+        "picture_it": "Like a detective who tests every suspect's alibi against physical laws before accusing them.",
+        "key_term": "NMR data: Measurements of how atomic nuclei behave in a magnetic field, used to map a molecule's structure.",
+        "why_it_matters": "Drug discovery teams can identify unknown chemical compounds faster and with significantly fewer errors.",
+        "future_signal": "AI systems are moving from passive text generators to rigorous scientific collaborators that cross-check their own logic.",
+        "ask": "How does your system handle entirely novel molecular structures that have no close relatives in training data?"
+      },
+      "date": "2026-12-18"
+    },
+    {
+      "arxiv_id": "2612.26114v1",
+      "title": "Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution",
+      "url": "https://arxiv.org/abs/2612.26114v1",
+      "authors": [
+        "Jin Cao",
+        "Wenkun He",
+        "Shixun Huang",
+        "Haonan Ge",
+        "Yunze Liu",
+        "Jing Wang",
+        "Yunong Liu",
+        "Peter Yichen Chen",
+        "Zhen Dong",
+        "Yuke Zhu",
+        "Linxi \"Jim\" Fan",
+        "Song Han",
+        "Han Cai"
+      ],
+      "abstract": "A visually convincing real-to-sim replay does not guarantee a controller will survive on physical hardware. For embodied agents, a digital twin pays off when it serves real-to-sim for sim-to-real--letting agents practice under realistic hardware quirks, deploy to the robot, and use real logs to refine the twin. We present Narcissus, an open-source framework for any-video, any-robot real-to-sim built for sim-to-real agent evolution. From ordinary robot video and known robot geometry (with joint or depth logs when available), Narcissus decouples fast physics from offline path-traced camera optics, unifies rigid bodies with elastic plush, cables, and thin sheets in one weld-free friction solver, and pairs a configurable hardware stress suite and autonomous recovery with real-feedback calibration. Across diverse tabletop, bimanual, mobile, and humanoid robots, Narcissus builds faithful twins where blind vision-language judges classify real and rendered frames near chance, an unmodified $π_{0.5}$ policy runs zero-shot, and a harness-equipped coding agent passes physics and visual checks that the base model fails unaided. On our bimanual YAM workstation, failure-driven rule evolution solves full-board tile assembly in simulation without weight updates, and calibrating once on a single physical mosaic transfers unmodified to five unseen layouts with zero safety halts or human resets, while zero-shot and one-shot real-to-sim baselines fail on hardware.",
+      "theme": "Robotics & embodied AI",
+      "emoji": "🦾",
+      "scores": {
+        "novelty": 5,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.8,
+      "card": {
+        "in_short": "This open-source framework creates high-fidelity digital twins of robots from ordinary videos, enabling physical agents to train safely in simulation before real-world deployment.",
+        "picture_it": "Like a flight simulator that renders realistic weather and turbulence so pilots can practice emergencies safely.",
+        "key_term": "Real-to-Sim: The process of converting real-world video and sensor logs into a virtual environment for training.",
+        "why_it_matters": "Robotics companies can train machines on complex physical tasks without risking expensive hardware damage.",
+        "future_signal": "Getting robots to work in the physical world will rely less on manual programming and more on automated simulation testing.",
+        "ask": "How accurately does your physics engine handle deformable objects like cables and cloth compared to rigid metal parts?"
+      },
+      "date": "2026-12-18"
+    },
+    {
+      "arxiv_id": "2612.22941v1",
+      "title": "Scaling Native Robot Control in Foundation Models from Pre-Training to Real-Time Deployment",
+      "url": "https://arxiv.org/abs/2612.22941v1",
+      "authors": [
+        "Manyuan Zhang",
+        "Pingrui Zhang",
+        "Jinjia Lin",
+        "Guanglu Wan",
+        "Jie Hu"
+      ],
+      "abstract": "Frontier models such as GPT-6 Astra show that vision-language models (VLMs) can control robots natively as robot-use agents (RUAs), directly outputting end-effector pose targets in native token space without external harnesses or continuous action heads. Yet existing open-weight RUAs apply RL directly to base VLMs without embodied pre-training or multi-task SFT, limiting generalization while requiring slow, multi-second chain-of-thought (CoT) reasoning at every step. We present SPAR (Scaling Pre-training for native Agentic Robot-use), a full-pipeline training paradigm and real-time inference system spanning Continual Pre-Training (CPT), Multi-Task Multimodal Co-SFT, Multi-Turn Agentic RL, and Sub-100 ms Edge Deployment. Our closed-loop physical data engine converts ~500K real-robot trajectories across 7 hardware platforms (~16B unique robot tokens) and 7 simulation suites into replay-verified multi-turn action dialogues. Starting from Qwen3.5-9B, we train SPAR via two-stage embodied CPT (~45B joint tokens), 278K-context Co-SFT, and KL-regularized multi-turn RL with Frontier-Discounted Policy Optimization (FDPO). Despite 3x fewer parameters than PEAR-27B, SPAR-9B reaches 99.55% (zero-CoT Fast) and 99.15% (Think) on LIBERO, 89.71% on LIBERO-Plus, 80.25% on OOD LIBERO-Pro (+27.0 pp over pi_0.5), and 12.27% overall on full dual-arm RoboDojo with non-zero success on 24/54 tasks (2.95x PEAR-27B), while improving 16-benchmark VLM accuracy by +5.09 pp over Base. Scaling to Qwen3.8-27B lifts full RoboDojo to 16.20% overall with non-zero success on 26/54 tasks and VLM accuracy to 76.85% (+6.18 pp over Base). Full-lifecycle training internalizes 3D spatial control from System 2 into System 1: zero-CoT outperforms Think mode on LIBERO and LIBERO-Pro, and runs at 92.0 ms/step (>10 Hz, 12.3x speedup) on one consumer RTX 5090D GPU.",
+      "theme": "Robotics & embodied AI",
+      "emoji": "🦾",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 5
+      },
+      "overall": 4.25,
+      "card": {
+        "in_short": "This research introduces a training pipeline that teaches vision-language models to control robots natively and rapidly in real time without external action tools.",
+        "picture_it": "Like teaching a driver to react instantly out of muscle memory rather than stopping to calculate every turn.",
+        "key_term": "End-effector pose: The precise 3D position and orientation of a robot's gripping tool in space.",
+        "why_it_matters": "Smart home and industrial robots can execute complex, multi-step tasks with much lower latency and higher reliability.",
+        "future_signal": "Robot brains are shifting from slow, multi-step reasoning models to fast, reflex-like neural execution.",
+        "ask": "How do you prevent safety hazards when the model switches from deliberate planning to high-speed reflex execution?"
+      },
+      "date": "2026-12-18"
+    },
+    {
+      "arxiv_id": "2612.28879v1",
+      "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+      "url": "https://arxiv.org/abs/2612.28879v1",
+      "authors": [
+        "Zidong Wang",
+        "Bolun Wang",
+        "Zile Wang",
+        "Runjia Qian",
+        "Guanjie Chen",
+        "Fan Xie",
+        "Xiaoyang Tang",
+        "Yaokun Li",
+        "Yuhan Zhou",
+        "Xingyu Lai",
+        "Zeyu Lu",
+        "Xiangyuan Xue",
+        "Fan Wu",
+        "Yunyi Li",
+        "Zexiang Liu",
+        "Fei Kang",
+        "Mengyin An",
+        "Yaohui Wang",
+        "Wanli Ouyang",
+        "Yang Liu",
+        "Yangguang Li"
+      ],
+      "abstract": "Robot manipulation requires precise motion and the ability to revise a plan when the scene changes or a motion fails. Vision-language-action (VLA) and world-action models (WAMs) learn short-horizon actions. Robot-use agents extend pretrained vision-language models (VLMs) to multi-turn control, often delegating perception and grasping to external modules or producing step-level actions with limited access to calibrated 3D geometry. We present \\textbf{Native-RUA}, an open-weight VLM post-trained to write executable Python subgoals from RGB views and robot state. The VLM localizes targets in 2D, and calibrated camera geometry lifts those points to 3D anchors for object-relative motion. Guarded execution returns fresh observations and structured receipts at subgoal completion or motion anomalies. State-versioned memory carries forward usable 3D anchors and marks older observations for refresh after the scene changes. We curate robot trajectories and train the VLM to use general robot primitives through continual pre-training, supervised fine-tuning (SFT), and iterative online reinforcement learning with consolidation SFT. Native-RUA-9B achieves 51.3\\% success on RoboDojo, 55.6\\% on randomized RoboTwin~2.0 scenes after clean-only training, and 84.4\\% mean success across LIBERO, LIBERO-PRO, and LIBERO-Plus. Physical dual-arm demonstrations show the runtime operating on calibrated hardware. Keywords: Robot-use-agent, Agentic embodied intelligence.",
+      "theme": "AI agents",
+      "emoji": "🤖",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 4
+      },
+      "overall": 4.2,
+      "card": {
+        "in_short": "This framework updates vision-language models to write executable Python code that guides robots, allowing them to adapt when physical scenes change unexpectedly.",
+        "picture_it": "Like a chef who rewrites the recipe halfway through because an ingredient is missing.",
+        "key_term": "Subgoal: A smaller, intermediate objective that a robot must achieve to complete a larger task.",
+        "why_it_matters": "Robots will become more autonomous in messy, unpredictable environments like homes or unstructured warehouses.",
+        "future_signal": "Embodied AI is moving beyond rigid motion scripts toward flexible software agents that can reason about physical space.",
+        "ask": "How does the robot recover when a generated Python script fails midway through execution due to a physical slip?"
+      },
+      "date": "2026-12-18"
+    },
+    {
+      "arxiv_id": "2612.26190v1",
+      "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
+      "url": "https://arxiv.org/abs/2612.26190v1",
+      "authors": [
+        "Seohyun Lee",
+        "Dohwan Ko",
+        "Jihwan Park",
+        "Jinyoung Park",
+        "Sihyeon Kim",
+        "Joonmyung Choi",
+        "Jaewon Chu",
+        "Heera Kim",
+        "Noo-ri Kim",
+        "Minho Kim",
+        "Hyunwoo J. Kim"
+      ],
+      "abstract": "Adapting Video Large Language Models (VideoLLMs) to new domains and tasks requires large-scale training data comprising relevant videos and reliable annotations, yet manually constructing such data is labor-intensive and prohibitively expensive. Recent agentic pipelines automate video annotation using LLM-based agents, but typically rely on pre-collected video pools and fixed annotation policies for quality control rather than feedback from the target VideoLLM. To address these limitations, we propose VideoFoundry, a self-evolving agentic data engine that jointly automates video collection and annotation to construct domain-relevant training data for a target benchmark with minimal human intervention. VideoFoundry comprises a video collector that retrieves videos from YouTube using benchmark descriptions and a video annotator that generates annotations for the collected videos. The collector iteratively refines search queries based on verifier feedback, while the annotator refines annotation policies based on verifier assessments of the target VideoLLM's performance. Experiments with two backbone VideoLLMs on six benchmarks covering diverse domains, including robotics, medical applications, and video anomaly detection, demonstrate that VideoFoundry substantially improves target VideoLLM performance over agentic pipelines that rely on fixed annotation policies or pre-collected videos. Moreover, VideoFoundry outperforms human annotation by 10.9% while being 10.3x cheaper and 6.9x faster. Our code is available at https://mlv.kaist.ac.kr/VideoFoundry/.",
+      "theme": "AI agents",
+      "emoji": "🤖",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 4
+      },
+      "overall": 4.2,
+      "card": {
+        "in_short": "This self-evolving data engine automates video collection and annotation to build high-quality training datasets for video AI models much cheaper and faster than humans.",
+        "picture_it": "Like an automated film crew that films, labels, and edits its own training footage based on what the students need to learn.",
+        "key_term": "VideoLLM: A large language model extended to understand and reason about video content over time.",
+        "why_it_matters": "Developers can train specialized video AI models for medicine, security, and robotics without expensive manual labeling.",
+        "future_signal": "Data curation for complex modalities like video is becoming fully automated and driven by model performance feedback.",
+        "ask": "How do you ensure the automated data collector doesn't introduce subtle biases into the training video distribution?"
+      },
+      "date": "2026-12-18"
+    },
+    {
+      "arxiv_id": "2612.22542v1",
+      "title": "Hierarchical LLM-as-a-Judge for Enterprise Model Governance: Risk-Aware ML Release Decisions through Context Engineering",
+      "url": "https://arxiv.org/abs/2612.22542v1",
+      "authors": [
+        "Sumit Wadhwa",
+        "Victor Caetano",
+        "Ehsan Davani",
+        "Hemant Deshpande"
+      ],
+      "abstract": "Enterprise machine learning (ML) governance requires interpreting thousands of monitoring signals to assess release readiness. Although metric generation is increasingly automated, evidence interpretation, diagnosis, and release decisions remain largely dependent on human expertise. We present a hierarchical LLM-as-a-Judge framework for risk-aware ML release governance, representing, to our knowledge, one of the first reported industrial deployments of this approach across a portfolio of predictive ML models. A deterministic context-engineering layer calibrates approximately 1,000 signals per model against historical behavior and prioritizes them into structured scorecards. Three LLM stages perform model-level evidence synthesis, cross-model portfolio reasoning, and diagnostic assessment, incorporating portfolio-level findings into individual Go, Conditional-Go, or No-Go recommendations. Human reviewers retain final release authority. Across the same approximately 200 release decisions evaluated under three configurations, the full framework improves Go precision from 57% to 96% and Go recall from 17% to 80%, while reducing deferrals from 65% to 11% relative to naive prompting, with only one incorrect Go recommendation where the relevant evidence was available to the agent. In an enterprise deployment spanning approximately 40 models, committed portfolio review turnaround decreased from weeks to days with the same review team. We provide a statistical formulation, a hierarchical governance algorithm, an evaluation protocol, and safeguards designed to mitigate automation bias and preserve localized exceptions. The framework extends LLM-as-a-Judge to quantitative ML lifecycle management and demonstrates the potential of context engineering for scalable, human-supervised model governance.",
+      "theme": "AI products & people",
+      "emoji": "📱",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 4
+      },
+      "overall": 4.0,
+      "card": {
+        "in_short": "This hierarchical AI system evaluates thousands of model monitoring signals to help enterprises make reliable, risk-aware decisions about releasing machine learning models.",
+        "picture_it": "Like a board of senior risk officers reviewing thousands of safety metrics before clearing a new aircraft for flight.",
+        "key_term": "Context engineering: The practice of structuring and calibrating raw operational signals so an AI can interpret them accurately.",
+        "why_it_matters": "Large enterprises can safely accelerate software release cycles while maintaining strict quality and risk standards.",
+        "future_signal": "Corporate AI governance will increasingly rely on tiered AI systems that audit other machine learning models.",
+        "ask": "How do you prevent automation bias where human reviewers simply rubber-stamp the hierarchical judge's release recommendations?"
+      },
+      "date": "2026-12-18"
+    },
+    {
+      "arxiv_id": "2612.27983v1",
+      "title": "Contention-Aware On-Device LLM Inference with Quality-Predicted KV Cache Compression",
+      "url": "https://arxiv.org/abs/2612.27983v1",
+      "authors": [
+        "Minyoung Go",
+        "Taehyeong Park",
+        "MinJae Suh",
+        "Soeun Uhm",
+        "Jinkyu Lee",
+        "Yongjun Park"
+      ],
+      "abstract": "Smartphones, laptops, and embedded GPUs run LLM inference alongside other applications, including games, cameras, and computer vision pipelines, all of which compete for compute, memory, and thermal headroom. On a Galaxy S25 running Qwen2.5-1.5B with a commercial 3D game, the game's frame rate drops from 90 FPS to as low as 28 FPS, while LLM decode latency increases by 3.5x. Under severe memory pressure, the OS often terminates one of the processes. Existing LLM inference engines (e.g., llama.cpp) rely on fixed policies and are unaware of co-runners. To address this challenge, we present a general-purpose runtime framework that dynamically adjusts the LLM's GPU and KV cache usage to mitigate this contention. To prevent context-dependent quality degradation, our framework dynamically selects a compression policy using a Quality Cost Function (QCF) that predicts the quality retained at runtime. It further employs QCF gating to refuse compression when severe quality loss is predicted even with the best policy. On the same Galaxy S25 setup running the 3D game alongside LLM inference, our framework maintains the game frame rate at 95.6% or more of its standalone level, whereas llama.cpp allows it to drop to 41.9% at an 8K context. Furthermore, under memory pressure scenarios where the OS would otherwise terminate a running process, our framework prevents such out-of-memory (OOM) terminations. With an overhead of at most 0.5% of decode time, QCF retains at least 91% of the best policy's accuracy across all evaluated models and benchmarks, whereas a static policy retains as little as 3% in the worst case. QCF gating with a threshold of 0.20 refuses compression for 26% of requests (83% on BFCL) and further improves accuracy by 12.1 pp on average (48.1 pp on BFCL).",
+      "theme": "Efficient AI & chips",
+      "emoji": "🔌",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 4
+      },
+      "overall": 4.0,
+      "card": {
+        "in_short": "This runtime framework dynamically compresses an AI's memory cache on consumer devices when running alongside heavy apps like 3D games to prevent lag and crashes.",
+        "picture_it": "Like a smart traffic controller that reroutes heavy trucks when an ambulance needs the road.",
+        "key_term": "KV cache: The memory structure an AI model uses to store previous tokens and speed up generation.",
+        "why_it_matters": "Users can run advanced AI assistants locally on phones and laptops without tanking game performance or crashing the operating system.",
+        "future_signal": "On-device AI will require resource-aware operating systems that negotiate compute dynamically between LLMs and graphical apps.",
+        "ask": "What determines the threshold where your system completely refuses to compress the memory cache to protect output quality?"
+      },
+      "date": "2026-12-18"
+    }
+  ]
+}
