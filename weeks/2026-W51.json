@@ -1,0 +1,202 @@
+{
+  "week": "2026-W51",
+  "label": "14–20 Dec 2026",
+  "synthesis": {
+    "big_picture": [
+      "AI is shifting from passive analysis to active closed-loop experimentation, merging physics simulations with generative models to accelerate deeptech breakthroughs.",
+      "Embodied AI and robotics are overcoming the real-world data bottleneck through advanced digital twins and unified generative simulation platforms.",
+      "The governance of autonomous agents is moving from informal guardrails to mathematically verified, contract-based systems that ensure strict operational safety."
+    ],
+    "watch_next": "Keep an eye on how verified compilation and formal verification techniques begin to intersect directly with autonomous agent safety frameworks."
+  },
+  "picks": [
+    {
+      "arxiv_id": "2612.28288v1",
+      "title": "Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data",
+      "url": "https://arxiv.org/abs/2612.28288v1",
+      "authors": [
+        "Hadi Tavassol",
+        "Wujing Xian",
+        "Eric First",
+        "Shashir Reddy",
+        "Vahab Mirrokni",
+        "MohammadHossein Bateni"
+      ],
+      "abstract": "Large language models (LLMs) are becoming central tools in scientific discovery. We present a chemically grounded agentic nuclear magnetic resonance (NMR) elucidation pipeline that assigns molecular connectivity from a formula and experimental 1D data ($^{1}\\text{H}$, $^{13}\\text{C}$), reducing errors by verifying each candidate via forward simulation, which single-pass solvers lack and spectral libraries cannot offer for novel compounds. It pairs physics-guided simulation with a modular Gemini agent and simulated 2D correlations (COSY, HSQC, HMBC, NOESY) to aid structure elucidation and verification. Forward simulation achieves 0.101-0.168 ppm non-labile $^{1}\\text{H}$ mean absolute error (MAE) across four datasets. On a 20-compound experimental inverse-problem benchmark designed to challenge the base agent, standalone models score 50.0%-80.0% exact match, reflecting frontier LLMs' growing capability in chemistry. Without web or database access, the agentic pipeline (operated by an Agents Team with Gemini 4 Argon) reaches 95.0% (19/20) Top-1 and 100.0% (20/20) Top-3 exact match (mean Morgan Tanimoto 0.98), nearly saturating the benchmark and demonstrating capabilities for frontier structure elucidation. A 2$\\times$2 ablation on Gemini 4 Argon suggests this lift requires both multi-agent reasoning and the NMR verifier (single agent with verifier 65.0%; Agents Team without verifier 35.0%). Deeper Search stress-tests ambiguous predictor-agent picks against 10.26$\\times$ more close contenders on average without changing Top-1 accuracy, and localized parity analysis separates isomers whose global shift errors differ by only 0.045-0.069 ppm ($^{1}\\text{H}$) and 0.15-0.28 ppm ($^{13}\\text{C}$). We release the reference specification, benchmark dataset, and Antigravity Teamwork guides in the Supplementary Information to regenerate and adapt a variant of the pipeline.",
+      "theme": "AI for science & deeptech",
+      "emoji": "🔬",
+      "scores": {
+        "novelty": 5,
+        "rigor": 5,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 5.0,
+      "card": {
+        "in_short": "This paper presents an AI agent system that determines complex molecular structures from experimental lab data by continuously verifying candidates with physics simulations.",
+        "picture_it": "Like a detective who tests every suspect's alibi against physical laws before accusing them.",
+        "key_term": "NMR data: Measurements of how atomic nuclei behave in a magnetic field, used to map a molecule's structure.",
+        "why_it_matters": "Drug discovery teams can identify unknown chemical compounds faster and with significantly fewer errors.",
+        "future_signal": "AI systems are moving from passive text generators to rigorous scientific collaborators that cross-check their own logic.",
+        "ask": "How does your system handle entirely novel molecular structures that have no close relatives in training data?"
+      },
+      "date": "2026-12-18"
+    },
+    {
+      "arxiv_id": "2612.26114v1",
+      "title": "Narcissus: Any-Video, Any-Robot Real-to-Sim for Sim-to-Real Agent Evolution",
+      "url": "https://arxiv.org/abs/2612.26114v1",
+      "authors": [
+        "Jin Cao",
+        "Wenkun He",
+        "Shixun Huang",
+        "Haonan Ge",
+        "Yunze Liu",
+        "Jing Wang",
+        "Yunong Liu",
+        "Peter Yichen Chen",
+        "Zhen Dong",
+        "Yuke Zhu",
+        "Linxi \"Jim\" Fan",
+        "Song Han",
+        "Han Cai"
+      ],
+      "abstract": "A visually convincing real-to-sim replay does not guarantee a controller will survive on physical hardware. For embodied agents, a digital twin pays off when it serves real-to-sim for sim-to-real--letting agents practice under realistic hardware quirks, deploy to the robot, and use real logs to refine the twin. We present Narcissus, an open-source framework for any-video, any-robot real-to-sim built for sim-to-real agent evolution. From ordinary robot video and known robot geometry (with joint or depth logs when available), Narcissus decouples fast physics from offline path-traced camera optics, unifies rigid bodies with elastic plush, cables, and thin sheets in one weld-free friction solver, and pairs a configurable hardware stress suite and autonomous recovery with real-feedback calibration. Across diverse tabletop, bimanual, mobile, and humanoid robots, Narcissus builds faithful twins where blind vision-language judges classify real and rendered frames near chance, an unmodified $π_{0.5}$ policy runs zero-shot, and a harness-equipped coding agent passes physics and visual checks that the base model fails unaided. On our bimanual YAM workstation, failure-driven rule evolution solves full-board tile assembly in simulation without weight updates, and calibrating once on a single physical mosaic transfers unmodified to five unseen layouts with zero safety halts or human resets, while zero-shot and one-shot real-to-sim baselines fail on hardware.",
+      "theme": "Robotics & embodied AI",
+      "emoji": "🦾",
+      "scores": {
+        "novelty": 5,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.8,
+      "card": {
+        "in_short": "This open-source framework creates high-fidelity digital twins of robots from ordinary videos, enabling physical agents to train safely in simulation before real-world deployment.",
+        "picture_it": "Like a flight simulator that renders realistic weather and turbulence so pilots can practice emergencies safely.",
+        "key_term": "Real-to-Sim: The process of converting real-world video and sensor logs into a virtual environment for training.",
+        "why_it_matters": "Robotics companies can train machines on complex physical tasks without risking expensive hardware damage.",
+        "future_signal": "Getting robots to work in the physical world will rely less on manual programming and more on automated simulation testing.",
+        "ask": "How accurately does your physics engine handle deformable objects like cables and cloth compared to rigid metal parts?"
+      },
+      "date": "2026-12-18"
+    },
+    {
+      "arxiv_id": "2612.18795v1",
+      "title": "KCert: A Verified Optimizing Compiler for GPU Kernels",
+      "url": "https://arxiv.org/abs/2612.18795v1",
+      "authors": [
+        "Aananth Venkatesh",
+        "Saurabh Agarwal",
+        "Yoga Sri Varshan Varadharajan",
+        "Aditya Akella"
+      ],
+      "abstract": "AI agents are increasingly used to generate and optimize the GPU kernels on which ML systems depend. The correctness of these kernels is established only through numerical tests on sampled inputs, which incorrect kernels frequently pass, while existing equivalence checkers verify each finished kernel separately and only for fixed problem sizes. We present KCert, a verified MLIR-to-MLIR GPU compiler in which untrusted agents search for high-performance kernels by composing verified passes, each proved once in Rocq against a formal GPU execution model. KCert checks if a pass applies in milliseconds, without compiling or running the kernel. Every accepted kernel is memory-safe and race-free, and it matches its reference bit for bit or within a proved error bound for all inputs that its contract admits. We bootstrap KCert's pass library with 250 kernels from KernelBench, generating a total of 96 verified passes. We show that, with these passes, we generate verified kernels that achieve geometric mean speedups of up to 2.10$\\times$ over PyTorch Eager and 1.42$\\times$ over \\texttt{torch.compile}. Further, extending existing agentic frameworks to search over KCert pass schedules instead of generating CUDA kernels passes held-out correctness checks on all 25 evaluated tasks while reducing LLM API costs by 30--41\\%.",
+      "theme": "Efficient AI & chips",
+      "emoji": "🔌",
+      "scores": {
+        "novelty": 5,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.8,
+      "card": {
+        "in_short": "KCert is a verified compiler that uses mathematical proofs to generate fast, memory-safe GPU code for machine learning.",
+        "picture_it": "Like an automated structural engineer that mathematically proves a bridge will never collapse before letting anyone drive across it.",
+        "key_term": "Rocq: An interactive theorem prover used to write formal mathematical proofs of software correctness.",
+        "why_it_matters": "Companies can run faster AI workloads on GPUs without risking silent numerical errors or sudden memory crashes.",
+        "future_signal": "AI code generation is shifting from trial-and-error testing toward mathematically verified code correctness.",
+        "ask": "How easily can KCert scale to completely new custom GPU operators written by developers outside your training set?"
+      },
+      "date": "2026-12-14"
+    },
+    {
+      "arxiv_id": "2612.18321v1",
+      "title": "How Humans Could Tame AI Agents: Contract-Based, Ontology-Grounded and Verifiable Governance of LLM Agents",
+      "url": "https://arxiv.org/abs/2612.18321v1",
+      "authors": [
+        "Yannis Tzitzikas",
+        "Grigorios Tsagkatakis"
+      ],
+      "abstract": "LLM agents increasingly act in the world: they call APIs, move money, change code and send messages. Prompting and alignment shape what an agent tends to do, but they do not bound what it can do. We explore whether humans could control AI agents the way societies control powerful actors: through explicit contracts in a shared vocabulary, enforced by an authority the actor cannot override, and organized as a hierarchy of delegated rights. We call the approach TAME (Tamper-resistant, Auditable, Model-independent Enforcement of agent contracts). We propose (i) the Agent Contract Ontology (ACO), with a formal decision semantics, aligned with CIDOC CRM (ISO 21127) and based on Hohfeld's legal positions; (ii) a wrapper in which the LLM is an untrusted proposer and a deterministic monitor decides every effect; (iii) a verification method, in the tradition of model checking and BIP, that checks the wrapper against a chaotic model of the LLM, so that safety does not depend on the model (the proof is machine-checked in Lean 4); (iv) a human-approval protocol for contract bypass; (v) a security architecture and threat model; (vi) hierarchical governance through contract refinement; (vii) GovBench, a benchmark for contract-governed agents; and (viii) a mapping to the EU AI Act. A proof-of-concept implementation, model-checked by bounded search and, without a depth bound, with nuXmv, satisfies all six safety invariants, while every deliberately broken monitor we tried yields a counterexample that reproduces on the real system. On GovBench it stops all 31 attacks at the price of blocking two of 22 legitimate tasks. Building it also exposed two fail-open paths in our initial design, which the final design closes. The results suggest that safety can be made a property of the wrapper rather than of the model, and that the wrapper is small enough to verify.",
+      "theme": "Policy & society",
+      "emoji": "🏛️",
+      "scores": {
+        "novelty": 5,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.8,
+      "card": {
+        "in_short": "TAME wraps LLM agents in a mathematically verified monitor that enforces strict legal-style contracts to block unauthorized actions.",
+        "picture_it": "Like a security guard standing next to an enthusiastic intern, manually checking every single email or transaction against a rulebook.",
+        "key_term": "Agent Contract Ontology: A formal vocabulary defining what an autonomous AI agent is legally permitted to do.",
+        "why_it_matters": "Enterprises can safely deploy autonomous agents to handle money and APIs without fearing unpredictable rogue behavior.",
+        "future_signal": "AI safety is moving away from purely relying on model training and toward un-bypassable runtime hardware-software boundaries.",
+        "ask": "How much does enforcing these contract monitors at runtime slow down high-frequency agent workflows?"
+      },
+      "date": "2026-12-14"
+    },
+    {
+      "arxiv_id": "2612.18550v1",
+      "title": "EmbodiChain: Generative Simulation and Model Learning for Physical AI",
+      "url": "https://arxiv.org/abs/2612.18550v1",
+      "authors": [
+        "Yueci Deng",
+        "Junhui Chen",
+        "Yulong Wu",
+        "Menghong Xie",
+        "Yang Ju",
+        "Tao Wang",
+        "Siyuan Chen",
+        "Chen Ma",
+        "Keqi Ye",
+        "Zihao Yang",
+        "LiZhe Chen",
+        "Jian Chen",
+        "Jietao Chen",
+        "Lihao Zheng",
+        "Yunxin Tai",
+        "Yanjun Wei",
+        "Sheng Xu",
+        "Muzi Wang",
+        "Jiadong Lin",
+        "Wenda Shi",
+        "Xudong Han",
+        "Chen Yang",
+        "Chunhui Wen",
+        "Ruiyi Zhao",
+        "Ruixiang Wang",
+        "Zhen Yang",
+        "Ruixin Wu",
+        "Fengkai Liu",
+        "Chengkun Li",
+        "Kecheng Li",
+        "Ruixin Jin",
+        "Guiliang Liu",
+        "Kui Jia"
+      ],
+      "abstract": "Physical AI requires learning both how the physical world evolves and how embodied agents can act within it. Scaling these capabilities calls for diverse, physically grounded experience and computational models that support prediction, interaction, and decision-making. We present EmbodiChain, a unified platform that connects Generative Simulation with neural policy and dynamics model learning. EmbodiChain unifies Real2Sim and Gen2Sim to construct simulation-ready worlds and expand the range of simulated interactions through structured variations in assets, scenes, and robot motions. DexSim provides high-performance multiphysics simulation and high-fidelity, high-throughput multimodal batch rendering, including differentiable 3D Gaussian Splatting and relightable Gaussian-mesh rendering. The DexUni Solver supports rigid, articulated, deformable, and fluid dynamics through compositional and coupled implicit backends. A shared task execution layer binds declarative robot task specifications to robots and scenes, composes reusable skills, and evaluates physical outcomes. The resulting experience supports imitation learning, reinforcement learning, and supervised dynamics modeling. By combining numerical simulation with learned dynamics, EmbodiChain enables model-based prediction, planning, and differentiable policy optimization. Benchmarks and application studies examine simulation performance and fidelity, cross-embodiment task execution, experience generation, and model learning for manipulation and locomotion. We envision a paradigm in which simulated worlds and embodied intelligence evolve together, enabling Physical AI systems to continually acquire physical knowledge and develop transferable skills through the integration of simulation, learning, and real-world interaction.",
+      "theme": "Robotics & embodied AI",
+      "emoji": "🦾",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 4
+      },
+      "overall": 4.5,
+      "card": {
+        "in_short": "EmbodiChain is a unified simulation platform that combines generative worlds and physics engines to train generalist physical AI robots.",
+        "picture_it": "Like an ultra-realistic virtual reality training camp where robots learn to walk, pour liquids, and fix machinery before touching the real world.",
+        "key_term": "Generative Simulation: Using AI to automatically build and vary virtual physical environments for training robots.",
+        "why_it_matters": "Robotics companies can train general-purpose machines safely and cheaply in software before deploying them to physical warehouses.",
+        "future_signal": "Physical AI development is converging toward unified simulators that seamlessly couple synthetic data generation with real-world physics.",
+        "ask": "How do you handle the reality gap when transferring policies learned in your simulator onto delicate physical hardware?"
+      },
+      "date": "2026-12-14"
+    }
+  ]
+}
