@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-21",
+  "picks": [
+    {
+      "arxiv_id": "2612.28759v1",
+      "title": "What Do Additional Agents Buy? A Controlled Comparison of Single- & Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2612.28759v1",
+      "authors": [
+        "Max Ruiz Luyten",
+        "Rahul Duggal",
+        "Tomas Pfister",
+        "Mihaela van der Schaar",
+        "Jinsung Yoon"
+      ],
+      "abstract": "Should developers optimize a single-agent system (SAS) or build a multi-agent system (MAS)? Intuition suggests that additional agents, through specialized workflows and separate context windows, should improve performance by scaling test-time compute, dividing subtasks, and avoiding context contamination; we ask whether an optimized SAS can match those gains on modern backbones. We compare optimized SAS and MAS across reasoning, business automation, document research, and software engineering tasks with Claude Sonnet 4.6 and 5, Gemini 3.8 Flash, and Qwen3-235B. With the newest models tested (Sonnet 5 and Gemini 3.8 Flash), SAS match or beat every MAS across our benchmarks, usually at lower cost (up to three times cheaper) and up to three times lower median latency. In fact, when an optimizer can build either, it explores both but usually returns a SAS, as SAS candidates score best. More generally, on these models, no MAS outperforms running the same workflow in one context, provided the SAS uses the same test-time compute. On SWE-bench Lite, WideSearch, ADRS, and SkyDiscover, our SAS also match or beat human-designed published MAS, including recent systems reporting state-of-the-art or expert-level results. Across all settings, a MAS outperforms the best SAS only on the older or weaker backbones, Sonnet 4.6 and Qwen3-235B, where fresh subagent contexts counteract early stopping or accuracy plateaus on long trajectories. These results support a practical default on modern backbones: optimize a SAS first, and add agents only when a controlled comparison shows that they help.",
+      "theme": "AI agents",
+      "emoji": "🤖",
+      "scores": {
+        "novelty": 5,
+        "rigor": 5,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 5.0,
+      "card": {
+        "in_short": "Researchers tested whether complex multi-agent systems beat well-optimized single agents and found that strong modern models perform better with a single agent.",
+        "picture_it": "Like running a small company with one versatile employee who handles everything in his head, rather than hiring ten managers who waste time emailing each other.",
+        "key_term": "Single-Agent System (SAS): an artificial intelligence setup where one model processes a task from start to finish within a single context window.",
+        "why_it_matters": "Engineering teams can drastically simplify their AI architectures and cut cloud costs by dropping unnecessary multi-agent scaffolding.",
+        "future_signal": "The industry will likely pivot from building sprawling agent swarms back toward deeply optimizing single, highly capable model instances.",
+        "ask": "What specific task complexity threshold makes you decide to split a workflow across multiple agents rather than keeping it in one?"
+      },
+      "date": "2026-12-21"
+    },
+    {
+      "arxiv_id": "2612.30179v1",
+      "title": "CyberStudio: From GPU to PPU -- A Software and Infrastructure Architecture for Physical Intelligence",
+      "url": "https://arxiv.org/abs/2612.30179v1",
+      "authors": [
+        "Peng Yin",
+        "Hairong Qu",
+        "Hongyu Ma",
+        "Kai Shi",
+        "Shiqi Zhao",
+        "Xin You",
+        "Yangmao Zhang",
+        "Yongsong Yang",
+        "Zhikang Su"
+      ],
+      "abstract": "CUDA gave researchers a common way to specify work on a GPU, unlocking predictable scaling laws for digital intelligence. Robotics uses that infrastructure to train models, yet deploying intelligence into factories and laboratories stalls on a deeper bottleneck: generating, verifying, and governing physical evidence. Whereas digital compute runs on uniform silicon, physical intelligence depends on three non-interchangeable sources of reality: human interaction, physics and neural simulation, and robotic execution. We define the Physical Processing Unit (PPU) as the GPU of the physical AI era and the fundamental execution unit of future physical intelligence. CyberStudio turns this abstraction into a programmable software and cluster architecture. Alongside GPU workers inside a Physical Compute Cluster, it unifies Human, Virtual, and Robotic PPUs under one typed workload contract, pairs them with the CyberPhysics measurement plane for simulator auditing and isolated hardware qualification, and grounds the stack in wearable tactile sensing via CyberGlove and tendon-driven dexterity via CyberDex. Taken together, CyberStudio delivers a full-stack closed loop for embodied AI: large-scale multimodal real-world data (egocentric stereo video, 3D body-hand trajectories, IMU, and 200 Hz bilateral tactile streams); CyberScribe for 4D digital twins with contact-grounded annotations and robot references; CyberMimic combining analytical physics and predictive world models for policy training and sim-to-real transfer; and CyberAgent for controlled-variable diagnostics and recursive self-improvement. By lowering the barrier from bespoke million-dollar labs to an open PPU stack, CyberStudio invites researchers, builders, and practitioners everywhere to engage in changing the world.",
+      "theme": "Robotics & embodied AI",
+      "emoji": "🦾",
+      "scores": {
+        "novelty": 5,
+        "rigor": 3,
+        "impact": 5,
+        "relevance": 4
+      },
+      "overall": 4.55,
+      "card": {
+        "in_short": "This paper introduces an architecture called the PPU and a software stack to unify human, virtual, and robotic compute for physical AI.",
+        "picture_it": "Like creating a standard electrical socket and circuit board that can power any robotic arm, digital simulation, or human telemetry device seamlessly.",
+        "key_term": "Physical Processing Unit (PPU): a standardized hardware and software abstraction layer designed to process non-interchangeable physical realities like sensors and actuators.",
+        "why_it_matters": "Robotics and embodied AI startups can escape bespoke infrastructure bottlenecks, accelerating how quickly physical machines learn real-world tasks.",
+        "future_signal": "Physical AI infrastructure is separating from pure digital GPUs, creating a dedicated hardware stack for machines that interact with the physical world.",
+        "ask": "How does your workload contract safely synchronize high-frequency tactile sensor streams with slower simulation models without causing lag?"
+      },
+      "date": "2026-12-21"
+    },
+    {
+      "arxiv_id": "2612.29874v1",
+      "title": "Orchelio: Priority-Aware, Prompt-Blind Routing across Local and Commercial LLMs",
+      "url": "https://arxiv.org/abs/2612.29874v1",
+      "authors": [
+        "Fumiaki Kan"
+      ],
+      "abstract": "Large language models (LLMs) vary widely in capability, cost, and latency, spanning local open-weight models and commercial APIs whose prices differ by two orders of magnitude. Frontier models earn their price on hard requests, but not every request is hard, so routing each request to a suitable model saves cost and time at little loss of accuracy. But existing routers optimise one trade-off, go stale as models change, split local from commercial models, or read the prompt. We present Orchelio, a router that matches each request to a model or combination of models across local and commercial LLMs under a user-set priority over quality, cost, and speed. Software on the user's machine classifies each request into a small set of categories and sends only a short feature record to a cloud service, which holds a centrally measured performance table and returns an execution plan to run locally with the user's own keys. Prompts and responses never reach the cloud. We test 30 open-weight and 10 commercial models on four benchmark families. Against always calling the most expensive commercial model, a balanced priority retains 95-98% of the accuracy at 2-20% of the cost on all four families, a saving of 80-98%; a priority on quality retains 99-102% of the accuracy at 71-83% of the cost on three of the four; and a priority on speed cuts response time to 42-56% on three families at 98-101% of the accuracy. On a 24 GB GPU, the balanced priority over the open-weight pool cut the measured GPU energy by 68% and the time by half against the best single model, at 87-97% of its accuracy. Such a coarse category loses little routing accuracy, and routing decisions hold across languages. Models change fast: two table rebuilds in a month each changed the best open-weight model in every category. Orchelio absorbs this by updating the table, not by retraining a router.",
+      "theme": "Efficient AI & chips",
+      "emoji": "🔌",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.55,
+      "card": {
+        "in_short": "Orchelio routes user prompts across local and commercial LLMs based on cost, speed, and quality preferences without ever exposing the prompt data.",
+        "picture_it": "Like a smart traffic controller that directs a bicycle, a sports car, or a freight truck depending on the weight of the cargo and the urgency of the trip.",
+        "key_term": "Prompt-Blind Routing: a request-routing mechanism that categorizes tasks and assigns models without reading or transmitting the underlying user prompt text.",
+        "why_it_matters": "Companies can slash their LLM API spending by up to 98% while maintaining high accuracy and keeping sensitive user data entirely private.",
+        "future_signal": "Hybrid architectures mixing local open-weight models with commercial APIs will become the default enterprise strategy for managing AI costs.",
+        "ask": "How do you handle feature classification on the local machine when a user's prompt mixes multiple domains or ambiguous intents?"
+      },
+      "date": "2026-12-21"
+    },
+    {
+      "arxiv_id": "2612.29781v1",
+      "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets",
+      "url": "https://arxiv.org/abs/2612.29781v1",
+      "authors": [
+        "T. J. Barton",
+        "DX Research Group"
+      ],
+      "abstract": "Current autonomous research systems follow two designs: single-model extended thinking that runs one continuous reasoning trace for hours per problem, or context-engineered multi-agent loops that pass growing narrative summaries across turns. We audit 809 long-context sessions (74,175 planner steps, 123,786 tool calls) and 44 cross-platform transcripts (82.14 MB). Exact file-edit recall stays flat through 510k active prompt tokens (98.11% above 500k versus 98.34% at 100k to 200k, $r = +0.0081$). Long sessions stall from Frame Lock. Past 200k transcript characters, one untested reduction stop cuts subsequent tool calls by 32.4%, and auto-compaction copies dead coordinate choices and unproved impossibility claims into every restart. We present Amnesic Orchestration, an operating method implemented in LABRAT and ChatSnap that discards assistant prose at episode and model boundaries. Short waves (97,067 median output tokens across 1,916 math episodes) coordinate across Gemini 4 Carbon, GPT-6.2/6.3 Astra, Claude Fable 5.2 / Opus 5.5, Nous Research Hermes 4 / Hermes Agent, and Qwen4 using 1.8k-token zero-LLM Carry seeds (Context Shedding), 50/50 full/amnesia splits, disjoint structural lenses, multi-ring code falsifiers, and zero-import [] Lean 4.37.0 kernel checks. Across 85 rounds, this method proved 2,032 zero-import Lean 4 theorems (<58s bare-kernel replay), including a 12-multiplication division-free monic cubic resultant over any commutative ring (cutting elliptic-curve ZK witness tables $3.73\\times$ from 817 to 219 columns), $< 2^{0.3400n}$ all-density modular subset-sum, and $3.18\\times 10^6\\times$ elliptic doubling-orbit compression.",
+      "theme": "AI agents",
+      "emoji": "🤖",
+      "scores": {
+        "novelty": 5,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 5
+      },
+      "overall": 4.5,
+      "card": {
+        "in_short": "The authors show that long AI reasoning sessions fail due to cluttered context windows, and clearing assistant prose periodically helps models solve hard math.",
+        "picture_it": "Like erasing a messy chalkboard between major problem-solving steps so you can focus on clean equations instead of old crossed-out notes.",
+        "key_term": "Context Shedding: the practice of discarding accumulated assistant prose and intermediate conversational baggage between reasoning waves to prevent performance degradation.",
+        "why_it_matters": "AI agents can run indefinitely on complex research and coding tasks without hitting context length bottlenecks or hallucinating from stale logs.",
+        "future_signal": "Autonomous research systems will adopt short, amnesic execution loops backed by formal verifiers rather than endless, sprawling chat threads.",
+        "ask": "How do you ensure crucial intermediate insights aren't lost when you shed context between model boundaries?"
+      },
+      "date": "2026-12-21"
+    },
+    {
+      "arxiv_id": "2612.30158v1",
+      "title": "Harnessing Frontier Models for Closed-Loop Driving",
+      "url": "https://arxiv.org/abs/2612.30158v1",
+      "authors": [
+        "Rodrigue de Schaetzen",
+        "Adam Sigal",
+        "Xingcheng Zhou",
+        "Dmitriy Rivkin",
+        "Edoardo Palladin",
+        "Roger Girgis",
+        "Luke Rowe",
+        "Liam Paull",
+        "Mario Bijelic",
+        "Felix Heide"
+      ],
+      "abstract": "Edge cases that induce driving policy failures in simulation can reveal what a policy needs to learn, but often do not provide the expert demonstrations needed to facilitate learning. Common approaches acquire these demonstrations either through reinforcement learning, which requires expensive per-scenario training, or human annotation, which is costly to scale. We instead propose to use the world knowledge and reasoning of frontier models to fill this gap: an agentic driving harness built on top of a multimodal foundation model which serves as a general-purpose solver for challenging scenarios that lack expert trajectories. Our framework, DriveTutor, equips a frontier model with generalized driving skills to reason about difficult situations and execute trajectories in closed-loop simulation. As frontier models are too costly to run onboard, we distill these trajectories and the agent's accompanying reasoning into a compact vision-language-action model that runs without the agent at inference. The DriveTutor harness enables Claude Opus 5.5 to improve from 15.8% to 65.3% completion rate on a held-out subset of HUGSIM, and from 27.9 to 69.0 in HD-Score, when compared against a naive baseline harness. Fine-tuning ReCogDrive on DriveTutor's expert trajectories and reasoning captions yields 51.2 HD-Score, versus 18.2 when fine-tuning on logged human driving. DriveTutor thus offers a scalable path from identifying rare failures to generating the demonstrations needed to learn from them. We will publicly release all code and models to support further research.",
+      "theme": "Robotics & embodied AI",
+      "emoji": "🦾",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 5
+      },
+      "overall": 4.25,
+      "card": {
+        "in_short": "Researchers built a system where frontier vision models solve difficult driving edge cases in simulation, generating training data for cheaper onboard models.",
+        "picture_it": "Like having an expert driving instructor sit in the passenger seat during dangerous simulator drills, then training a student driver on those exact lessons.",
+        "key_term": "Closed-Loop Simulation: an interactive virtual environment where a driving policy continuously takes actions that alter its future sensor observations.",
+        "why_it_matters": "Autonomous vehicle companies can synthetically generate rare training scenarios and expert demonstrations without relying on expensive human data collection.",
+        "future_signal": "Frontier models will increasingly serve as offline teacher engines that distill generalized reasoning into fast, lightweight edge models.",
+        "ask": "How do you mitigate the sim-to-real gap when distilling high-level frontier reasoning into a compact vision-language-action model?"
+      },
+      "date": "2026-12-21"
+    },
+    {
+      "arxiv_id": "2612.29759v1",
+      "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
+      "url": "https://arxiv.org/abs/2612.29759v1",
+      "authors": [
+        "Qinsi Wang",
+        "Wei Wen",
+        "Hancheng Ye",
+        "Jinghan Ke",
+        "Yifei Wang",
+        "Raghuraman Krishnamoorthi",
+        "Hai Helen Li",
+        "Yiran Chen",
+        "Qi Qian"
+      ],
+      "abstract": "Conventional test-time scaling generates complete reasoning paths, limits answer selection from final token outputs and relies on heuristic consensus to stop. We introduce Probability-Guided Reasoning(PGR), a paradigm that steers test-time compute using two intermediate probabilities read on demand: Answer Probability, estimating each candidate's likelihood of correctness, and Path Probability, predicting whether continuing the current path will succeed. Using both signals, PGR enables elastic inference across single-path control (including pre-reasoning candidate pruning, early stopping on high Answer Probability, and path failing on low Path Probability) and multi-path fusion weighted by Path Probability---adapting to arbitrary budgets and recovering correct answers never produced by any finished path without PGR. When raw probabilities are overconfident, a lightweight gated LoRA reader trained with cross-entropy calibrates both signals without modifying the frozen backbone, while stronger native calibration in larger LLMs lets even untrained PGR perform reliably. Across eight models from 1.7B to 816B parameters, PGR consistently outperforms voting baselines. On Banking77, it reaches about 95% accuracy with Glimmer-30B, roughly 16 percentage points above single-run CoT. It lifts Muse Spark Open (816B) by over 10 points on multi-turn τ^3-Banking and 9 points on long-context AA-LCR, or reaches same accuracy with 3x token efficiency on average. On GSM8K (Qwen3) and TextVQA (Qwen3-VL), it matches majority voting using <10% of its tokens.",
+      "theme": "Frontier LLMs & reasoning",
+      "emoji": "🧠",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 5
+      },
+      "overall": 4.25,
+      "card": {
+        "in_short": "Probability-Guided Reasoning uses intermediate mathematical probabilities during generation to decide when to stop, prune bad paths, or combine multiple answers efficiently.",
+        "picture_it": "Like a hiker checking a compass and weather probability at every trail split to decide whether to push forward, turn back, or combine paths.",
+        "key_term": "Answer Probability: an intermediate model signal that estimates the statistical likelihood that a given candidate reasoning path will yield the correct final answer.",
+        "why_it_matters": "AI systems can deliver high-accuracy reasoning results using a fraction of the computing power and time currently required.",
+        "future_signal": "Inference-time compute will become dynamically elastic, with models adjusting their reasoning depth on the fly based on real-time confidence scores.",
+        "ask": "How robust is your gated LoRA reader when applied to out-of-domain prompts where the base model is naturally overconfident?"
+      },
+      "date": "2026-12-21"
+    },
+    {
+      "arxiv_id": "2612.30682v1",
+      "title": "Strategy Discovery, APE-Systems and Provable Separation from Planless LLMs",
+      "url": "https://arxiv.org/abs/2612.30682v1",
+      "authors": [
+        "Colin Sandon",
+        "Kirill Brilliantov",
+        "Denys Pushkin",
+        "Samy Bengio",
+        "Emmanuel Abbe"
+      ],
+      "abstract": "The use of intermediate planning steps can significantly enhance the reasoning of LLMs. Two fundamental questions now arise: (1) how can models learn such latent steps when training data lacks explicit annotations or rewards for them, and (2) are these steps necessary at all, or can alternative or scaled training strategies with standard LLMs suffice? These questions are especially critical in scientific discovery, where abstract concepts are to be uncovered from specific solutions, and in long-horizon assistance tasks, where execution traces may mask the coordinating strategy. The key object of interest here is the latent solution strategy that renders a solution easier to generate. Whether a conventional plan, task decomposition, or proof strategy, we refer to such an algorithmic latent variable as a plan. This paper conducts a foundational study on models generating and conditioning on such latent plans. We first formalize the structural gap between planless and planning autoregressive models (such as LRMs with retained chain-of-thought). We prove a strong computational separation between these, showing that planless models cannot solve certain tasks in poly-time that planning models can. This gap cannot be bridged by better training strategies such as curriculum learning, unlike star-graph traversal. Planning models are thus strictly necessary for efficient reasoning. We then address the key challenge of learning latent plans without direct supervision. We introduce Abstractor--Planner--Executor Systems (APEs), which train three LLMs in a coordinated manner to abstract actionable plans from solution traces. We establish a formal separation between APEs and single LLMs: on a clique detection task, APEs learn the target solution distribution in poly-time, whereas poly-sized planless LLMs fail under computational hardness assumptions. Experiments validate this result.",
+      "theme": "Frontier LLMs & reasoning",
+      "emoji": "🧠",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 5
+      },
+      "overall": 4.25,
+      "card": {
+        "in_short": "This paper proves that AI models relying on explicit intermediate plans are fundamentally more powerful than planless models, and introduces a method to train them.",
+        "picture_it": "Like an architect who draws a structural blueprint before building a skyscraper, avoiding the trial-and-error chaos of stacking bricks blindly.",
+        "key_term": "Abstractor--Planner--Executor System (APE): a coordinated multi-model architecture that automatically extracts, plans, and executes latent algorithmic strategies from solution traces.",
+        "why_it_matters": "Developers can build AI systems capable of complex scientific discovery and long-horizon tasks that currently cause planless LLMs to fail.",
+        "future_signal": "Future AI architectures will hardcode structured planning phases directly into their core training paradigms rather than relying on unstructured text chains.",
+        "ask": "How do you ensure the Abstractor component discovers meaningful latent plans rather than overfitting to superficial patterns in training traces?"
+      },
+      "date": "2026-12-21"
+    }
+  ]
+}
