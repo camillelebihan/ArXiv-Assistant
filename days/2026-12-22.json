@@ -1,0 +1,245 @@
+{
+  "date": "2026-12-22",
+  "picks": [
+    {
+      "arxiv_id": "2612.35451v1",
+      "title": "$χ_0$: Empirical Laws Guide Atomistic Modeling at Scale",
+      "url": "https://arxiv.org/abs/2612.35451v1",
+      "authors": [
+        "Eric Qu",
+        "Tobias Kreiman",
+        "Kelvin Lee",
+        "Atul Thakur",
+        "Yutong Bai",
+        "Aditi S. Krishnapriyan"
+      ],
+      "abstract": "Computational modeling underpins advances across physics, chemistry, and materials science, and growing quantum mechanical datasets and compute create an opportunity for more general atomistic models. We show that empirical laws can systematically guide this scaling of resources, informing chemistry-dependent data sampling, compute-optimal model sizes, and hyperparameters, while also predicting how learned physical properties improve with scale. To study these scaling laws and efficiently leverage modern hardware, we develop $χ_0$, a graph-free model that learns atomic locality from data. With a single set of weights, $χ_0$ achieves state-of-the-art performance on both experimental and computational evaluations covering molecules, catalysts, and materials. We show that $χ_0$ deploys practically at scale: distillation produces faster models while retaining accuracy, and less than an hour of fine-tuning adapts the model to higher levels of theory, enabling modeling across electrolytes, catalyst surfaces, and billion-atom systems. As data and compute expand, pairing general architectures with empirical scaling laws offers a principled path to exploring new chemistries and objectives without costly redesign for each task. We hope $χ_0$ provides a framework for harnessing these growing resources and look forward to working with the community to push the frontier of data-driven chemistry. We open-source our models at https://ask-berkeley.github.io/chi .",
+      "theme": "AI for science & deeptech",
+      "emoji": "🔬",
+      "scores": {
+        "novelty": 5,
+        "rigor": 5,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 5.0,
+      "card": {
+        "in_short": "Researchers built a graph-free atomistic model called chi_0 that uses empirical scaling laws to predict chemical and material properties efficiently.",
+        "picture_it": "Like using a universal blueprint recipe to accurately scale up baking chemistry from a single cookie to an industrial factory.",
+        "key_term": "chi_0: A graph-free atomistic model that learns atomic locality from data to achieve state-of-the-art performance across molecules and materials.",
+        "why_it_matters": "Companies can rapidly simulate new materials and catalysts at scale without spending months on costly, task-specific redesigns.",
+        "future_signal": "Atomistic modeling is shifting from bespoke simulations toward data-driven, general-purpose architectures guided by strict empirical laws.",
+        "ask": "How do you ensure that empirical laws derived from current datasets generalize safely to entirely unseen chemical domains?"
+      },
+      "date": "2026-12-22"
+    },
+    {
+      "arxiv_id": "2612.34279v1",
+      "title": "LinTree: Hierarchical Tree Compression and Phase-Synchronized Prefixing for Constant-Cost Long-Context Inference",
+      "url": "https://arxiv.org/abs/2612.34279v1",
+      "authors": [
+        "Elisabeth Fink"
+      ],
+      "abstract": "Deploying open-weight large language models on book-length documents, large codebases, and extended reasoning traces is central to modern AI workflows, yet standard Transformer attention scales quadratically in compute and linearly in memory, overwhelming commodity GPUs as inputs grow. Existing linear-time alternatives force a steep trade-off: state-space models require pretraining from scratch, while retrofit methods such as attention distillation or token pruning either demand costly backbone fine-tuning or sacrifice exact factual recall. LinTree bridges this gap with a plug-and-play linearization adapter that converts frozen open-weight models into constant-trunk-cost systems without modifying base parameters. Attached after the first layer, LinTree uses a query-guided hierarchical tree to compress long inputs into a fixed $256$-token prefix, keeping downstream backbone compute constant regardless of context length and supporting split-compute deployments. Phase-synchronized positional indexing and a local copy-pointer mechanism preserve token order and verbatim recall without retraining the trunk. Adapting a frozen 27B model takes $\\sim 2.5$ hours ($1{,}000$ steps) on one 80GB GPU using $8$K-token sequences. Across Gemma-3-27B-IT, Mistral-7B, and Qwen3-14B variants, LinTree extrapolates to $128$K tokens: where full-context baselines exhaust memory or lose retrieval ability, it sustains high needle-in-a-haystack accuracy in under two seconds ($3.6\\times$--$15.1\\times$ faster), matches full-context single-document LongBench quality with lower perplexity, and resolves multi-hop and HashHop chains via iterative routing. Demo: https://huggingface.co/spaces/emfink/LinTreeGemma1B",
+      "theme": "Efficient AI & chips",
+      "emoji": "🔌",
+      "scores": {
+        "novelty": 5,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.8,
+      "card": {
+        "in_short": "LinTree is a plug-and-play adapter that compresses long documents into a fixed prefix, enabling fast, constant-cost long-context inference for frozen LLMs.",
+        "picture_it": "Like summarizing a thick textbook into a single cheat sheet so you never have to reread the whole volume for every question.",
+        "key_term": "LinTree: A plug-and-play linearization adapter that converts frozen open-weight models into constant-trunk-cost systems without modifying base parameters.",
+        "why_it_matters": "Product teams can handle book-length inputs and massive codebases cheaply on standard GPUs without retraining massive backbone models.",
+        "future_signal": "Costly quadratic attention bottlenecks are increasingly bypassed via modular architectural tricks rather than ground-up pretraining.",
+        "ask": "Does compressing long inputs into a fixed token prefix introduce blind spots in multi-hop reasoning over scattered details?"
+      },
+      "date": "2026-12-22"
+    },
+    {
+      "arxiv_id": "2612.32494v1",
+      "title": "Knowing the Patient Before Treating: ICU Foundation Models Built on Medical History",
+      "url": "https://arxiv.org/abs/2612.32494v1",
+      "authors": [
+        "Guangyi Zhang",
+        "Jana Lipkova",
+        "Theodore Pak",
+        "Amir Rahmani"
+      ],
+      "abstract": "Clinical care begins with history taking, yet existing ICU foundation models treat bedside prediction as anonymous signal processing and show how unstable a patient is rather than who is in the bed. We introduce the UCI Health ICU Foundation Model (UCI ICU FM), a complete end-to-end ICU foundation model trained on unbroken emergency-to-ICU records from 18,886 adults. Built on the UCI Health Critical Care dataset, UCI ICU FM structures pre-admission history from clinical text and coded data without treating missingness as negation and models continuous physiology and treatments to establish proactive prescribing, selective restraint, and early foresight. When bedside monitors stay silent, proactive prescribing catches needed treatments ahead of ordering even without the defining diagnosis, infers hospital care directly from chronic illness without home drug lists or priors, cuts ICU false alarms, and flags post-medication complications. Rather than imposing blanket bans, selective restraint suppresses high-risk contraindications, holds back hazardous first-line drugs during substitute therapy while preserving appropriate prescribing where clinicians routinely co-prescribe, and separates chronic baselines from acute crises at abnormal labs. Before vital signs fail, early foresight flags early vasopressor need, cardiac arrest, and death at arrival even from incomplete history or pre-arrival EHR records. Over the first 24 hours from arrival, patient history also prevents persistent drug misses and contraindicated prompts that neither continuous monitoring nor incomplete-history retraining can fix. Built on this single-center cohort, UCI ICU FM shows strong generalization and works well across 208 external hospitals even without fine-tuning. Without knowing who the patient is, no ICU foundation model can deliver safe critical care.",
+      "theme": "AI for health & food",
+      "emoji": "🧬",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 4
+      },
+      "overall": 4.3,
+      "card": {
+        "in_short": "The UCI ICU Foundation Model uses complete pre-admission patient history to provide proactive critical care, reduce false alarms, and improve safety.",
+        "picture_it": "Like an experienced doctor reviewing a patient's full medical chart before walking into the room, rather than guessing based only on the monitor.",
+        "key_term": "UCI ICU Foundation Model: An end-to-end ICU model trained on unbroken emergency-to-ICU records that structures pre-admission history and continuous physiology.",
+        "why_it_matters": "Hospitals can catch critical health drops and prevent medication errors hours before vital signs visibly fail.",
+        "future_signal": "Healthcare AI is moving away from anonymous, real-time signal processing toward deep historical profiling of individual patient trajectories.",
+        "ask": "How does the model handle situations where incoming emergency records contain missing, outdated, or completely fabricated patient history?"
+      },
+      "date": "2026-12-22"
+    },
+    {
+      "arxiv_id": "2612.35449v1",
+      "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
+      "url": "https://arxiv.org/abs/2612.35449v1",
+      "authors": [
+        " Sharpa",
+        " :",
+        "Shuai Chen",
+        "Yiming Chen",
+        "Yiyang Chen",
+        "Zhongxi Chen",
+        "Zhijie Deng",
+        "Xiaoyang Du",
+        "Haotian He",
+        "Xiao Huang",
+        "Jiachun Jin",
+        "Jiacheng Li",
+        "Yaping Li",
+        "Zhanhui Lin",
+        "Xiangcheng Liu",
+        "Zhihong Liu",
+        "Haonan Wang",
+        "Yiqing Wang",
+        "Xiaoqian Wu",
+        "Ziheng Xi",
+        "Xiao Xia",
+        "Wei Xiao",
+        "Congsheng Xu",
+        "Yi Yang",
+        "Mingzhe Ye",
+        "Wenchao Yue",
+        "Qi Zhang",
+        "Zhisheng Zheng",
+        "Jianbo Zhou",
+        "Zetong Zhou"
+      ],
+      "abstract": "Agentic robotics extends the capabilities of vision-language models (VLMs) from the digital realm to the physical world. However, directly relying on VLMs for physical execution often incurs high computational overhead and leads to open-loop control, which is particularly problematic in dexterous manipulation. We advocate for a two-level architecture for agentic dexterous manipulation, with a general-purpose VLM for semantic reasoning and an embodied foundation model for reactive physical control, and instantiate the latter as a Dexterous World-Language-Action (DexWLA) model. We design DexWLA around three core capabilities: (i) multi-granularity instruction following with diverse linguistic and visual prompts, (ii) heterogeneous data integration, from egocentric videos to teleoperated tactile recordings, and (iii) omni-world modeling with privileged information about physical dynamics across modalities. We also develop an agentic harness to connect DexWLA with the VLM through multimodal prompts and a critic, for real-time human-robot interaction and closed-loop recovery. As we scale egocentric video pre-training to 32k hours, DexWLA shows a more favorable scaling law on dexterous hand tasks than on parallel-jaw gripper tasks, with success rate gains 2.4x as large under matched downstream supervision. In simulation, DexWLA achieves state-of-the-art results on MoMaInf Kitchen10 with the 22-DoF Sharpa W01 hand, as well as Bench2Dex, DexJoCo, and RoboCasa-GR1. On the real-world Sharpa North platform, DexWLA runs at 25 Hz, achieves 65% zero-shot success rate on 10 diverse tasks, and outperforms the strongest baselines by up to 35% on 6 contact-rich tasks after fine-tuning. Our agentic system reacts to user interruptions in 146.6 ms on average. In a puzzle game with external disturbances, it completes 92.1% of puzzles, whereas a Code as Policy baseline completes only 55.6%.",
+      "theme": "Robotics & embodied AI",
+      "emoji": "🦾",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 5
+      },
+      "overall": 4.25,
+      "card": {
+        "in_short": "DexWLA combines a reasoning VLM with a reactive embodied foundation model to enable advanced, closed-loop dexterous robotic manipulation.",
+        "picture_it": "Like a master chef combining a high-level recipe plan with lightning-fast, reflexive finger movements to handle slippery ingredients.",
+        "key_term": "DexWLA: A Dexterous World-Language-Action model that integrates multimodal data and privileged physical dynamics for reactive robotic control.",
+        "why_it_matters": "Robot manufacturers can deploy general-purpose hands that adapt smoothly to unexpected physical disturbances and human interruptions.",
+        "future_signal": "Embodied AI is successfully dividing labor between slow semantic reasoning modules and ultra-fast reactive execution loops.",
+        "ask": "What are the hardware wear-and-tear implications of running high-frequency 25 Hz reactive control loops on complex multi-joint hands?"
+      },
+      "date": "2026-12-22"
+    },
+    {
+      "arxiv_id": "2612.35514v1",
+      "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+      "url": "https://arxiv.org/abs/2612.35514v1",
+      "authors": [
+        "Runpei Dong",
+        "Xialin He",
+        "Saurabh Gupta",
+        "C. Karen Liu"
+      ],
+      "abstract": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills verified reflections, tools, and skills into transferable context without weight updates. We present SIMON, built on code as self-improving motion synthesis: it writes 50 Hz whole-body motion programs, executes them via a physical verifier (our odometry-aware global tracker HERO-S), diagnoses failures, and distills skills. From scratch, with language specifications and no motion priors or walking policy, SIMON solves 98.4% of 1,856 simulated scenes in one session/group (100.0% across eight), beating a learned-walking agent (76.5%) and a local tracker (56.6%). Transferred context lifts first-attempt manipulation success from 34.7% to 77.3% (vs. 20.7% isolated). On public benchmarks with onboard vision, zero demos, and zero weight updates, SIMON solves 89/90 SIMPLE layouts agent-free over HERO-S (90/90 online, vs. 87/90 ATLAS, 84/90 best 100-demo policy) and reaches 48.3% on 40-task HumanoidDojo under disclosed low-level control (vs. 30.8% best 50-demo policy; 48.8% vs. 4.8% GPT-6-Astra on default starts). Beyond simulation, SIMON enables three applications: compiling skills into an agent-free generator yields ~600K episodes for agentic sim-to-real (53/60 real trials); running on hardware without simulation enables test-time RGB-D learning across six two-stage tasks (60.0% over 10 trials/task; 54.0% on five unseen tasks without task priors); and rollout revision improves agentic motion retargeting by +2.1% to +4.8%.",
+      "theme": "AI agents",
+      "emoji": "🤖",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 5
+      },
+      "overall": 4.25,
+      "card": {
+        "in_short": "SIMON is an agentic framework that allows humanoid robots to self-improve their whole-body motion programs through code generation and execution verification.",
+        "picture_it": "Like an athlete watching video replays of their jumps, debugging their own form, and immediately trying a better movement technique.",
+        "key_term": "SIMON: An agentic self-improving motion synthesis framework that writes whole-body motion programs and diagnoses failures via physical verification.",
+        "why_it_matters": "Robotics teams can generate massive synthetic training datasets and achieve robust zero-shot physical execution without manual motion capture.",
+        "future_signal": "Robot skill acquisition is shifting from manual teleoperation and reward engineering to autonomous code-based trial and error.",
+        "ask": "How does SIMON guarantee that self-generated motion code will not trigger destructive self-collisions on physical hardware?"
+      },
+      "date": "2026-12-22"
+    },
+    {
+      "arxiv_id": "2612.35204v1",
+      "title": "HoloAgent-1 Technical Report",
+      "url": "https://arxiv.org/abs/2612.35204v1",
+      "authors": [
+        "Xiaolin Zhou",
+        "Tingyang Xiao",
+        "Pengna Li",
+        "Jialiang Han",
+        "Boyang Yu",
+        "Zhijie Ni",
+        "Liu Liu",
+        "Yucheng Wang",
+        "Zhizhong Su"
+      ],
+      "abstract": "HoloAgent-0 demonstrated how large language models can orchestrate expert skills and learned policies for long-horizon robotic tasks. However, the model focused on initial planning, leaving most subsequent decisions to predefined workflows. We introduce HoloAgent-1, a unified Robot-Use Agent (RUA) framework for navigation and manipulation. Throughout execution, the model uses observations, tool feedback, and task memory to decide whether to advance to the next subtask, recover from failure, or replan. In heterogeneous teams, a main agent assigns subtasks according to robot capabilities and task dependencies, while robot subagents manage local execution. Shared tools and environment adapters support the same Harness in simulation and real-world deployment. Execution records enable offline recursive self-improvement (RSI) of the Harness. On navigation benchmarks, HoloAgent-1 with HoloNav-0 achieves 93% success on the R2R-CE Rand100 development set and 70.83% on HM3D-OVON-120 at 0.25 m, comparable overall to human performance. On the full 2,100-episode RoboDojo benchmark, HoloAgent-1 with HWM-0 raises the five-dimension mean success rate from 41.72% to 51.18% and the mean progress score from 48.41 to 58.24 over standalone HWM-0. In a complex real-world laundry workflow, HoloAgent-1 coordinates five robots of three types across 15 interdependent subtasks, dynamically scheduling parallel execution and cross-robot handoffs based on execution evidence.",
+      "theme": "AI agents",
+      "emoji": "🤖",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 5
+      },
+      "overall": 4.25,
+      "card": {
+        "in_short": "HoloAgent-1 is a unified robot-use agent framework that coordinates heterogeneous robot teams across complex, long-horizon navigation and manipulation tasks.",
+        "picture_it": "Like an experienced construction foreman orchestrating different specialized machinery and workers to complete a multi-step building project.",
+        "key_term": "HoloAgent-1: A unified Robot-Use Agent framework that uses task memory and execution feedback to handle subtask progression and cross-robot scheduling.",
+        "why_it_matters": "Industrial operations can deploy multi-robot fleets that dynamically adapt to failures and coordinate interdependent tasks without hardcoded workflows.",
+        "future_signal": "Robotic orchestration is evolving from rigid, pre-scripted automation pipelines into flexible, multi-agent reasoning systems.",
+        "ask": "How does the framework resolve deadlocks when two interdependent robots fail or delay their subtasks simultaneously?"
+      },
+      "date": "2026-12-22"
+    },
+    {
+      "arxiv_id": "2612.33059v1",
+      "title": "Co-Founding with AI: A Longitudinal Study of LLM-Supported Entrepreneurial Decision Making During E-Commerce Launch",
+      "url": "https://arxiv.org/abs/2612.33059v1",
+      "authors": [
+        "Po-Ming Law",
+        "Junze Li",
+        "Weizhi Li",
+        "Arpit Narechania"
+      ],
+      "abstract": "Large language models are becoming ongoing partners in entrepreneurial work, yet little is known about how entrepreneurs make decisions with them over time. We conducted a 90-day diary study with 15 experienced e-commerce entrepreneurs who launched new e-commerce ventures with an AI co-founder. Our findings characterize the decisions entrepreneurs made, the resources that informed those decisions, when they retained or delegated decision authority, and how decision-making work was divided between entrepreneur and AI. Building on these findings, we identify challenges in automating entrepreneurial decision making, including physical understanding, social capital and participation, missing context, and risks involving reputation, money, and personal values. We propose a design space of agentic e-commerce systems along two dimensions: degree of automation and business focus. The design space highlights challenges and research opportunities across founder-focused vs product-focused ventures, and across autonomous vs assisted systems.",
+      "theme": "Business & startups",
+      "emoji": "🚀",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 5
+      },
+      "overall": 4.25,
+      "card": {
+        "in_short": "A longitudinal study of entrepreneurs using LLM co-founders reveals how decision authority is divided and highlights challenges in automating business strategy.",
+        "picture_it": "Like hiring a tireless junior business partner who can draft strategies instantly, but still needs you to provide the human gut check and social connections.",
+        "key_term": "Agentic e-commerce systems: Autonomous or assisted AI tools designed to partner with human entrepreneurs across product and founder-focused workflows.",
+        "why_it_matters": "Founders can better design AI workflows by understanding exactly which entrepreneurial tasks can be safely automated versus those requiring human intuition.",
+        "future_signal": "The future of knowledge work involves longitudinal human-AI co-founding dynamics rather than simple one-off task prompting.",
+        "ask": "What specific types of decisions did entrepreneurs consistently refuse to delegate to their AI co-founders during the 90-day study?"
+      },
+      "date": "2026-12-22"
+    }
+  ]
+}
