@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-23",
+  "picks": [
+    {
+      "arxiv_id": "2612.36359v1",
+      "title": "Measure First: The Noise Floor of an Autonomous Research Loop Dominates Its Accept Rule",
+      "url": "https://arxiv.org/abs/2612.36359v1",
+      "authors": [
+        "Brian Jalaian",
+        "Venkat R. Dasari"
+      ],
+      "abstract": "Autonomous research agents change their code, retrain, evaluate, and keep the change if the score went up. Recent work proposes better statistical tests for this keep-or-discard decision. We argue that the first problem is that nobody measures how noisy the score is, and we measure it in four ways. First, we re-run one production LLM distillation-and-quantization pipeline, unchanged, thirty times in each of sixteen settings (480 runs): run-to-run spread varies 3.7-fold across settings, and the improvement the pipeline's own authors were chasing cannot be distinguished from this noise. Second, we read the source code of 26 systems: sixteen of eighteen deployed agent loops keep a change after a single run, and none enforces a noise estimate in code. Third, we replay eleven decision rules on the measured runs. A five-run Welch t-test reaches 0.180 power at half a standard deviation where the best valid e-process we tried reaches 0.099, and under a true null with unequal variances it averages 0.047 false-accept (nominal 0.05); taking an external noise estimate from three runs breaks the corrected e-process in eleven of sixteen settings. Fourth, we evaluate the same frozen weights 3,627 times on seven NVIDIA GPU models. Scores move in whole questions, two GPUs that are each perfectly repeatable still disagree by twenty, and running inputs one at a time removed the drift in the four cases we tested. Finally, when we replay a hundred decisions, even Welch accepts falsely at least once in about half of loops. We recommend three things. Before trusting any comparison, re-run the unchanged pipeline at least ten times on the hardware the loop will use, to learn how much the score moves on its own. Decide with a test that estimates the noise from the runs themselves, such as a Welch t-test, rather than one handed a noise level from outside. Report a loop's gain only from runs taken after it stops.",
+      "theme": "Safety & interpretability",
+      "emoji": "🛡️",
+      "scores": {
+        "novelty": 5,
+        "rigor": 5,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 5.0,
+      "card": {
+        "in_short": "This paper shows that autonomous AI coding loops often make false claims of improvement because they ignore inherent hardware and generation noise.",
+        "picture_it": "Like a weather station that claims global warming is happening based on a thermometer sitting directly next to a coffee maker.",
+        "key_term": "Noise Floor: the baseline level of unavoidable random variation in a measurement system.",
+        "why_it_matters": "Companies risk wasting money deploying AI-optimized code that is actually just random statistical luck rather than a real performance gain.",
+        "future_signal": "AI engineering tools will soon require rigorous scientific benchmarking before code changes are automatically pushed to production.",
+        "ask": "How do you separate genuine algorithmic improvements from run-to-run hardware variance in your automated loops?"
+      },
+      "date": "2026-12-23"
+    },
+    {
+      "arxiv_id": "2612.32223v1",
+      "title": "Act by Drawing: Robot Actions as Pixels for World Action Models",
+      "url": "https://arxiv.org/abs/2612.32223v1",
+      "authors": [
+        "Runzhong Huang",
+        "Jiayi Su",
+        "Xiaoqian Cheng",
+        "Mi Yan",
+        "Shengliang Deng",
+        "Xiaoguang Zhao",
+        "Zhizheng Zhang",
+        "He Wang"
+      ],
+      "abstract": "Existing World Action Models (WAMs) adapt pretrained video generators to robot control by attaching separate action modules or action tokens during embodied post-training. Because low-level states and actions lie outside the pixel space, these designs break modality consistency with video pretraining, introduce unpretrained parameters, and tie the policy to a specific embodiment. We formulate robot control as pure video generation and introduce the action panel, a canonical image tile inside the video canvas that renders current proprioceptive states in conditioning frames and future 6-DoF end-effector poses in predicted frames. Representing both observations and actions as pixels keeps the pretrained video generator intact without separate action modules or non-visual losses, allowing actions to be decoded analytically from generated frames. The action panel partitions the tile into 3 patch-aligned spatial bands in a canonical robot coordinate frame, surviving video autoencoder compression with millimeter-level accuracy while unifying single-arm, bimanual, and handheld embodiments under a single video objective. Through embodied post-training across 9 heterogeneous manipulation datasets on a Wan2.2-5B backbone, our panel-only model reaches 88.1% on LIBERO-Plus, 75.8% across 6 real-world Franka tasks, and 58.3% across 3 bimanual Galbot tasks, outperforming the OpenWAM baseline (+6.4, +14.2, and +28.3) as well as prior VLA and WAM methods. Notably, in a held-out-skill study on FLUX 3, the panel nearly doubles the closed-loop success of native action tokens trained on the same data.",
+      "theme": "Robotics & embodied AI",
+      "emoji": "🦾",
+      "scores": {
+        "novelty": 5,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.8,
+      "card": {
+        "in_short": "This paper introduces a method that treats robot actions as pixels inside a video, allowing standard video generators to control robots directly without extra modules.",
+        "picture_it": "Like playing a video game where drawing a red box directly onto the screen physically moves your hand to that exact spot.",
+        "key_term": "Action Panel: a canonical image tile inside a video canvas that renders proprioceptive states and future end-effector poses.",
+        "why_it_matters": "Robot manufacturers can build universal brains using existing video foundation models, massively reducing the complexity of hardware-specific software.",
+        "future_signal": "Embodied AI is shifting away from fragmented multi-component architectures toward unified visual world models.",
+        "ask": "How does rendering actions as pixels scale when moving from simulated environments to chaotic real-world physics?"
+      },
+      "date": "2026-12-23"
+    },
+    {
+      "arxiv_id": "2612.35592v1",
+      "title": "Scaling Reinforcement Learning in World Models for Generalist Embodied Agents",
+      "url": "https://arxiv.org/abs/2612.35592v1",
+      "authors": [
+        "Zhilong Zhang",
+        "Yihao Sun",
+        "Longfei Li",
+        "Hao Luo",
+        "Da Peng",
+        "Yucheng Wang",
+        "Guanghao Li",
+        "Juncheng Mu",
+        "Heyuan Yao",
+        "Yang Yu",
+        "Ceyuan Yang",
+        "Qian Wang"
+      ],
+      "abstract": "We investigate whether scaling reinforcement learning (RL) in a world model improves robot policy generalization to unseen real-world tasks. We begin by fine-tuning Omni, a pretrained unified multimodal model, on egocentric human video, UMI recordings, and real-robot trajectories to predict multi-view observations from visual histories and robot actions for closed-loop rollouts on novel tasks. To supply diverse training tasks at scale, we build an agent-driven task construction pipeline that grounds manipulation tasks in recorded robot videos, expands initial-scene diversity through image editing, and validates candidates via world-model rollouts. Across this task pool, our model-based RL system collects parallel rollouts in the world model and optimizes a vision-language-action (VLA) policy with PPO using feedback from a VLM reward model. Scaling from 16 to 64, 256, and 1,024 tasks with 16,384 initial scenes yields consistent gains on 228 unseen real-robot tasks, raising success from 41.58% before RL to 70.70%. Beyond higher success rates, RL improves instruction following and accelerates execution, making the VLA a more reliable low-level controller for long-horizon embodied agents.",
+      "theme": "Robotics & embodied AI",
+      "emoji": "🦾",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.55,
+      "card": {
+        "in_short": "This paper demonstrates that scaling reinforcement learning inside a world model drastically improves how well robots generalize to entirely new real-world tasks.",
+        "picture_it": "Like an athlete practicing thousands of complex scenarios in a hyper-realistic virtual simulator before ever stepping onto the actual field.",
+        "key_term": "World Model: an AI system that learns to simulate the physical dynamics of the environment from data.",
+        "why_it_matters": "Robots will learn faster and more safely in simulation, accelerating deployment across complex warehousing and manufacturing environments.",
+        "future_signal": "Model-based reinforcement learning is becoming the dominant paradigm for training reliable, general-purpose robot controllers.",
+        "ask": "What is the primary bottleneck when transferring policies optimized in world-model simulations to physical hardware?"
+      },
+      "date": "2026-12-23"
+    },
+    {
+      "arxiv_id": "2612.35038v1",
+      "title": "Measuring progress in embodied AI for autonomous scientific experimentation",
+      "url": "https://arxiv.org/abs/2612.35038v1",
+      "authors": [
+        "Yuming Fu",
+        "Yiming Luo",
+        "Lirong Zeng",
+        "Feifei Chen",
+        "Jiahao Tang",
+        "Yixuan Ye",
+        "Linjie Li",
+        "Yang Bai",
+        "Haochen Han",
+        "Wenci Xin",
+        "Xuehao Tian",
+        "Weijia Wu",
+        "Alex Jinpeng Wang"
+      ],
+      "abstract": "Artificial intelligence advances scientific discovery along two disconnected tracks: computational AI scientists reasoning over literature and code, and self-driving laboratories built on bespoke automation. Can embodied agents execute a prescribed experiment and produce the evidence needed to answer its scientific question? Here we introduce LabAtlas, a physics-grounded benchmark of 45 reproducible simulated experiments across eight disciplines, pairing functional instruments, physical-chemical process models and diverse robots with independent verification. Evaluating eight frontier coding agents reveals a clear execution-evidence gap. The leading system completes 57.8% of protocols (26 of 45). On protocols requiring observations, 29.6% of trials meeting all object-handling and apparatus-control criteria lack at least one required observation. The gap persists in 20.0% of trials that also meet all applicable sample-processing criteria. Even trials with identical partial scores can differ in whether they yield the measurements needed to answer the scientific question. Pooling successes across all eight agents increases coverage from 26 to 29 protocols. Evaluating autonomous experimentation therefore requires tracking both the steps agents complete and the evidence their actions produce.",
+      "theme": "AI for science & deeptech",
+      "emoji": "🔬",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.55,
+      "card": {
+        "in_short": "This paper evaluates coding agents on simulated scientific experiments and reveals a major gap between completing protocol steps and actually producing valid evidence.",
+        "picture_it": "Like a diligent chemistry student who follows every instruction on the lab sheet but forgets to write down the final thermometer reading.",
+        "key_term": "Execution-Evidence Gap: the discrepancy between successfully completing physical steps and capturing the required measurements to answer a question.",
+        "why_it_matters": "Self-driving laboratories and automated research systems cannot be trusted blindly until they verify the quality of their empirical data.",
+        "future_signal": "AI scientist benchmarks are moving beyond mere code completion to measure rigorous, end-to-end empirical verification.",
+        "ask": "How do you ensure your autonomous labs notice when an experiment executes correctly but fails to generate interpretable data?"
+      },
+      "date": "2026-12-23"
+    },
+    {
+      "arxiv_id": "2612.36899v1",
+      "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+      "url": "https://arxiv.org/abs/2612.36899v1",
+      "authors": [
+        " DreamX Team",
+        "Yong Wang",
+        "Xiangxiang Chu",
+        "Ziyu Ma",
+        "Bin He",
+        "Xuecai Hu",
+        "Renda Li",
+        "Yiming Hu",
+        "Hailang Huang",
+        "Fei Wei",
+        "Guangchao Guo",
+        "Zhihao Chen",
+        "Yongjia Yu",
+        "Tongwen Huang"
+      ],
+      "abstract": "As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop tasks. However, complex, long-horizon tasks often require the complementary capabilities of local and cloud models. We present WorkX, a desktop agent that integrates on-device and cloud inference. At each turn, WorkX selects a model based on reasoning complexity and anticipated tool use. WorkX maintains model-specific working contexts over a shared execution history, enabling incremental context updates across model switches under different token budgets. Building on this shared history, the desktop client provides a unified view of tool calls and generated artifacts, allowing users to steer ongoing tasks in real time. To sustain efficient inference within the computational and thermal limits of consumer devices, WorkX combines mixed-precision quantization, speculative decoding, hierarchical state caching, and adaptive thermal control. We compare hybrid and cloud-only inference across nine simulated multi-turn conversations. Hybrid inference reduces cloud token consumption by 42.61% and estimated API charges by 38.05%, while the mean composite score decreases from 95.53 to 86.44. In separate on-device tests, our optimizations yield decoding speedups of 2.83x on LFM3-1.7B and 3.40x on MiniCPM-V-4.7-35B-A3B over their respective BF16 baselines. These results suggest that local-cloud collaboration can help desktop agents balance task performance and inference efficiency.",
+      "theme": "AI products & people",
+      "emoji": "📱",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 5
+      },
+      "overall": 4.25,
+      "card": {
+        "in_short": "This paper presents a desktop AI assistant that intelligently routes tasks between local on-device models and cloud models to save costs and protect privacy.",
+        "picture_it": "Like a smart home system that uses local processing for light switches but sends complex security footage to a powerful cloud server.",
+        "key_term": "Hybrid Inference: a computing strategy that dynamically splits workloads between local hardware and remote cloud servers.",
+        "why_it_matters": "Enterprises can deploy capable desktop AI agents without leaking sensitive user data or running up massive cloud API bills.",
+        "future_signal": "The future of consumer AI hardware relies on seamless, real-time collaboration between edge devices and cloud infrastructure.",
+        "ask": "How does your system decide on the fly whether a desktop task requires a cloud model or can be handled locally?"
+      },
+      "date": "2026-12-23"
+    },
+    {
+      "arxiv_id": "2612.37003v1",
+      "title": "Bias-Optimal Neural Universal Search With Large Language Models",
+      "url": "https://arxiv.org/abs/2612.37003v1",
+      "authors": [
+        "Jürgen Schmidhuber",
+        "Yanning Dai",
+        "Yifan Xu",
+        "Wenyi Wang",
+        "Firas Laakom",
+        "Li Nanbo",
+        "Yuhui Wang"
+      ],
+      "abstract": "Universal Search (US) is an asymptotically optimal search technique for all computational problems with quickly verifiable solutions [20]. Given some problem, the US-based Bias-Optimal Search [32] and the Optimal Ordered Problem Solver (OOPS) [33] start from a probability distribution over self-delimiting, possibly nonhalting programs that compute solution candidates. The runtime allocated to each program test is essentially the program's probability times the total search time so far. Previous implementations since 1994 were initialized with maximum entropy distributions over elementary instructions of assembler-like or FORTH-like programs. Here we replace such low-bias, uninformative distributions by a tremendous bias towards typical human-written programs, through our Bias-Optimal Neural Universal Search (BONUS) for Foundation Models / Large Language Models (LLMs) that have learned to write code. The LLM's incrementally growing programs steer its chain-of-thought (COT) [36] process in a series of deeper and deeper depth-first search phases. Storage modifications by unsuccessful programs are undone through efficient backtracking. BONUS is near-bias-optimal [32, 33]. If a problem of size k can be solved within f(k) time steps, BONUS will also solve it in O(f(k)) time steps. BONUS may learn to solve a new problem faster than from scratch by exploiting algorithmic information contained in previous problem-solving programs, which we add to the LLM's growing input sequence. In experiments on code generation (HumanEval, MBPP, SciCode) and puzzle solving (Game of 24, Rubik's Cube), BONUS outperforms standard decoding methods with the same LLM under the same token budget. Its success rates are also competitive with those reported for tree search and agentic methods with much larger LLMs. We get universality, asymptotic optimality, and practical feasibility all at the same time!",
+      "theme": "Frontier LLMs & reasoning",
+      "emoji": "🧠",
+      "scores": {
+        "novelty": 5,
+        "rigor": 3,
+        "impact": 4,
+        "relevance": 4
+      },
+      "overall": 4.25,
+      "card": {
+        "in_short": "This paper combines universal search theory with modern LLMs to write and test code programs efficiently, outperforming standard decoding methods.",
+        "picture_it": "Like an experienced chess player who skips terrible opening moves entirely because they already know human strategy patterns.",
+        "key_term": "Bias-Optimal Search: an asymptotically optimal search strategy guided by a probability distribution favoring likely solutions.",
+        "why_it_matters": "Developers can solve complex logic and puzzle problems using smaller, faster models by structuring code generation as a guided search.",
+        "future_signal": "LLMs are evolving from simple text predictors into active, systematic problem solvers guided by mathematical search algorithms.",
+        "ask": "How does guiding code search with an LLM prevent the system from getting stuck in biased local optima?"
+      },
+      "date": "2026-12-23"
+    },
+    {
+      "arxiv_id": "2612.36465v1",
+      "title": "ExecDroid: A State-Aware Compilation and Execution Framework for Efficient Mobile Automation",
+      "url": "https://arxiv.org/abs/2612.36465v1",
+      "authors": [
+        "Jianning Zhang",
+        "Shengyuan Ye",
+        "LieKang Zeng",
+        "Xu Chen"
+      ],
+      "abstract": "Recent advances in Multimodal Large Language Models (MLLMs) have enabled mobile GUI agents to autonomously perform complex tasks. However, existing agents predominantly follow the ReAct-based paradigm, repeatedly invoking MLLMs for perception, reasoning, and action generation, incurring substantial latency and token consumption. Memory-augmented approaches reuse interaction trajectories but still require step-by-step MLLM reasoning. Reusable procedure-based approaches reduce reasoning overhead but often offer limited execution flexibility or require additional model involvement. We propose ExecDroid, a device-cloud collaborative framework that compiles interaction trajectories into reusable Agentic Execution Programs (AEPs) for efficient mobile automation. AEPs encode executable GUI logic with structured control flows, parameters, and state constraints, enabling state-aware closed-loop on-device execution without repeated online MLLM reasoning. Execution feedback drives failure correction and AEP recompilation for continual evolution. Experiments on AndroidWorld demonstrate competitive task success rates, with AEP reuse reducing latency by over 83% and token consumption by over 99% compared with the ReAct-based DroidRun. ExecDroid also maintains an 81.3% success rate using a 2B model for AEP retrieval and instantiation.",
+      "theme": "AI agents",
+      "emoji": "🤖",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 4
+      },
+      "overall": 4.2,
+      "card": {
+        "in_short": "This paper introduces a framework that compiles mobile phone interaction trajectories into reusable programs, drastically cutting latency and token costs.",
+        "picture_it": "Like recording a macro on your keyboard to automate a repetitive spreadsheet task instead of clicking every button manually every time.",
+        "key_term": "Agentic Execution Program (AEP): an executable GUI logic structure with control flows and state constraints that bypasses online reasoning.",
+        "why_it_matters": "Mobile automation agents can run cheaply and instantly on consumer phones without constantly pinging expensive cloud models.",
+        "future_signal": "Phone automation agents are moving away from sluggish step-by-step reasoning toward compiled, deterministic execution scripts.",
+        "ask": "How do your compiled execution programs handle unexpected mobile app UI updates or layout changes?"
+      },
+      "date": "2026-12-23"
+    }
+  ]
+}
