@@ -1,0 +1,280 @@
+{
+  "date": "2026-12-24",
+  "picks": [
+    {
+      "arxiv_id": "2612.35592v2",
+      "title": "Scaling Reinforcement Learning in World Models for Generalist Embodied Agents",
+      "url": "https://arxiv.org/abs/2612.35592v2",
+      "authors": [
+        "Zhilong Zhang",
+        "Yihao Sun",
+        "Longfei Li",
+        "Hao Luo",
+        "Da Peng",
+        "Yucheng Wang",
+        "Guanghao Li",
+        "Juncheng Mu",
+        "Heyuan Yao",
+        "Yang Yu",
+        "Ceyuan Yang",
+        "Qian Wang"
+      ],
+      "abstract": "We investigate whether scaling reinforcement learning (RL) in a world model improves robot policy generalization to unseen real-world tasks. We begin by fine-tuning Omni, a pretrained unified multimodal model, on egocentric human video, UMI recordings, and real-robot trajectories to predict multi-view observations from visual histories and robot actions for closed-loop rollouts on novel tasks. To supply diverse training tasks at scale, we build an agent-driven task construction pipeline that grounds manipulation tasks in recorded robot videos, expands initial-scene diversity through image editing, and validates candidates via world-model rollouts. Across this task pool, our model-based RL system collects parallel rollouts in the world model and optimizes a vision-language-action (VLA) policy with PPO using feedback from a VLM reward model. Scaling from 16 to 64, 256, and 1,024 tasks with 16,384 initial scenes yields consistent gains on 228 unseen real-robot tasks, raising success from 41.58% before RL to 70.70%. Beyond higher success rates, RL improves instruction following and accelerates execution, making the VLA a more reliable low-level controller for long-horizon embodied agents.",
+      "theme": "Robotics & embodied AI",
+      "emoji": "🦾",
+      "scores": {
+        "novelty": 5,
+        "rigor": 5,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 5.0,
+      "card": {
+        "in_short": "Researchers scaled up a virtual world model to train robot policies, teaching them to handle hundreds of new physical tasks without human demonstrations.",
+        "picture_it": "Like teaching a driver entirely inside a hyper-realistic racing video game before letting them loose on real city streets.",
+        "key_term": "World Model: An AI system that learns the rules and physics of an environment to predict future outcomes based on actions.",
+        "why_it_matters": "Robotics companies can train general-purpose physical helpers much faster and cheaper without dangerous, expensive trials in the physical world.",
+        "future_signal": "Embodied AI is moving from brittle hardcoded behaviors to simulation-trained neural networks that adapt smoothly to messy real-world environments.",
+        "ask": "How do you ensure the physical simulation gap doesn't cause your robot to fail when it encounters unexpected friction or lighting?"
+      },
+      "date": "2026-12-24"
+    },
+    {
+      "arxiv_id": "2612.35428v2",
+      "title": "INTELLECT-4: Technical Report",
+      "url": "https://arxiv.org/abs/2612.35428v2",
+      "authors": [
+        "Prime Intellect",
+        " :",
+        "Konstantin Dunas",
+        "Mika Senghaas",
+        "Daniel Auras",
+        "Xuan-Phi Nguyen",
+        "Fares Obeid",
+        "Garrett Goon",
+        "Florian Brand",
+        "Seth Karten",
+        "Sebastian Müller",
+        "Elie Bakouch",
+        "Mario Sieg",
+        "Alex Zhang",
+        "Radhika Gaonkar",
+        "Eli Gottlieb",
+        "Kyle Wong",
+        "Parker Pettit",
+        "Anirudh Ravichandran",
+        "Brendan Rappazzo",
+        "Ilija Lichkovski",
+        "Hubert Pyskło",
+        "Christian Reetz",
+        "Will Brown",
+        "Damian Barabonkov",
+        "Stu Cao",
+        "Andrew Kirillov",
+        "Simon Kirsten",
+        "Aiman Ismail",
+        "Sai Krishna",
+        "Scott Cabrinha",
+        "Minh Hoang",
+        "Kevin Thomas",
+        "Chi McIsaac",
+        "Jannik Straube",
+        "Johannes Hagemann",
+        "Vincent Weisser",
+        "Sami Jaghouar"
+      ],
+      "abstract": "How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastructure. We present INTELLECT-4, a 284B-parameter Mixture-of-Experts model post-trained from DeepSeek-V4-Flash-Base on a single unified stack spanning data generation, supervised fine-tuning, asynchronous RL (1,130 steps, 9.5 days on 456 B200 GPUs), and evaluation. We open-source the model weights on Hugging Face alongside the core stack: prime-rl, verifiers, and prime-agent. We train INTELLECT-4 in prime-agent, so it operates natively as a recursive language model (RLM): writing Python in a persistent kernel, calling tools from code, compacting context beyond the context window, and delegating subtasks to sub-agents. Across 14 agentic benchmarks covering coding, knowledge work, and frontier environments, INTELLECT-4 outperforms DeepSeek-V4-Flash-0731 (post-trained from the same base model) on 13 of 14 suites, ranks first overall and on seven individual suites among six evaluated open-weight models, and defines the overall score-versus-inference-cost Pareto frontier. In cross-harness evaluations holding INTELLECT-4 weights fixed, model-harness co-training pays off directly: running natively as an RLM inside prime-agent places INTELLECT-4 at the top of the pass-rate versus cost frontier over external harnesses.",
+      "theme": "Frontier LLMs & reasoning",
+      "emoji": "🧠",
+      "scores": {
+        "novelty": 5,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.8,
+      "card": {
+        "in_short": "The authors created a massive open-weight model designed to run complex, multi-step computer tasks by writing its own code and managing sub-agents.",
+        "picture_it": "Like hiring an industrious junior programmer who doesn't just write code, but spins up specialized virtual assistants to solve sub-problems.",
+        "key_term": "Recursive Language Model (RLM): An architecture where the language model interacts with a persistent environment by writing code, executing it, and acting on the output.",
+        "why_it_matters": "Enterprises can run powerful, autonomous reasoning agents locally without relying exclusively on expensive, proprietary frontier APIs.",
+        "future_signal": "Open-weight models are rapidly closing the gap with closed-source frontier labs, specifically by mastering autonomous tool use and multi-step execution.",
+        "ask": "What guardrails prevent your recursive agent from getting trapped in infinite, resource-draining loops when tackling vague instructions?"
+      },
+      "date": "2026-12-24"
+    },
+    {
+      "arxiv_id": "2612.38555v1",
+      "title": "AutoSandbox: Driving Logs as Sandboxes for Efficient Reinforcement Learning of End-to-End Driving",
+      "url": "https://arxiv.org/abs/2612.38555v1",
+      "authors": [
+        "Zhidong Wang",
+        "Qihang Huang",
+        "Yangang Ren",
+        "Zirui Li",
+        "Zhan Chen",
+        "Han Yu",
+        "Chen Lv"
+      ],
+      "abstract": "End-to-end autonomous driving is dominated by imitation of expert logs, a paradigm that suffers from distribution shift, causal confusion, and imperfect demonstrations. Reinforcement learning (RL) promises closed-loop robustness without inheriting expert biases, but remains constrained by the cost of closed-loop interaction at scale. We instead close the loop on the logs themselves: AutoSandbox compiles annotated driving logs into validated tasks with reactive traffic, verifiable rewards, and resettable states, rendering observations in the feature space to make large-scale closed-loop RL affordable. DMR-PPO (Decisive-Moment Restart PPO) keeps the privileged annotations inside the learner: it restarts training before decisive moments in the logs and channels annotations to the critic, with a formal bound on the bias the restarts introduce. Evaluated on Bench2Drive with logs from two experts of different driving styles and two perception pre-training paradigms, RL from scratch on a pretrained perception-only backbone yields the first end-to-end policy trained without imitation to approach state-of-the-art performance (75.9% success rate and 90.4 driving score within 24 GPU-hours), while RL post-training of TransFuser++ raises its driving score from 84.2 to 89.8. Case studies further show that the RL policies can avoid failures the experts incur in certain scenarios.",
+      "theme": "Robotics & embodied AI",
+      "emoji": "🦾",
+      "scores": {
+        "novelty": 4,
+        "rigor": 5,
+        "impact": 5,
+        "relevance": 4
+      },
+      "overall": 4.7,
+      "card": {
+        "in_short": "The paper turns recorded human driving logs into interactive simulation sandboxes, allowing autonomous vehicles to learn safe driving via reinforcement learning.",
+        "picture_it": "Like letting a student driver review dashcam footage of near-misses and instantly replay the moments to try different steering choices safely.",
+        "key_term": "Distribution Shift: The performance drop that occurs when an AI model is deployed in an environment that differs from its training data.",
+        "why_it_matters": "Autonomous vehicle developers can train end-to-end driving models safely and cheaply using existing fleet data instead of endless closed-loop driving.",
+        "future_signal": "Self-driving software is shifting away from mimicking human experts toward self-improving reinforcement learning that can discover maneuvers humans miss.",
+        "ask": "How do you handle the discrepancy between static recorded logs and the dynamic reactions of other drivers in your generated sandboxes?"
+      },
+      "date": "2026-12-24"
+    },
+    {
+      "arxiv_id": "2612.38017v1",
+      "title": "Small Language Models as Autonomous Operational Agents",
+      "url": "https://arxiv.org/abs/2612.38017v1",
+      "authors": [
+        "Ahmed Elmokashfi",
+        "Usama Ahmed"
+      ],
+      "abstract": "Small language models are usually cast as executors inside agentic systems: they call tools, follow procedures, and defer anything hard to a frontier model. We ask whether an 8B model can instead hold the \\emph{planning} role in a production incident-response pipeline, for a domain absent from public pretraining corpora. Our method combines continued pretraining over roughly 100{,}000 internal domain documents with Reinforcement Learning with Verifiable Rewards (RLVR) via GRPO against a reference-grounded judge, preceded by a diagnostic establishing that reward, rather than further imitation, is the instrument the model's deficit calls for: across 337 incident reports the domain-adapted model's deficit tracks how much it must infer rather than what it knows, and its shortfalls are failures of precision rather than direction. Trained on 9{,}400 expert trajectories and evaluated as the planner in a live workflow over 160 paired incidents, the model raises mean end-to-end quality from 5.72 to 6.53 out of 10 ($p = 1.1\\times10^{-5}$) and lifts the share of incidents clearing the actionable bar from 37\\% to 60\\%. A planner ablation over 561 incidents postdating the training cutoff detects no difference between the 8B model, invoked once with retrieval withheld, and a retrieval-augmented frontier planner on cause identification and next-action accuracy ($p = 0.073$ and $p = 0.628$); these tests bound a difference rather than establish equivalence. Stratification localizes the residual deficit to one operation --- resolving an aggregate descriptor into the elements it currently contains --- which is dynamic state that does not belong in model weights. Our run settles at a KL divergence of ${\\sim}0.10$ without degenerating.",
+      "theme": "AI agents",
+      "emoji": "🤖",
+      "scores": {
+        "novelty": 4,
+        "rigor": 5,
+        "impact": 4,
+        "relevance": 4
+      },
+      "overall": 4.4,
+      "card": {
+        "in_short": "A smaller 8 billion parameter language model was successfully trained to act as the lead planner for complex technical incident response.",
+        "picture_it": "Like upgrading a general office assistant with intensive on-the-job training so they can run emergency IT triage as capably as a senior engineer.",
+        "key_term": "Reinforcement Learning with Verifiable Rewards (RLVR): Training an AI by rewarding it when its output successfully passes objective, rule-based verification checks.",
+        "why_it_matters": "Companies can deploy fast, cheap local models for complex operational planning instead of routing every high-stakes decision through massive cloud models.",
+        "future_signal": "Smaller models are punching above their weight class for specialized corporate workflows when paired with domain-specific pretraining and robust verification.",
+        "ask": "When your small planner encounters a completely novel failure mode absent from its training data, how does it gracefully fail or escalate?"
+      },
+      "date": "2026-12-24"
+    },
+    {
+      "arxiv_id": "2612.39594v1",
+      "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
+      "url": "https://arxiv.org/abs/2612.39594v1",
+      "authors": [
+        "Kazuki Fujii",
+        "Hayate Iso",
+        "Yueying Li",
+        "Pavani Majety",
+        "Pantea Zardoshti",
+        "Zichao Yue",
+        "Shreya Gupta",
+        "Rahul Raman",
+        "Akash Mehra",
+        "Parth Mannan",
+        "Terry Kong",
+        "Jon Barker",
+        "Vitaly Kurin",
+        "Jorge Albericio Latorre",
+        "Preyesh Dalmia",
+        "Jonathan Raiman",
+        "Saurabh Mishra",
+        "Ashwath Aithal",
+        "Mohammad Shoeybi",
+        "Bita Darvish Rouhani"
+      ],
+      "abstract": "Disaggregated asynchronous RL (Async RL) assigns training and rollout to dedicated GPU nodes to reduce GPU idle time in LLM post-training. How stale data affects stability remains unclear. Prior work focuses on upper bounds such as maximum weight staleness ($W_{\\max}$), but staleness depends on how the train:rollout node ratio balances trainer consumption and rollout generation. We formalize how the node ratio shifts execution between train-bound and rollout-bound regimes and determines step time and staleness via a steady-state queueing relation, validating this analysis across 59 reasoning RL runs (Qwen3-4B, Qwen3-30B-A3B) and multi-turn agentic RL. Once rollout regeneration no longer limits batch supply, relaxing $W_{\\max}$ yields no throughput gain in either regime and increases staleness in the train-bound regime, while overly tight $W_{\\max}$ settings discard completed rollouts. In reasoning RL, balancing the node ratio over a train-bound allocation improves steady-state update throughput by $1.80$--$2.15\\times$, reduces 300-step wall-clock time by $1.70$--$2.11\\times$, and accelerates time to target AIME accuracy by $1.47$--$2.24\\times$ at comparable or higher final accuracy, with staleness near 2--3 on the rollout-bound side of the balance point. Across all 59 runs, all eight collapses occur under train-bound allocations above staleness 15. Sample-level loss maintains stability at higher staleness than token-level loss, and train--rollout log-probability mismatch normalized by each run's early-step mean anticipates all eight observed collapses before training reward declines. Multi-turn agentic RL exhibits the same bottleneck and queueing behavior, where higher in-flight concurrency raises empty-buffer staleness. We recommend balancing the node ratio first, then setting $W_{\\max}$ as an upper bound on staleness.",
+      "theme": "Frontier LLMs & reasoning",
+      "emoji": "🧠",
+      "scores": {
+        "novelty": 4,
+        "rigor": 5,
+        "impact": 4,
+        "relevance": 4
+      },
+      "overall": 4.4,
+      "card": {
+        "in_short": "The researchers show that balancing GPU node allocation between training and data generation dramatically speeds up reinforcement learning for reasoning models.",
+        "picture_it": "Like balancing the number of cooks prepping ingredients with the line cooks frying food so nobody is left standing around waiting.",
+        "key_term": "Staleness: The degree to which training data relies on outdated model checkpoints, which can destabilize learning if left unchecked.",
+        "why_it_matters": "AI labs can drastically cut down the time and computing costs required to post-train advanced reasoning models.",
+        "future_signal": "Infrastructure engineering and systems-level orchestration are becoming primary bottlenecks and competitive advantages in frontier AI development.",
+        "ask": "How do you dynamically rebalance your compute nodes when moving from simple reasoning tasks to multi-turn agentic workflows?"
+      },
+      "date": "2026-12-24"
+    },
+    {
+      "arxiv_id": "2612.34691v2",
+      "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
+      "url": "https://arxiv.org/abs/2612.34691v2",
+      "authors": [
+        "Shuqi Lu",
+        "Hongwang Xiao",
+        "Hui Wang",
+        "Haotian Liu",
+        "Angxiao Yue",
+        "Chaofan Li",
+        "Si Cheng",
+        "Rong Liu",
+        "Minghui Jiang",
+        "Hongteng Xu",
+        "Qiwei Ye",
+        "Zheng Liu"
+      ],
+      "abstract": "Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations is central to genomic medicine and drug target discovery. Autonomous AI agents powered by LLMs have advanced across coding, mathematics, and research workflows, yet we lack a rigorous test of whether they can conduct full scientific discovery in human genetics. We introduce LiveGeneBench, an extensible benchmark comprising 71 tasks from experimental and clinical discoveries (2022-2026), together with a 40 GB research environment. Curated from the ongoing literature stream rather than static exams, LiveGeneBench evaluates agents inside a unified sandbox restricting multiomics reference knowledge and literature search to before 2022, supporting local code execution and blinded, anonymized GWAS summary statistics on polygenic diseases. It spans Open-Discovery (Hard), covering genome-wide nomination of novel clinical disease genes, and Perturbation-V2F (Medium), covering coding and noncoding functional variant prioritization with decoupled contrastive mechanism probes. Across both tracks, tasks pair deterministic target ranking with mechanistic verification grounded in agents' own data analyses and admissible literature. Among 16 agent systems spanning frontier and compact open-weight models, the strongest agent (GPT-6.3-Astra) passes only 53.8% of the 65 tasks requiring both accurate predictions and mechanistic explanations, despite supporting evidence in the provided sandbox for most tasks. Temporal splits, closed-book controls, and non-LLM baselines show clear tool gains, yet frontier agents still struggle to prove mechanisms from raw data, reason over noncoding assays, abstain under ambiguity, and avoid unproductive compute loops, while compact or earlier open models (3B-31B active parameters) trail a classical bioinformatics baseline on variant prioritization.",
+      "theme": "AI for science & deeptech",
+      "emoji": "🔬",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 4
+      },
+      "overall": 4.4,
+      "card": {
+        "in_short": "The authors introduce a rigorous benchmark using ongoing discoveries to test whether AI agents can autonomously conduct complex genetic and biological research.",
+        "picture_it": "Like giving a brilliant medical researcher a simulated lab and a stack of unread case files to see if they can independently discover a disease cure.",
+        "key_term": "GWAS Summary Statistics: Numerical metrics that summarize genetic association tests across populations to identify markers linked to specific diseases.",
+        "why_it_matters": "Biotech and pharmaceutical companies need reliable ways to benchmark whether automated agents can genuinely accelerate drug discovery without hallucinating.",
+        "future_signal": "Evaluation is shifting from static, multiple-choice academic exams to dynamic, longitudinal research environments that test true scientific reasoning.",
+        "ask": "What distinguishes the agents that successfully navigate your benchmark from those that simply memorize biological correlations from their pretraining data?"
+      },
+      "date": "2026-12-24"
+    },
+    {
+      "arxiv_id": "2612.37404v1",
+      "title": "Sorting Out the Weakest Link: Demand Sorting and the Market Value of Jagged AI Capabilities",
+      "url": "https://arxiv.org/abs/2612.37404v1",
+      "authors": [
+        "Yukun Zhang",
+        "Qiqi Xu"
+      ],
+      "abstract": "When attributes are complements in production, do markets penalise uneven products? AI models offer a natural test: their capabilities are jagged, agentic work is widely argued to be O-ring in component skills, and the industry ranks models by leaderboard averages. We show that when demand is matched to models task by task, through routing or specialised buyers, market valuation need not inherit the complementarity of production, and that buyers' routing and sellers' specialisation reinforce each other. Empirically, for models released through January 2026, markets do not value capabilities as O-rings: on each of four score scales, holding the mean fixed, the weakest component raises tool-use success in production but lowers prices. Across model families the weakest component carries a negative price premium, a contrast that also reflects how labs position and cost their product lines and that disappears within families. Application choices, which buyers make, independently reject Cobb-Douglas or stronger complementarity at about the 5% level (one-sided). The results hold up to measurement error, selection on unobservables and task-mix weights, using an estimator that does not manufacture curvature in simulated data; whether markets actively reward peaks remains unsettled. Entrants from challenger labs take usage on the skills where they are strong, chiefly agentic tool use. For measurement, an O-ring quality index would understate the decline in quality-adjusted inference prices by 9.8 percentage points a year (95% interval 4.5-14.2), whereas the equal-weight composite stays within about 1.2 points a year of every aggregator the data allow.",
+      "theme": "Business & startups",
+      "emoji": "🚀",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 5
+      },
+      "overall": 4.25,
+      "card": {
+        "in_short": "The paper finds that software markets do not penalize AI models for having uneven capabilities as harshly as strict production theories predict.",
+        "picture_it": "Like a consumer buying a Swiss Army knife even if the scissors are dull, simply because the blade is exceptionally sharp for their specific task.",
+        "key_term": "Complementarity: A property where multiple components must all be high quality for the final product to have any value.",
+        "why_it_matters": "Challenger AI labs can successfully monetize specialized models that excel at specific tasks like coding, even if they lag behind leaders overall.",
+        "future_signal": "The AI market is moving away from a winner-take-all race for general intelligence toward modular ecosystems where buyers route tasks to specialized models.",
+        "ask": "How should startup labs price specialized models when enterprise buyers increasingly route tasks dynamically to whichever model does it best?"
+      },
+      "date": "2026-12-24"
+    }
+  ]
+}
