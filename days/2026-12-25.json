@@ -1,0 +1,256 @@
+{
+  "date": "2026-12-25",
+  "picks": [
+    {
+      "arxiv_id": "2612.40075v1",
+      "title": "QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime",
+      "url": "https://arxiv.org/abs/2612.40075v1",
+      "authors": [
+        "Hui Kang Tong",
+        "Thinh Nguyen",
+        "Nguyen Anh Nhat",
+        " Vincent",
+        " Nguyen",
+        "Sahil Dua"
+      ],
+      "abstract": "Most AI benchmarks pause the environment while a model thinks, but real-world tasks such as robotics and live software run on a clock. We introduce QuickGameBench, a benchmark of 20 short browser games (at most one minute each) where humans and AI play through the same screen and controls without pausing. Across 18 AI systems (3 trials per game each) and a five-person human panel, a clear gap remains. Humans average 0.793 (clearing 72% of runs), while the strongest AI system, OpenAI's live-video desktop agent Skydive (GPT-6.1 Terra), reaches 0.605 (31/60 trials cleared), nearly 34x higher than the same model inside a turn-based Codex harness (0.018). Every API and local-GPU harness scores at most 0.126, with fast local open models without reasoning (Qwen4-35B-A3B at 0.126) beating slower frontier APIs (GPT-6.3 Astra at 0.105). Inspecting gameplay replays shows that even live-video agents struggle with hand-eye coordination, recovering from mistakes, timed action holds, and anticipating moving targets. Online GRPO post-training improves open models on the games they train on, but a clean held-out split shows no transfer to unseen games.",
+      "theme": "Frontier LLMs & reasoning",
+      "emoji": "🧠",
+      "scores": {
+        "novelty": 5,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.8,
+      "card": {
+        "in_short": "The paper introduces QuickGameBench to test AI on real-time browser games without pauses, showing that current AI systems lag significantly behind humans in hand-eye coordination and live reaction.",
+        "picture_it": "Like playing a live video game where the screen never freezes for you to think.",
+        "key_term": "QuickGameBench: A benchmark of short browser games played continuously by humans and AI without pausing.",
+        "why_it_matters": "It exposes critical blind spots in current AI agents meant for robotics, live software, and real-time interactive environments.",
+        "future_signal": "Future AI development will shift heavily toward continuous, real-time control rather than slow, turn-based reasoning.",
+        "ask": "How do you plan to bridge the massive gap between slow reasoning models and fast, real-time execution?"
+      },
+      "date": "2026-12-25"
+    },
+    {
+      "arxiv_id": "2612.40066v1",
+      "title": "Surrogate-Guided Measured Search for Cost-Efficient LLM Serving Configurations",
+      "url": "https://arxiv.org/abs/2612.40066v1",
+      "authors": [
+        "Vishwanath Kumaraswamy",
+        "Rohit Saboo",
+        "Fatemeh Mansoori",
+        "Bharat Bojja",
+        "Deepak Gowda",
+        "Aditya Aggarwal",
+        "Nabeel Ahmad Khan",
+        "Prashant Chauhan",
+        "Andrei Zinovjev",
+        "Dan Liu",
+        "Shixian Cui",
+        "Abhishek Tiwary",
+        "Andrey Skripka",
+        "Abhinav Shankaranarayanan Venkataraman",
+        "Shreesha Prabhu Karkala",
+        "Laxman Muttineni",
+        "Udbhav Govil",
+        "Connor Hovanessian",
+        "Gabriele L. Norsworthy",
+        "Surya Vengadesan",
+        "Athanasios Nikolakopoulos",
+        "Vidit Bansal",
+        "Abhijit Shanbhag",
+        "Shruti Dubey",
+        "Haohang Huang",
+        "Emilio Maldonado",
+        "Venessa Tauro",
+        "Wisam Hussain",
+        "Tao Zhang",
+        "Erdinc Basci",
+        "Ido Rosen"
+      ],
+      "abstract": "Serving cost is a major factor in deploying large language models, and serving one cheaply requires choosing a cloud instance, a serving framework, a numerical precision, a degree of tensor parallelism, and many engine settings. In our measurements, the first four choices change cost by up to 4x, while tuning engine settings on a fixed stack usually changes it by only a few percent. These choices interact, and the space is large: 12,480-66,200 candidate configurations per model and precision setting after removing infeasible ones, with a single-GPU benchmark taking about half a GPU-hour. Existing tools either predict performance offline or tune one engine on hardware the user chooses. We present MARS (Model Acceleration and Recommendation Service), a system that searches all of these choices together. It ranks every candidate with a roofline model built from published hardware specifications, benchmarks a small batch on the target hardware each round, and corrects the model from the measurements. Across five LLMs, with up to four NVIDIA GPU families and two serving frameworks per model, MARS measures fewer than 0.3% of the candidates and finds configurations within about 3% of the cheapest one measured by any method. On the fixed stacks we tested, published tuners tie it, so its benefit comes from searching the stack. Against a written tuning protocol executed by an agent, its first round costs about as many GPU-hours as the entire protocol and already matches or beats it in the three settings where search costs are comparable. Overall, MARS ties the protocol in five of ten settings and costs 7-55% less in the other five; four of those gains come from selecting a different instance or tensor-parallel degree. On eight production workloads at Amazon, its recommendations reduced serving cost by a median of 20%.",
+      "theme": "Efficient AI & chips",
+      "emoji": "🔌",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 4
+      },
+      "overall": 4.3,
+      "card": {
+        "in_short": "The paper introduces MARS, a system that tests and combines hardware, frameworks, and model settings to slash LLM serving costs by a median of 20%.",
+        "picture_it": "Like finding the exact right mix of car parts and fuel to make a delivery truck run at peak efficiency.",
+        "key_term": "MARS: Model Acceleration and Recommendation Service, which searches server configuration spaces efficiently.",
+        "why_it_matters": "It allows cloud providers and enterprises to drastically lower the expensive infrastructure bills of running large language models.",
+        "future_signal": "AI deployment will increasingly rely on automated, hardware-aware optimization rather than manual guesswork.",
+        "ask": "How long does it take MARS to find an optimal configuration for a brand-new GPU architecture?"
+      },
+      "date": "2026-12-25"
+    },
+    {
+      "arxiv_id": "2612.41331v1",
+      "title": "GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents",
+      "url": "https://arxiv.org/abs/2612.41331v1",
+      "authors": [
+        "Yuanshuai Li",
+        "Yuping Yan",
+        "Yunqi Zhao",
+        "Jiaqi Cheng",
+        "Bingxun Guo",
+        "Yaochu Jin"
+      ],
+      "abstract": "Long-horizon mobile manipulation requires sustaining physical progress across coupled actions. Existing robot-use agents close the loop over vision and controller status, but these signals alone fail to expose coupled feasibility, realized physical effects, or how local repairs disturb prior progress. Rather than perfecting every motion, reliable long-horizon robot use requires grounding this closed loop in physical execution so recovery targets the missing physical effect. We introduce GroundedRUA, which equips a frozen foundation model with lightweight, deterministic physical computation derived solely from onboard observations and local robot state, without policy training, privileged state, persistent world modeling, or scripted recovery. It integrates three composable capabilities: feasibility grounding verifies coupled reachability before acting, deviation diagnosis explains stalled motions and flags uncertain grasps after acting, and progress continuity safeguards stability and prior outcomes across steps. Driven by a single frozen GPT-6.2-Sol model across 300 BEHAVIOR-1K episodes spanning all 100 tasks, GroundedRUA achieves a 70.7% success rate and a 0.809 mean progress score, reaching 78.0% Pass@2 and 0.872 mean progress with a second independent rollout, while outperforming prior generalist robot-use agents by 21.0 percentage points at matched reasoning effort. Controlled ablations at matched inference cost show that removing action-level grounding and progress continuity drops 20-task completion from 75.0% to 30.0% while tripling stalled arm motions and triggering sustained navigation stalls, and the same local framework transfers directly to physical wheeled dual-arm robots.",
+      "theme": "Robotics & embodied AI",
+      "emoji": "🦾",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 5
+      },
+      "overall": 4.25,
+      "card": {
+        "in_short": "The paper introduces GroundedRUA, which adds lightweight physical checks to robot AI models so they can recover from mistakes and complete long tasks reliably.",
+        "picture_it": "Like adding a carpenter's level and ruler to a robot arm so it checks its own work as it builds.",
+        "key_term": "GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents, using deterministic physical computations.",
+        "why_it_matters": "It makes warehouse and domestic robots far more reliable by stopping them from repeating physical errors.",
+        "future_signal": "General-purpose robots will rely more on smart, local physical checks rather than massive, heavy end-to-end training.",
+        "ask": "How does GroundedRUA handle unexpected physical obstacles that change the environment mid-task?"
+      },
+      "date": "2026-12-25"
+    },
+    {
+      "arxiv_id": "2612.41434v1",
+      "title": "ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies",
+      "url": "https://arxiv.org/abs/2612.41434v1",
+      "authors": [
+        "Sooyoung Kim",
+        "Nicolas Dickenmann",
+        "Sai Haneesh Allu",
+        "Daniel Wu",
+        "Jack Xu",
+        "Ankit Goyal"
+      ],
+      "abstract": "Recent work shows that agents based on large language models can act as robot policies that plan movements and adapt them through visual feedback. These results use robots with parallel grippers, and it remains unclear whether the approach extends to dexterous manipulation, where an agent must coordinate multiple joints across the arms, hands and torso. We present ProDigi, an agentic policy for bimanual dexterous manipulation. In a one-time preparation phase, before it sees any task, ProDigi uses a robot model, camera calibration and basic motion-checking tools to write and test its own code for perception, motion planning and grasping. During a task, it plans each second of motion for all 57 joints of the Proception 1 robot from camera images and joint measurements, and then observes the result. To study such agents under controlled conditions, we introduce RoboLab-Dex, which places a simulated Proception 1 in the 120 tasks of the RoboLab-120 benchmark. ProDigi solves 110 of these tasks (91.7%), and 113 (94.2%) with scoring corrections, compared with 89.2% for the best published result on RoboLab-120, which uses the original single-arm robot with a parallel-jaw gripper. Ablation studies show that preparation and a movable waist contribute most to this result, and that a newer model helps more than additional reasoning. On the physical robot, ProDigi succeeds zero-shot in 12 of 15 trials across five tasks, including sorting waste and stacking bowls.",
+      "theme": "Robotics & embodied AI",
+      "emoji": "🦾",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 5
+      },
+      "overall": 4.25,
+      "card": {
+        "in_short": "The paper presents ProDigi, an AI policy that lets robots write their own code to control 57 joints across arms, hands, and torso for complex dexterous tasks.",
+        "picture_it": "Like a concert pianist writing their own sheet music on the fly before sitting down to play a difficult piece.",
+        "key_term": "ProDigi: An agentic policy for bimanual dexterous manipulation that plans multi-joint movements.",
+        "why_it_matters": "It enables advanced robots to handle delicate, multi-handed tasks like sorting waste or assembling components.",
+        "future_signal": "Robot programming will shift from hardcoded instructions to self-generated code driven by foundation models.",
+        "ask": "How robust is ProDigi's self-generated code when transferred to completely novel physical environments?"
+      },
+      "date": "2026-12-25"
+    },
+    {
+      "arxiv_id": "2612.41057v1",
+      "title": "Nesterov Policy Optimization",
+      "url": "https://arxiv.org/abs/2612.41057v1",
+      "authors": [
+        "Yuzhong Zhao",
+        "Lingjie Jiang",
+        "Yilin Jia",
+        "Xun Wu",
+        "Daixuan Cheng",
+        "Tengchao Lv",
+        "Zhiliang Peng",
+        "Shaohan Huang",
+        "Li Dong",
+        "Lei Cui",
+        "Furu Wei"
+      ],
+      "abstract": "Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing task-specific capability and preserving general capability (measured by perplexity on general pre-training text). In this regime, widely used algorithms such as GRPO and Score Centering variants suffer severe instability: task accuracy collapses while general-text perplexity drifts substantially. To maximize task-specific gains while keeping general capability intact, we propose Nesterov Policy Optimization (NPO), an off-policy RL algorithm derived from Policy Mirror Descent with a Nesterov-updated anchor policy. This anchor uses slow parameter averaging to damp short-term drift and lookahead to track the current policy. By regularizing updates toward this moving anchor, our ratio-free mirror-descent objective stabilizes learning from stale, mismatched rollouts. Across reasoning and multi-environment agentic RL benchmarks under FP4 asynchronous training, NPO prevents collapse, substantially improves task accuracy over strong off-policy baselines, and keeps general-text perplexity close to the base model, offering a simple, principled path to high-reward, low-forgetting LLM RL in realistic off-policy settings. Code is available at https://github.com/callsys/NPO.",
+      "theme": "Frontier LLMs & reasoning",
+      "emoji": "🧠",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 5
+      },
+      "overall": 4.25,
+      "card": {
+        "in_short": "The paper introduces Nesterov Policy Optimization (NPO), an RL algorithm that boosts reasoning in LLMs while preventing task-specific drift and general-text forgetting.",
+        "picture_it": "Like a runner taking careful, calculated strides forward while keeping a heavy anchor rope tied securely to a sturdy post.",
+        "key_term": "Nesterov Policy Optimization: An off-policy RL algorithm derived from Policy Mirror Descent with a Nesterov-updated anchor policy.",
+        "why_it_matters": "It allows companies to train smarter AI reasoning models without ruining their general knowledge and language skills.",
+        "future_signal": "Model training will increasingly adopt stability-focused algorithms to prevent catastrophic forgetting during reinforcement learning.",
+        "ask": "What exact hyperparameter tuning is required to balance the anchor policy's drift against task-specific gains?"
+      },
+      "date": "2026-12-25"
+    },
+    {
+      "arxiv_id": "2612.40869v1",
+      "title": "DuplexOne: Real-Time Tool and Computer Use with a Single Full-Duplex Policy",
+      "url": "https://arxiv.org/abs/2612.40869v1",
+      "authors": [
+        "Yuxiao Cheng",
+        "Xinxin Song",
+        "Zhao Yang",
+        "Kaidi Yang",
+        "Shiyu Zhang",
+        "Jingduo Pan",
+        "Yinan Shi",
+        "Yawei Jueluo"
+      ],
+      "abstract": "Full-duplex speech models enable natural voice interaction by listening, speaking, and handling interruptions simultaneously, yet they cannot call external tools or control a live desktop GUI. Conversely, tool and GUI agents expect turn-based prompts, while cascade and foreground--background pipelines struggle with pause timing and cannot reliably halt or redirect actions mid-execution. We introduce DuplexOne, a 9.5B full-duplex multimodal model that unifies continuous speech, live screen observations, tool invocation, and GUI control on a shared real-time timeline... We train the model in three phases: reasoning-augmented agentic SFT for core tool-calling and computer-use capabilities, full-duplex SFT for direct real-time turn-taking and interruption handling, and closed-loop online reinforcement learning on live Ubuntu desktops to directly optimize multi-step execution and real-time decision making from environment feedback. On Full-Duplex-Bench v3 for spoken tool calling, DuplexOne RL surpasses all released open-weight baselines with 55% Pass@1 and 94.8% Tool F1 (within 1pt of DuplexOne SFT at 56% Pass@1 and 96.0% Tool F1), while ranking first among released open-weight models on Full-Duplex-Bench v1.5 overlap discrimination (82.00% overall, exceeding GPT-Live-1 and Gemini 4 Live) and preserving strong turn-taking on Full-Duplex-Bench v1. To evaluate real-time full-duplex computer use, we further construct DuplexCUA-Ubuntu, a bilingual live-Ubuntu desktop benchmark of 834 episodes assessing collaborative agency across hesitations, mid-task interruptions, and background speech. On DuplexCUA-Ubuntu, DuplexOne achieves 56.1% overall success and 55.7% across full-duplex interactions (96.7% retention), surpassing 12B--19B cascade and foreground--background baselines at 2.3--3.9x lower completion latency.",
+      "theme": "AI agents",
+      "emoji": "🤖",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 5
+      },
+      "overall": 4.25,
+      "card": {
+        "in_short": "The paper introduces DuplexOne, a 9.5B multimodal model that unifies continuous speech, screen observation, and tool use into a single real-time timeline.",
+        "picture_it": "Like an executive assistant who can talk on the phone, look at your computer screen, and execute commands simultaneously without missing a beat.",
+        "key_term": "DuplexOne: A full-duplex multimodal model combining continuous speech, tool invocation, and GUI control.",
+        "why_it_matters": "It paves the way for fluid, voice-driven AI companions that can genuinely operate computers and software alongside humans.",
+        "future_signal": "AI interfaces will merge voice, vision, and action into seamless, interruptible real-time streams.",
+        "ask": "How does DuplexOne handle high network latency when streaming real-time screen pixels and audio simultaneously?"
+      },
+      "date": "2026-12-25"
+    },
+    {
+      "arxiv_id": "2612.39815v1",
+      "title": "Safe Automated Research",
+      "url": "https://arxiv.org/abs/2612.39815v1",
+      "authors": [
+        "Akbir Khan"
+      ],
+      "abstract": "As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creating trustworthy automated research assistants who can work thousands of hours on alignment problems. The key insight is that solving this more immediate challenge enables us to multiply our research capacity by orders of magnitude, transforming our ability to address harder alignment problems. Through three complementary multi-agent approaches, we develop practical frameworks for ensuring automated researchers remain aligned with their intended purpose. First, we introduce Shaper, which demonstrates how less capable systems can influence more sophisticated ones through strategic interaction, achieving 45% higher collective rewards in complex environments. Second, we develop debate protocols that enable verification of AI-generated research outputs, allowing non-expert judges to achieve 88% accuracy in evaluating expert conclusions despite lacking domain knowledge. Finally, we create adaptive monitoring systems for extended deployment, reducing harmful outputs by 80% while maintaining 98% capability through dynamic behavior assessment. These methods are particularly suited to AI research automation, where verification becomes more crucial than specification, temporal robustness prevents gradual drift, and multiplicative safety scales with capability. By focusing on human-level automated researchers rather than abstract superintelligence, this work provides immediate practical value for the critical transition period we now approach. Every improvement in our ability to safely oversee automated researchers directly multiplies our capacity to solve alignment challenges, creating a foundation for bootstrapping our way to more capable systems.",
+      "theme": "Safety & interpretability",
+      "emoji": "🛡️",
+      "scores": {
+        "novelty": 4,
+        "rigor": 3,
+        "impact": 5,
+        "relevance": 4
+      },
+      "overall": 4.1,
+      "card": {
+        "in_short": "The paper proposes automating alignment research using trustworthy AI assistants, deploying multi-agent methods like Shaper and debate protocols to safely multiply research capacity.",
+        "picture_it": "Like a team of junior researchers who double-check each other's lab notes so the head scientist can focus on big-picture safety.",
+        "key_term": "Shaper: A multi-agent framework where less capable systems strategically influence more sophisticated ones.",
+        "why_it_matters": "It creates a practical blueprint for scaling AI safety research rapidly using automated assistants.",
+        "future_signal": "The field of AI alignment will increasingly transition from manual human oversight to automated, agent-driven verification.",
+        "ask": "How do you ensure that the automated research assistants don't develop subtle blind spots or biases over thousands of hours of work?"
+      },
+      "date": "2026-12-25"
+    }
+  ]
+}
