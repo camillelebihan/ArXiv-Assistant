@@ -1,0 +1,175 @@
+{
+  "week": "2026-W52",
+  "label": "21–27 Dec 2026",
+  "synthesis": {
+    "big_picture": [
+      "World models are transforming embodied AI by enabling robots to master physical tasks safely in simulation before entering the real world.",
+      "Autonomous research loops demand rigorous noise measurement to prevent false discoveries and ensure genuine algorithmic progress.",
+      "Scaling trends are shifting from brute-force multi-agent complexity back to highly optimized single agents and direct empirical physics modeling."
+    ],
+    "watch_next": "Watch for new breakthroughs in bridging the latency gap between human real-time reaction speeds and multimodal AI decision-making."
+  },
+  "picks": [
+    {
+      "arxiv_id": "2612.35592v2",
+      "title": "Scaling Reinforcement Learning in World Models for Generalist Embodied Agents",
+      "url": "https://arxiv.org/abs/2612.35592v2",
+      "authors": [
+        "Zhilong Zhang",
+        "Yihao Sun",
+        "Longfei Li",
+        "Hao Luo",
+        "Da Peng",
+        "Yucheng Wang",
+        "Guanghao Li",
+        "Juncheng Mu",
+        "Heyuan Yao",
+        "Yang Yu",
+        "Ceyuan Yang",
+        "Qian Wang"
+      ],
+      "abstract": "We investigate whether scaling reinforcement learning (RL) in a world model improves robot policy generalization to unseen real-world tasks. We begin by fine-tuning Omni, a pretrained unified multimodal model, on egocentric human video, UMI recordings, and real-robot trajectories to predict multi-view observations from visual histories and robot actions for closed-loop rollouts on novel tasks. To supply diverse training tasks at scale, we build an agent-driven task construction pipeline that grounds manipulation tasks in recorded robot videos, expands initial-scene diversity through image editing, and validates candidates via world-model rollouts. Across this task pool, our model-based RL system collects parallel rollouts in the world model and optimizes a vision-language-action (VLA) policy with PPO using feedback from a VLM reward model. Scaling from 16 to 64, 256, and 1,024 tasks with 16,384 initial scenes yields consistent gains on 228 unseen real-robot tasks, raising success from 41.58% before RL to 70.70%. Beyond higher success rates, RL improves instruction following and accelerates execution, making the VLA a more reliable low-level controller for long-horizon embodied agents.",
+      "theme": "Robotics & embodied AI",
+      "emoji": "🦾",
+      "scores": {
+        "novelty": 5,
+        "rigor": 5,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 5.0,
+      "card": {
+        "in_short": "Researchers scaled up a virtual world model to train robot policies, teaching them to handle hundreds of new physical tasks without human demonstrations.",
+        "picture_it": "Like teaching a driver entirely inside a hyper-realistic racing video game before letting them loose on real city streets.",
+        "key_term": "World Model: An AI system that learns the rules and physics of an environment to predict future outcomes based on actions.",
+        "why_it_matters": "Robotics companies can train general-purpose physical helpers much faster and cheaper without dangerous, expensive trials in the physical world.",
+        "future_signal": "Embodied AI is moving from brittle hardcoded behaviors to simulation-trained neural networks that adapt smoothly to messy real-world environments.",
+        "ask": "How do you ensure the physical simulation gap doesn't cause your robot to fail when it encounters unexpected friction or lighting?"
+      },
+      "date": "2026-12-24"
+    },
+    {
+      "arxiv_id": "2612.36359v1",
+      "title": "Measure First: The Noise Floor of an Autonomous Research Loop Dominates Its Accept Rule",
+      "url": "https://arxiv.org/abs/2612.36359v1",
+      "authors": [
+        "Brian Jalaian",
+        "Venkat R. Dasari"
+      ],
+      "abstract": "Autonomous research agents change their code, retrain, evaluate, and keep the change if the score went up. Recent work proposes better statistical tests for this keep-or-discard decision. We argue that the first problem is that nobody measures how noisy the score is, and we measure it in four ways. First, we re-run one production LLM distillation-and-quantization pipeline, unchanged, thirty times in each of sixteen settings (480 runs): run-to-run spread varies 3.7-fold across settings, and the improvement the pipeline's own authors were chasing cannot be distinguished from this noise. Second, we read the source code of 26 systems: sixteen of eighteen deployed agent loops keep a change after a single run, and none enforces a noise estimate in code. Third, we replay eleven decision rules on the measured runs. A five-run Welch t-test reaches 0.180 power at half a standard deviation where the best valid e-process we tried reaches 0.099, and under a true null with unequal variances it averages 0.047 false-accept (nominal 0.05); taking an external noise estimate from three runs breaks the corrected e-process in eleven of sixteen settings. Fourth, we evaluate the same frozen weights 3,627 times on seven NVIDIA GPU models. Scores move in whole questions, two GPUs that are each perfectly repeatable still disagree by twenty, and running inputs one at a time removed the drift in the four cases we tested. Finally, when we replay a hundred decisions, even Welch accepts falsely at least once in about half of loops. We recommend three things. Before trusting any comparison, re-run the unchanged pipeline at least ten times on the hardware the loop will use, to learn how much the score moves on its own. Decide with a test that estimates the noise from the runs themselves, such as a Welch t-test, rather than one handed a noise level from outside. Report a loop's gain only from runs taken after it stops.",
+      "theme": "Safety & interpretability",
+      "emoji": "🛡️",
+      "scores": {
+        "novelty": 5,
+        "rigor": 5,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 5.0,
+      "card": {
+        "in_short": "This paper shows that autonomous AI coding loops often make false claims of improvement because they ignore inherent hardware and generation noise.",
+        "picture_it": "Like a weather station that claims global warming is happening based on a thermometer sitting directly next to a coffee maker.",
+        "key_term": "Noise Floor: the baseline level of unavoidable random variation in a measurement system.",
+        "why_it_matters": "Companies risk wasting money deploying AI-optimized code that is actually just random statistical luck rather than a real performance gain.",
+        "future_signal": "AI engineering tools will soon require rigorous scientific benchmarking before code changes are automatically pushed to production.",
+        "ask": "How do you separate genuine algorithmic improvements from run-to-run hardware variance in your automated loops?"
+      },
+      "date": "2026-12-23"
+    },
+    {
+      "arxiv_id": "2612.35451v1",
+      "title": "$χ_0$: Empirical Laws Guide Atomistic Modeling at Scale",
+      "url": "https://arxiv.org/abs/2612.35451v1",
+      "authors": [
+        "Eric Qu",
+        "Tobias Kreiman",
+        "Kelvin Lee",
+        "Atul Thakur",
+        "Yutong Bai",
+        "Aditi S. Krishnapriyan"
+      ],
+      "abstract": "Computational modeling underpins advances across physics, chemistry, and materials science, and growing quantum mechanical datasets and compute create an opportunity for more general atomistic models. We show that empirical laws can systematically guide this scaling of resources, informing chemistry-dependent data sampling, compute-optimal model sizes, and hyperparameters, while also predicting how learned physical properties improve with scale. To study these scaling laws and efficiently leverage modern hardware, we develop $χ_0$, a graph-free model that learns atomic locality from data. With a single set of weights, $χ_0$ achieves state-of-the-art performance on both experimental and computational evaluations covering molecules, catalysts, and materials. We show that $χ_0$ deploys practically at scale: distillation produces faster models while retaining accuracy, and less than an hour of fine-tuning adapts the model to higher levels of theory, enabling modeling across electrolytes, catalyst surfaces, and billion-atom systems. As data and compute expand, pairing general architectures with empirical scaling laws offers a principled path to exploring new chemistries and objectives without costly redesign for each task. We hope $χ_0$ provides a framework for harnessing these growing resources and look forward to working with the community to push the frontier of data-driven chemistry. We open-source our models at https://ask-berkeley.github.io/chi .",
+      "theme": "AI for science & deeptech",
+      "emoji": "🔬",
+      "scores": {
+        "novelty": 5,
+        "rigor": 5,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 5.0,
+      "card": {
+        "in_short": "Researchers built a graph-free atomistic model called chi_0 that uses empirical scaling laws to predict chemical and material properties efficiently.",
+        "picture_it": "Like using a universal blueprint recipe to accurately scale up baking chemistry from a single cookie to an industrial factory.",
+        "key_term": "chi_0: A graph-free atomistic model that learns atomic locality from data to achieve state-of-the-art performance across molecules and materials.",
+        "why_it_matters": "Companies can rapidly simulate new materials and catalysts at scale without spending months on costly, task-specific redesigns.",
+        "future_signal": "Atomistic modeling is shifting from bespoke simulations toward data-driven, general-purpose architectures guided by strict empirical laws.",
+        "ask": "How do you ensure that empirical laws derived from current datasets generalize safely to entirely unseen chemical domains?"
+      },
+      "date": "2026-12-22"
+    },
+    {
+      "arxiv_id": "2612.28759v1",
+      "title": "What Do Additional Agents Buy? A Controlled Comparison of Single- & Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2612.28759v1",
+      "authors": [
+        "Max Ruiz Luyten",
+        "Rahul Duggal",
+        "Tomas Pfister",
+        "Mihaela van der Schaar",
+        "Jinsung Yoon"
+      ],
+      "abstract": "Should developers optimize a single-agent system (SAS) or build a multi-agent system (MAS)? Intuition suggests that additional agents, through specialized workflows and separate context windows, should improve performance by scaling test-time compute, dividing subtasks, and avoiding context contamination; we ask whether an optimized SAS can match those gains on modern backbones. We compare optimized SAS and MAS across reasoning, business automation, document research, and software engineering tasks with Claude Sonnet 4.6 and 5, Gemini 3.8 Flash, and Qwen3-235B. With the newest models tested (Sonnet 5 and Gemini 3.8 Flash), SAS match or beat every MAS across our benchmarks, usually at lower cost (up to three times cheaper) and up to three times lower median latency. In fact, when an optimizer can build either, it explores both but usually returns a SAS, as SAS candidates score best. More generally, on these models, no MAS outperforms running the same workflow in one context, provided the SAS uses the same test-time compute. On SWE-bench Lite, WideSearch, ADRS, and SkyDiscover, our SAS also match or beat human-designed published MAS, including recent systems reporting state-of-the-art or expert-level results. Across all settings, a MAS outperforms the best SAS only on the older or weaker backbones, Sonnet 4.6 and Qwen3-235B, where fresh subagent contexts counteract early stopping or accuracy plateaus on long trajectories. These results support a practical default on modern backbones: optimize a SAS first, and add agents only when a controlled comparison shows that they help.",
+      "theme": "AI agents",
+      "emoji": "🤖",
+      "scores": {
+        "novelty": 5,
+        "rigor": 5,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 5.0,
+      "card": {
+        "in_short": "Researchers tested whether complex multi-agent systems beat well-optimized single agents and found that strong modern models perform better with a single agent.",
+        "picture_it": "Like running a small company with one versatile employee who handles everything in his head, rather than hiring ten managers who waste time emailing each other.",
+        "key_term": "Single-Agent System (SAS): an artificial intelligence setup where one model processes a task from start to finish within a single context window.",
+        "why_it_matters": "Engineering teams can drastically simplify their AI architectures and cut cloud costs by dropping unnecessary multi-agent scaffolding.",
+        "future_signal": "The industry will likely pivot from building sprawling agent swarms back toward deeply optimizing single, highly capable model instances.",
+        "ask": "What specific task complexity threshold makes you decide to split a workflow across multiple agents rather than keeping it in one?"
+      },
+      "date": "2026-12-21"
+    },
+    {
+      "arxiv_id": "2612.40075v1",
+      "title": "QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime",
+      "url": "https://arxiv.org/abs/2612.40075v1",
+      "authors": [
+        "Hui Kang Tong",
+        "Thinh Nguyen",
+        "Nguyen Anh Nhat",
+        " Vincent",
+        " Nguyen",
+        "Sahil Dua"
+      ],
+      "abstract": "Most AI benchmarks pause the environment while a model thinks, but real-world tasks such as robotics and live software run on a clock. We introduce QuickGameBench, a benchmark of 20 short browser games (at most one minute each) where humans and AI play through the same screen and controls without pausing. Across 18 AI systems (3 trials per game each) and a five-person human panel, a clear gap remains. Humans average 0.793 (clearing 72% of runs), while the strongest AI system, OpenAI's live-video desktop agent Skydive (GPT-6.1 Terra), reaches 0.605 (31/60 trials cleared), nearly 34x higher than the same model inside a turn-based Codex harness (0.018). Every API and local-GPU harness scores at most 0.126, with fast local open models without reasoning (Qwen4-35B-A3B at 0.126) beating slower frontier APIs (GPT-6.3 Astra at 0.105). Inspecting gameplay replays shows that even live-video agents struggle with hand-eye coordination, recovering from mistakes, timed action holds, and anticipating moving targets. Online GRPO post-training improves open models on the games they train on, but a clean held-out split shows no transfer to unseen games.",
+      "theme": "Frontier LLMs & reasoning",
+      "emoji": "🧠",
+      "scores": {
+        "novelty": 5,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.8,
+      "card": {
+        "in_short": "The paper introduces QuickGameBench to test AI on real-time browser games without pauses, showing that current AI systems lag significantly behind humans in hand-eye coordination and live reaction.",
+        "picture_it": "Like playing a live video game where the screen never freezes for you to think.",
+        "key_term": "QuickGameBench: A benchmark of short browser games played continuously by humans and AI without pausing.",
+        "why_it_matters": "It exposes critical blind spots in current AI agents meant for robotics, live software, and real-time interactive environments.",
+        "future_signal": "Future AI development will shift heavily toward continuous, real-time control rather than slow, turn-based reasoning.",
+        "ask": "How do you plan to bridge the massive gap between slow reasoning models and fast, real-time execution?"
+      },
+      "date": "2026-12-25"
+    }
+  ]
+}
