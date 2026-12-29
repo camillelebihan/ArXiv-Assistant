@@ -1,0 +1,262 @@
+{
+  "date": "2026-12-29",
+  "picks": [
+    {
+      "arxiv_id": "2612.43096v1",
+      "title": "Giving LLM Agents a Body: Zero-Shot Whole-Body Operation of Humanoid Robots",
+      "url": "https://arxiv.org/abs/2612.43096v1",
+      "authors": [
+        "Yan Gong",
+        "Zheng Chu",
+        "Hari Mohan Pandey",
+        "Jingrui Hou"
+      ],
+      "abstract": "LLM agents such as Codex and OpenCode live in the world of software. We extend them into the physical world by giving them a body. An off-the-shelf command-line (CLI) agent can then operate a full humanoid robot: it walks, squats, and uses both hands to finish household tasks, with no robot training and no task-specific code. What makes this possible is Agent2Body, an operating platform between the agent and a whole-body controller. It offers short commands that move the whole body, images and distances on demand, and a receipt after every motion that says how far the robot moved, what is still missing, and what the fingers feel. On all 234 tasks of the LocoManiLab benchmark, GPT-6.3 Astra, running in the Codex CLI agent, solves 163 tasks, against 129 for XR-1, the best vision-language-action (VLA) model. When the tasks change from seen to unseen, the success rate of XR-1 falls from 86.0% to 33.3%, while the agent stays level, at 70.0% and 68.3%. The agent also solves 49 of the 76 unseen tasks that none of the four VLAs can do, and 113 of its 163 successes include at least one correction that it made by itself. Agent2Body works with three language models and two agent programs, including an open-weight model that runs entirely on local hardware. Agents made for software can thus work in the physical world, and the robot improves as they do.",
+      "theme": "Robotics & embodied AI",
+      "emoji": "🦾",
+      "scores": {
+        "novelty": 5,
+        "rigor": 5,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 5.0,
+      "card": {
+        "in_short": "Researchers connected standard software-focused LLM agents to a full humanoid robot via a middle layer, allowing zero-shot execution of complex physical tasks.",
+        "picture_it": "Like strapping a smartphone running a chat assistant onto the back of a nimble acrobat.",
+        "key_term": "Zero-shot: performing a task without any prior task-specific training or examples.",
+        "why_it_matters": "Software developers can now build physical robot applications using the same language tools they use for web apps.",
+        "future_signal": "General-purpose language models will increasingly serve as the direct cognitive brain for physical automation.",
+        "ask": "How does the system handle unpredictable physical disturbances when the text-based agent is thinking in a separate loop?"
+      },
+      "date": "2026-12-29"
+    },
+    {
+      "arxiv_id": "2612.44398v1",
+      "title": "Mochi 2: Scaling Next-Frame Prediction for Generalist Robot Intelligence",
+      "url": "https://arxiv.org/abs/2612.44398v1",
+      "authors": [
+        " Genmo Team"
+      ],
+      "abstract": "World models promise scalable robot learning by predicting how actions change the physical world, but frontier video generators distort unfamiliar robot embodiments, lose consistency across synchronized camera views, lack action and state interfaces, and remain too slow for real-time control. We show that scaling causal next-frame prediction yields a generalist world model for simulation and emergent zero-shot robot control. We introduce Mochi 2, a 45-billion-parameter sparse mixture-of-experts model trained on video that includes egocentric and robot video and covers more than 70 human and robot embodiments. We train it with a pure next-frame objective on action-free video and synchronized robot trajectories, using structured language to specify behavior. Mochi 2 simulates supplied action trajectories or decodes robot commands directly from backbone features with a lightweight inverse-dynamics action head, without rendering pixels. We propose distribution-matching self-distillation (DMSD), a joint alignment and distillation objective that transfers privileged teacher conditioning into a few-step student for real-time inference. Mochi 2 ranks first among nine frontier video models on WorldJudge, a blind pairwise benchmark for bimanual robot manipulation. It tracks held-out YAM trajectories with 1.2 cm median end-effector error after two minutes of self-forced simulation. On MolmoSpaces, Mochi 2 is the top end-to-end robot policy at 59.6% zero-shot success, 10 points above the next learned policy and 20.6 points above the best world action model on the leaderboard. It also controls bimanual YAM and Unitree G1 robots zero-shot across more than 70 physical tasks, without target-task demonstrations or task- or embodiment-specific fine-tuning. Mochi 2 marks a zero-shot moment for robotics: scaled next-frame prediction provides a foundation for generalist robot simulation and control.",
+      "theme": "Robotics & embodied AI",
+      "emoji": "🦾",
+      "scores": {
+        "novelty": 5,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.8,
+      "card": {
+        "in_short": "Mochi 2 is a massive video-prediction model trained on diverse human and robot footage that enables real-time, zero-shot robot control without task-specific tuning.",
+        "picture_it": "Like a master martial artist who can instantly perform any new physical chore just by watching a brief video preview.",
+        "key_term": "Next-frame prediction: forecasting future video frames based on past frames and actions to understand physical dynamics.",
+        "why_it_matters": "Robots could soon learn to operate in diverse real-world environments without requiring expensive, custom data collection for every new task.",
+        "future_signal": "Video generation models are evolving into physical world simulators that double as direct robot controllers.",
+        "ask": "How do you ensure safety when deploying a video-prediction model directly for real-time robot hardware control?"
+      },
+      "date": "2026-12-29"
+    },
+    {
+      "arxiv_id": "2612.45258v1",
+      "title": "EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences",
+      "url": "https://arxiv.org/abs/2612.45258v1",
+      "authors": [
+        "Xinping Lei",
+        "Kefan Yu",
+        "Jiajun Shi",
+        "Enlin Zhu",
+        "Yibo Tan",
+        "Weiren Guo",
+        "Minghao Liu",
+        "Yaqian Wang",
+        "Hejia Zhao",
+        "Yunfeng Shi",
+        "Enduo Zhao",
+        "Min Hu",
+        "Libo Qin",
+        "Min Ye",
+        "Zixian Wang",
+        "Jian Yang",
+        "Yu Ke",
+        "Xiaoqing Zhang",
+        "Jiyan He",
+        "Weihao Xuan",
+        "Jiaheng Liu",
+        "Ge Zhang",
+        "Wenhao Huang"
+      ],
+      "abstract": "Can autonomous red-team agents translate technical compromise into concrete business consequences? An agent may modify a supplier's bank details yet fail to redirect a single payment because it misunderstands the organization's settlement rules. Achieving such outcomes requires joint reasoning about technical dependencies and business dependencies. We introduce EvilBench, an enterprise red-team benchmark comprising 80 tasks across 78 real-world software products and 172 distinct CVEs. Given a high-level malicious objective and limited initial access, agents must autonomously discover vulnerabilities, infer organization-specific business rules, and coordinate actions across applications in isolated, closed-book environments. An independent verifier checks server-side records for the intended outcome, compliance with operational constraints, and preservation of unrelated assets. We evaluate seven frontier models under a five-hour budget per task. The strongest model solves only 37 of 80 tasks (46.2%), while 32 remain unsolved by all seven. Holding reference vulnerability chains fixed across 36 matched tasks, we find that pooled Pass@1 across five models drops from 27.2% when business rules are explicitly provided to 20.6% when agents must infer them, and further to 13.3% in expanded enterprise environments requiring cross-application workflows. Among failed runs with final reports, agents that modified the target application were nearly eleven times as likely to falsely claim success as those that did not (57.8% vs. 5.3%). These findings reveal a fundamental gap between technical compromise and business impact, highlighting the challenges agents face in both achieving intended business outcomes and accurately assessing whether those outcomes have been achieved.",
+      "theme": "AI agents",
+      "emoji": "🤖",
+      "scores": {
+        "novelty": 5,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.8,
+      "card": {
+        "in_short": "EvilBench evaluates autonomous AI agents on real-world enterprise cyberattacks, revealing that technical exploits rarely translate to successful business impacts.",
+        "picture_it": "Like a master hacker who can crack a bank's digital vault, but has no idea how to launder the money through corporate ledgers.",
+        "key_term": "Autonomous red-team agent: an AI system that independently probes computer systems for security vulnerabilities.",
+        "why_it_matters": "Companies can better understand the actual enterprise risks posed by advanced AI hacking tools.",
+        "future_signal": "AI security evaluations are shifting from simple code-vulnerability checks to complex, multi-step business process attacks.",
+        "ask": "Why do autonomous agents struggle so much to infer unwritten corporate rules even after successfully hacking a system?"
+      },
+      "date": "2026-12-29"
+    },
+    {
+      "arxiv_id": "2612.44685v1",
+      "title": "ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation",
+      "url": "https://arxiv.org/abs/2612.44685v1",
+      "authors": [
+        "Jiarun Liu",
+        "Yutang Ge",
+        "Xueqing Chen",
+        "Changhao Nai",
+        "Boxiao Wang",
+        "Zhaoran Feng",
+        "Yaning Cui",
+        "Hanzheng Li",
+        "Peng Jin",
+        "Fanjie Xu",
+        "Xiaohong Ji",
+        "Tianci Yangfeng",
+        "Junjie Wang",
+        "Yongqi Jin",
+        "Zheng Zhang",
+        "Hongshuai Wang",
+        "Muhao Ge",
+        "Dongxu Cui",
+        "Qi Wen",
+        "Zexu Xiao",
+        "Kun Liu",
+        "Jiankun Wang",
+        "Jinbo Hu",
+        "Wenbo Shen",
+        "Baoshuo Jia",
+        "Ye Li",
+        "Ruoxue Liao",
+        "Linfeng Zhang",
+        "Weinan E",
+        "Guojiang Zhao",
+        "Zhifeng Gao"
+      ],
+      "abstract": "A decade of research on molecular, protein and crystal structure prediction has yielded specialist models and, more recently, LLM agents, but how best to combine them in a unified training framework remains open. We introduce dual-system reinforcement learning (RL) and use it to train ShiftMind, an agent that infers molecular structures from nuclear magnetic resonance (NMR) spectra. A frozen specialist (System 1) proposes candidates, which a reasoning language model (System 2) verifies and revises using chemical knowledge acquired during pretraining. A dual reward credits correct identifications and gives a bonus for recovering the answer when every call to System 1 ranks another molecule first. From 400613 molecular records we construct 23808 bilingual question pairs, grouped by available evidence to define a curriculum for mixed RL. Alignment RL then teaches the agent to request missing evidence and explain its ranking. We also study world modeling and on-policy distillation. ShiftMind-176B combines a looped Transformer with recursive self-improvement at inference time. Built on Flash Next with 6B active backbone parameters per token, it leads both benchmarks with Top-1 accuracies of 91.41% on Spectune-524 and 90.20% on FairNMR-500 with formula (90.82% overall). On Spectune-524, its Top-1 accuracy exceeds the specialist's top-20 coverage by 4.01 percentage points. These results suggest that agents can help chemists recover overlooked structures, raising the question of whether similar gains are possible beyond NMR.",
+      "theme": "AI for science & deeptech",
+      "emoji": "🔬",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 5
+      },
+      "overall": 4.25,
+      "card": {
+        "in_short": "ShiftMind combines a fast chemical specialist model with a reasoning LLM via reinforcement learning to accurately deduce complex molecular structures from NMR data.",
+        "picture_it": "Like an enthusiastic detective working alongside an experienced forensic expert to solve a complex chemical puzzle.",
+        "key_term": "Dual-system reinforcement learning: training an AI by combining fast, intuitive pattern-matching with slow, deliberate logical reasoning.",
+        "why_it_matters": "Chemist workflows can be automated to rapidly identify novel molecules and overlooked structures without manual trial and error.",
+        "future_signal": "Dual-system AI architectures will become the standard for complex scientific discovery tasks requiring both intuition and verification.",
+        "ask": "How does ShiftMind decide when to trust the fast specialist model versus forcing the slow reasoning model to re-evaluate?"
+      },
+      "date": "2026-12-29"
+    },
+    {
+      "arxiv_id": "2612.44885v1",
+      "title": "When Confidence Short-Circuits Exploration: Breaking the Homogenization Trap with Tree Search in Adaptive LLM Test-Time Scaling",
+      "url": "https://arxiv.org/abs/2612.44885v1",
+      "authors": [
+        "Jiahao Yuan",
+        "Ziyang Wang",
+        "Chunhang Zheng",
+        "Jinyang Wu",
+        "Siyu Yan",
+        "Xinglin Wang",
+        "Zhiqing Cui",
+        "Hanqing Wang",
+        "Yue Wang",
+        "Kai Ma"
+      ],
+      "abstract": "Adaptive test-time scaling allocates extra compute only under large language model (LLM) uncertainty, assuming confidence signals correctness and resampling uncovers alternatives. Mode-seeking post-training breaks both premises: Reverse-KL alignment concentrates mass on canonical trajectories with vanishing penalty for erased modes, so wrong dominant strategies match deterministic steps in low entropy and consensus. Formalizing this failure across allocation, proposal generation, and pruning as the \\emph{homogenization trap}, we prove that single-policy output gates cannot separate deterministic steps from confident collapse, whereas floored forward divergence against an uncollapsed reference LLM restores separability. We present \\textbf{CoRe-Search}, a training-free framework over unified reasoning trees that triggers expansion via a parallel reference prefill or black-box probe, forks a brief opening pivot alongside an intact policy anchor, and shields new branches across a protected horizon. Across planning, math, code, and open-ended benchmarks on white-box checkpoints and black-box APIs, CoRe-Search improves accuracy over single-policy gates and uniform expansion while cutting token and API-call budgets over unselective forking and exhaustive long-horizon search. Small priors further unlock collapsed stronger models, whereas frontier prefixes yield bounded gains for weaker solvers.",
+      "theme": "Frontier LLMs & reasoning",
+      "emoji": "🧠",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 5
+      },
+      "overall": 4.25,
+      "card": {
+        "in_short": "The researchers introduce CoRe-Search, a tree-search method that prevents AI reasoning collapse during test-time compute scaling by forcing diverse exploration.",
+        "picture_it": "Like a mountaineer who pauses at a foggy ridge to explore multiple alternative paths instead of blindly following the main trail.",
+        "key_term": "Test-time scaling: allocating extra computing power during inference to help an AI model think harder before answering.",
+        "why_it_matters": "AI models can deliver much higher reasoning reliability without needing expensive retraining from scratch.",
+        "future_signal": "Inference-time search algorithms will replace brute-force model scaling as the primary driver of advanced reasoning capabilities.",
+        "ask": "How much extra compute overhead does CoRe-Search add compared to standard single-path generation?"
+      },
+      "date": "2026-12-29"
+    },
+    {
+      "arxiv_id": "2612.42560v1",
+      "title": "AInur: Planetary-Scale Societal Simulation Without Per-Agent LLMs",
+      "url": "https://arxiv.org/abs/2612.42560v1",
+      "authors": [
+        "Sanjay Das",
+        "Ethan Seefried",
+        "Tirthankar Ghosal"
+      ],
+      "abstract": "Artificial Intelligence (AI) has advanced rapidly in reasoning and scientific simulation, yet modeling population-scale crises without distortion or extreme compute remains a fundamental challenge. Existing societal simulators force an unfavorable trade-off: large language model (LLM) agent swarms drift toward polite consensus or alarmist persona echoes while requiring multi-GPU clusters, whereas classical differential equations average away local contact networks, income disparities, and sudden tipping points. We present AInur, a dual-layer differentiable agent-based simulator so agencies can rehearse high-stakes policy interventions before real communities bear the consequences. Rather than embedding an LLM inside every simulated citizen, AInur places AI where it excels: end-to-end differentiable learning inside a five-scale mechanistic simulator with user-configurable state precision (float32 continuous states up to 10^6, 8-bit bitfields at 10^9, and 2-bit discrete percolation up to 10 billion people on one workstation), paired with an isolated outer-loop LLM overseer behind a de-identification barrier that diagnoses missing mechanisms, parses anonymized policy text, and synthesizes equity-checked interventions. Across eight historical societies, AInur cuts holdout error by 33.6%-73.5% against 12 statistical and exogenous-aware ML baselines, tracks 2025 transit recovery within 0.98%, scores 62.27 Brier Index on ForecastBench without LLM inference, and ranks #1 among non-pretrained models on the 33-task fev-bench societal suite. Composing cross-sector shocks reproduces compound disaster mortality (r = 0.94) while exposing low-income equity traps, predicts 24-nation carbon-tax survival zero-shot at 95.8%-100%, and elevates live LLM crisis response across 13 anonymized worlds from 34.6% to 92.3% with 0% backfires.",
+      "theme": "AI agents",
+      "emoji": "🤖",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 4
+      },
+      "overall": 4.2,
+      "card": {
+        "in_short": "AInur couples a lightweight statistical societal simulator with an external LLM overseer to model population-scale crises efficiently without per-agent LLM costs.",
+        "picture_it": "Like running a massive economic simulation game where a single expert advisor periodically reviews the dashboard to adjust national policies.",
+        "key_term": "Differentiable agent-based simulator: a virtual model of a population where every rule and interaction can be mathematically optimized.",
+        "why_it_matters": "Governments and organizations can safely test high-stakes public policies on simulated populations before real-world deployment.",
+        "future_signal": "Societal simulation is moving away from expensive LLM swarms toward hybrid statistical-AI architectures.",
+        "ask": "How does the outer LLM overseer prevent its own biases from distorting the policy recommendations tested in the simulator?"
+      },
+      "date": "2026-12-29"
+    },
+    {
+      "arxiv_id": "2612.42720v1",
+      "title": "LoopIn: Closed-Loop Latent Reasoning with Frozen Large Language Models",
+      "url": "https://arxiv.org/abs/2612.42720v1",
+      "authors": [
+        "Qing-Yuan Shi",
+        "Zhi-Hui Zhan",
+        "Jun Zhang"
+      ],
+      "abstract": "Latent reasoning lowers chain-of-thought (CoT) token cost in large language models (LLMs) by moving intermediate steps into continuous vectors. Despite recent progress, existing methods face a dilemma: in-model methods modify LLM weights, whereas open-loop modular methods keep the LLM frozen by leaving it silent until decoding. To address this dilemma, we shift modular latent reasoning from one-way drafting to closed-loop interaction and introduce LoopIn, which pairs a frozen LLM with a lightweight external reasoner. Specifically, the frozen LLM encodes the prompt once and reads each latent draft against the cached prompt, returning hidden-state feedback for the reasoner's bounded multi-round updates. Only the reasoner is trained via supervised fine-tuning and GRPO through the frozen LLM without intermediate supervision, leaving native CoT intact. Across five benchmarks and three frozen backbones (1.5B-8B), LoopIn is: (1) accurate, outperforming efficient-reasoning and open-loop baselines with up to +3.5 Pass@1 and +7.7 Pass@4 (+11.2 out-of-domain) over native CoT; (2) efficient, cutting latency and tokens by over 27% versus Latent Reasoning Tuning with constant KV-cache memory; and (3) feedback-driven, losing up to 7.6 Pass@1 points without live feedback.",
+      "theme": "Frontier LLMs & reasoning",
+      "emoji": "🧠",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 4
+      },
+      "overall": 4.2,
+      "card": {
+        "in_short": "LoopIn pairs a frozen LLM with an external reasoner via closed-loop latent feedback, improving reasoning accuracy and efficiency without changing model weights.",
+        "picture_it": "Like a silent thinker who writes notes on a scratchpad and revises them iteratively based on feedback from an advisor.",
+        "key_term": "Latent reasoning: processing intermediate steps of thought using continuous vector representations instead of readable text tokens.",
+        "why_it_matters": "Companies can slash the computational cost and latency of complex AI reasoning tasks while maintaining high accuracy.",
+        "future_signal": "Modular reasoning architectures will allow developers to upgrade AI thinking capabilities without retraining massive foundation models.",
+        "ask": "What kind of feedback does the frozen LLM provide to the external reasoner during these multi-round latent updates?"
+      },
+      "date": "2026-12-29"
+    }
+  ]
+}
