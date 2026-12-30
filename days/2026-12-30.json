@@ -1,0 +1,264 @@
+{
+  "date": "2026-12-30",
+  "picks": [
+    {
+      "arxiv_id": "2612.42955v1",
+      "title": "The Intelligence Control Plane: Optimizing Intelligence per Joule and per Dollar for Agentic Tasks",
+      "url": "https://arxiv.org/abs/2612.42955v1",
+      "authors": [
+        "Jon Saad-Falcon",
+        "Avanika Narayan",
+        "Catherine Deng",
+        "Ravenor Davion",
+        "Elliot Slusky",
+        "Amirreza Zeinali",
+        "Matthew Hart",
+        "John Hennessy",
+        "Azalia Mirhoseini",
+        "Christopher Ré"
+      ],
+      "abstract": "Language model inference is shifting toward agentic tasks that run for hundreds of model turns, so deployments should be evaluated per completed task rather than per model query. Completing a task spans the models that run, the middleware that serves them, and the machines they run on. We call this decision space the Intelligence Control Plane and one instantiation within it an Intelligence System, and we measure completed-task cost in dollars and joules across 18 model tiers on TerminalBench V2.1, SWE-bench Verified, GAIA, and Terminal-Bench 4.0. We find that a simple structure, local-first escalation, performs strongly: a local model attempts every task, and only its observed failures escalate, first to an open-weight model on owned accelerators and then to a provider model. On TerminalBench V2.1 this Intelligence System keeps 75.1% of tasks on a laptop and sends 7.6% to a closed-source provider, reaching 86.3% at $53\\times$ lower cost than the Claude Fable 5.1 anchor on owned hardware, and on that basis no single model we measure is both more accurate and cheaper. The laptop draws more joules per solved task than a datacenter accelerator serving sixteen agents, but the deployment owns it rather than renting it, so each task is charged only for electricity. Local-first escalation repeats its result on SWE-bench Verified but not on GAIA, where local failures are hard to observe, or Terminal-Bench 4.0, where the local model rarely succeeds; there the most accurate system starts from the open-weight model. Which system is cheapest depends on the accuracy target and on whether accelerators are owned or rented, so a deployment should fix a strategy rather than a configuration and re-select models, middleware, and machines as new ones become available",
+      "theme": "Business & startups",
+      "emoji": "🚀",
+      "scores": {
+        "novelty": 5,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.8,
+      "card": {
+        "in_short": "This paper evaluates multi-step AI agent tasks by total cost in dollars and energy, finding that a local-first escalation strategy is drastically cheaper.",
+        "picture_it": "Like trying to fix a leaky faucet yourself first, calling a handy neighbor if you fail, and only hiring a master plumber as a last resort.",
+        "key_term": "Intelligence Control Plane: The decision space for optimizing AI task performance, cost in dollars, and energy in joules across different hardware tiers.",
+        "why_it_matters": "Companies running complex AI agents can slash their operating costs by routing easy steps to cheap local hardware and hard steps to cloud APIs.",
+        "future_signal": "AI deployment metrics are shifting from per-query pricing to end-to-end task economics balancing hardware ownership, electricity, and cloud fees.",
+        "ask": "How do you handle edge cases where a local model falsely believes it solved a task, triggering costly downstream failures?"
+      },
+      "date": "2026-12-30"
+    },
+    {
+      "arxiv_id": "2612.45982v1",
+      "title": "One Action Protocol for All Robots",
+      "url": "https://arxiv.org/abs/2612.45982v1",
+      "authors": [
+        "Fengxiaoxiao Li",
+        "Chao Liang",
+        "Xu Huang",
+        "Yufeng Sun",
+        "Ke Chen",
+        "Jianhuan Lai",
+        "Tianyi Ding",
+        "Jiawen Chen",
+        "Zhipeng Zhang"
+      ],
+      "abstract": "Scaling embodied intelligence requires not only stronger foundation-model agents (System2) and policies (System1), but also a shared physical execution layer (System0) that generalizes across robots and evolves independently. Today, demonstrations and policies remain coupled to robot-specific action spaces and controllers, forcing costly per-robot adaptation and preventing control advances from benefiting existing upstream models. We present Unified-System0 (US0), a runtime framework that decouples upstream action intent from hardware actuation via an extensible 111D Action Interface. This protocol unifies base motion, body and foot increments, 22-DoF canonical hand shapes, and gripper openings under shared physical conventions, while each robot's System0 maps targets to native commands via bounded whole-body optimization, geometric hand retargeting, and substep feedback. Across arms, multifingered hands, mobile manipulators, quadrupeds, and humanoids in simulation and on hardware, one protocol executes multi-robot teleoperation, egocentric human-to-hardware transfer, cross-hand manipulation, and agile maneuvers from triple jumps to inversions. Holding upstream models fixed, US0 transfers frozen System1 policies zero-shot to three heterogeneous target embodiments on each of two benchmarks, achieving 57.92% mean success on 50 RoboTwin tasks after transfer from ALOHA-AgileX and 36.67% mean skill completion on 10 more demanding whole-body mobile manipulation tasks in BEHAVIOR-1K after transfer from R1 Pro, and supports closed-loop System2 agents across four mobile manipulators. Conversely, upgrading System0 under fixed 111D commands lifts mobile manipulation success on 100 tasks from 38% to 44% by combining steering feedback with collision avoidance and doubles dynamic quadruped pass rates from 50% to 100% without skill regression. Code and benchmarks will be publicly released.",
+      "theme": "Robotics & embodied AI",
+      "emoji": "🦾",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.55,
+      "card": {
+        "in_short": "The authors introduce a unified software protocol that decouples high-level robot AI instructions from low-level hardware controls, making any policy work on any robot.",
+        "picture_it": "Like a universal USB-C charging standard that finally lets any phone plug into any wall adapter, regardless of brand.",
+        "key_term": "111D Action Interface: An extensible runtime protocol that standardizes physical execution commands across diverse robot body types and limbs.",
+        "why_it_matters": "Robotics developers can build one brain for all machines, skipping the nightmare of rewriting custom low-level code for every new robot model.",
+        "future_signal": "Embodied AI is moving toward modular architectures where software intelligence and physical hardware evolve completely independently.",
+        "ask": "What is the performance overhead of translating high-level intent through a 111-dimensional protocol into real-time motor commands?"
+      },
+      "date": "2026-12-30"
+    },
+    {
+      "arxiv_id": "2612.45543v1",
+      "title": "FlashMimic: Fast and Precise General Humanoid Motion Tracking with Model-Free RL",
+      "url": "https://arxiv.org/abs/2612.45543v1",
+      "authors": [
+        "Zhanxiang Cao",
+        "Simiao Wang",
+        "Mingrui Yu",
+        "Jiaxi Huang",
+        "Liangyu Qin",
+        "Xiaofan Li",
+        "Tianyue Zhan",
+        "Haoyang Li",
+        "Liyun Yan",
+        "Yang Zhang",
+        "Keqi Zhu",
+        "Yizhi Chen",
+        "Shengcheng Fu",
+        "Chuxuan Huang",
+        "Jiangwei Zhong",
+        "Qiao Sun",
+        "Chen Zhang",
+        "Hanqing Cui",
+        "Yufei Jia",
+        "Yue Gao"
+      ],
+      "abstract": "Generalist humanoid whole-body tracking seeks one onboard controller for hundred-thousand-clip motion libraries. Differentiable world-model reinforcement learning (MBRL) has compressed such training from week-long GPU clusters to a single GPU, but learned dynamics surrogates trade fidelity for speed: prediction errors can compound into closed-loop global drift, and discontinuous contacts, strong domain randomization, non-flat terrain, and new morphologies strain surrogate accuracy. We ask whether off-policy model-free RL (MFRL), trained directly inside rigid-body physics, can reach the same single-GPU regime. We present FlashMimic, an algorithm-system co-design that pairs a batch-independent residual policy and per-channel distributional value decomposition with single-process dual-stream CUDA graphs and host-pinned zero-copy motion storage. Trained for 1.5 h on one H200 GPU, FlashMimic completes 99.97% of a 129k-clip library fall-free with sub-centimeter local error and 58.9% lower mean root drift than the equal-budget PartyMimic world model; it generalizes to 52 held-out actors (94.13% strict), training-excluded LAFAN1 (62.45% strict), and unseen MotionDecode-228 with the lowest root drift among compared methods. World models retain higher survival on supine floor recovery, while in controlled same-engine experiments our MFRL agent tracked more accurately than our own world-model implementation on flat ground, sharp-edge terrain, multi-contact recovery, and unobservable disturbances. The same framework trains unsharded on consumer GPUs, extends to elevation-aware terrain and a second humanoid morphology, and a hardware-randomized variant runs on a physical Unitree G1 without real-world fine-tuning.",
+      "theme": "Robotics & embodied AI",
+      "emoji": "🦾",
+      "scores": {
+        "novelty": 4,
+        "rigor": 5,
+        "impact": 4,
+        "relevance": 4
+      },
+      "overall": 4.4,
+      "card": {
+        "in_short": "This paper presents FlashMimic, a fast and precise algorithm that lets humanoids learn whole-body motion tracking on a single GPU using direct physics simulation.",
+        "picture_it": "Like an Olympic gymnast mastering thousands of complex routines in record time by practicing directly inside a hyper-realistic virtual gym.",
+        "key_term": "Model-Free Reinforcement Learning: Training AI policies directly through trial and error in physics engines without building a predictive model of the world first.",
+        "why_it_matters": "Hardware developers can train agile humanoid behaviors in minutes instead of weeks, drastically lowering the cost of simulation-to-reality research.",
+        "future_signal": "Model-free reinforcement learning is staging a comeback against complex world models for real-time physical control tasks.",
+        "ask": "How well does a policy trained with model-free RL on rigid-body physics handle unexpected real-world variables like soft ground or mechanical wear?"
+      },
+      "date": "2026-12-30"
+    },
+    {
+      "arxiv_id": "2612.46397v1",
+      "title": "Continual Self-Improvement for Personal Agents",
+      "url": "https://arxiv.org/abs/2612.46397v1",
+      "authors": [
+        "Junming Liu",
+        "Zhicheng Zhang",
+        "Gongsheng Li",
+        "Yuze Zhao",
+        "Yingda Chen"
+      ],
+      "abstract": "Reinforcement learning with verifiable rewards (RLVR) has unlocked strong reasoning and tool-use capabilities in large language models, yet bringing recursive self-improvement (RSI) to personal agents remains constrained by the cost of authoring user-specific tasks and verifiers without eroding general competence. We present an open-source framework for data-free agentic RSI in which a single shared policy acts as both proposer and solver inside isolated, tool-equipped executable environments. To prevent autonomous exploration from collapsing onto familiar topics (knowledge preference), we introduce coverage-oriented curriculum initialization via knowledge trees, local embedding-space seed sampling, and user-supplied context, alongside an experimental parametric memory module (Memory Pendant) coupled through a learned token-level router. Without a curated training set of problems and solutions, self-evolved Qwen3 instruct models at all three scales achieve higher mean scores across ten reasoning, knowledge, and coding benchmarks. The 4B model improves on all ten, gaining 1.73 percentage points on average. On a four-choice prediction task derived from PersonalWAB, a shared adapter trained on other users improves accuracy with the same user context. In a separate experiment, finetuning on each user's own history yields a mean paired gain of 3.33 percentage points across 100 users. We also document historical training failures, parametric memory trade-offs, and an end-to-end engineering audit (pr-world-smoke-3). The environment interfaces, task synthesis pipeline, and training cookbook are available in Twinkle at https://github.com/modelscope/twinkle.",
+      "theme": "Frontier LLMs & reasoning",
+      "emoji": "🧠",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 5
+      },
+      "overall": 4.25,
+      "card": {
+        "in_short": "The authors propose an open-source framework allowing personal AI agents to safely improve themselves without needing curated human training datasets.",
+        "picture_it": "Like a student who writes their own practice exams, grades them, and studies the mistakes to get smarter without a teacher.",
+        "key_term": "Reinforcement Learning with Verifiable Rewards (RLVR): Training models by rewarding them only when they reach objectively correct final answers or code outputs.",
+        "why_it_matters": "Personal AI assistants can continuously adapt to individual user habits and preferences locally without exposing private data or needing manual tuning.",
+        "future_signal": "Self-improving personal agents will reduce reliance on massive centralized pre-training runs for customized intelligence.",
+        "ask": "How do you prevent a self-improving personal agent from slowly drifting into bad habits or forgetting core capabilities during unsupervised training?"
+      },
+      "date": "2026-12-30"
+    },
+    {
+      "arxiv_id": "2612.46302v1",
+      "title": "HYPER-MACNET: Task-Aware Hypergraphs for Collective Intelligence in Multi-Agent LLMs",
+      "url": "https://arxiv.org/abs/2612.46302v1",
+      "authors": [
+        "Qihao Huang",
+        "Shuo Wang",
+        "Yang Zhang",
+        "Zian Liu",
+        "Chaojie Gu",
+        "Shibo He"
+      ],
+      "abstract": "When several large language model (LLM) agents solve different parts of a planning problem, locally acceptable decisions may conflict under shared constraints. We propose HYPER-MACNET, a task-aware hypergraph framework that coordinates these decisions through higher-order collaboration. Each executable hyperedge associates a subtask with a team of agents, a collaboration protocol, and a structured result. The hypergraph represents team membership separately from a directed acyclic graph (DAG) that specifies dependencies between subtask outputs. Within each hyperedge, a deterministic router selects a protocol according to the subtask; across hyperedges, predecessor-aware consistency checks and a shared blackboard propagate intermediate commitments and unresolved conflicts. Task-specific collaboration structures are constructed at inference time without training a topology generator. On 50 complex planning tasks, joint collaboration achieves a constraint satisfaction rate of 73.3% versus 40.7% for a matched pairwise replacement (32.56 percentage points higher). On the full 110-task Complex Long-horizon Multi-task (CLM) benchmark, HYPER-MACNET obtains a mean rank of 1.34 versus 3.15 for the strongest evaluated baseline. Across three standard benchmarks, its macro-average score is 70.35 versus 66.32 for the strongest baseline. Agreement between language-model and human rankings reaches 81.9% in normalized discounted cumulative gain at rank three. These results provide empirical evidence for explicit group-level collaboration and dependency-aware coordination in reasoning tasks with coupled constraints.",
+      "theme": "AI agents",
+      "emoji": "🤖",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 5
+      },
+      "overall": 4.25,
+      "card": {
+        "in_short": "This paper introduces a hypergraph framework that helps multiple specialized AI agents collaborate efficiently and avoid conflicting decisions during complex planning.",
+        "picture_it": "Like an experienced project manager organizing cross-functional teams into dynamic sub-committees that sync up their notes before making a final company decision.",
+        "key_term": "Task-Aware Hypergraphs: Mathematical structures that link groups of AI agents to specific subtasks and collaboration protocols based on current problem demands.",
+        "why_it_matters": "Multi-agent enterprise systems can handle complicated, multi-step business workflows with far fewer conflicting choices and broken dependencies.",
+        "future_signal": "Multi-agent AI is moving past simple pairwise chats toward structured, dynamic group collaboration governed by formal dependency checks.",
+        "ask": "How do you keep the overhead of hypergraph coordination from slowing down multi-agent execution on time-sensitive tasks?"
+      },
+      "date": "2026-12-30"
+    },
+    {
+      "arxiv_id": "2612.46785v1",
+      "title": "REDKNOT-MLA: Cross-Prefix Deep-State Reuse for Multi-Agent Systems on DeepSeek-V4.1-Flash",
+      "url": "https://arxiv.org/abs/2612.46785v1",
+      "authors": [
+        "Yang Liu",
+        "Junhao Hu",
+        "Hongyan Chen",
+        "Huayi Jin",
+        "Canhui Chen",
+        "Guanjie Chen",
+        "Ruozhou He",
+        "Chenchen Hong",
+        "Tiancheng Hu",
+        "Nianqi Li",
+        "Anmin Liu",
+        "Yifei Liu",
+        "Yilong Luo",
+        "Mingxiao Ma",
+        "Bing Tian",
+        "Boyu Wang",
+        "Yuzheng Wang",
+        "Zhiyong Wang",
+        "Biao Zhang",
+        "Zhaokai Luo",
+        "Tao Xie"
+      ],
+      "abstract": "Multi-agent LLM workflows-spanning autonomous software engineering (OpenCode, Claude Code, Pi Agent, ChatDev), repository localization (RepoQA), multi-hop reasoning (AutoGen, Society-of-Mind), deep web research (GPT-Researcher), and collaborative evaluation (ChatEval, CAMEL)-execute as directed acyclic graphs (DAGs) of specialized subagents that repeatedly consume identical source files, tool outputs, and retrieved documents behind distinct role prompts. Conventional exact-prefix caching misses this cross-prefix sharing (44%-69% of uncached prefill tokens overall; 54%-87% along the DAG critical path), driving per-task inference costs on frontier commercial APIs to $0.88-$5.12 per coding task. We present REDKNOT-MLA, a non-invasive cross-prefix deep-state reuse runtime for DeepSeek-V4.1-Flash built atop DeepInfer and deployed on 8x Huawei Ascend 950DT NPU clusters to achieve ultra-low multi-agent inference cost without sacrificing accuracy.",
+      "theme": "AI agents",
+      "emoji": "🤖",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 5
+      },
+      "overall": 4.25,
+      "card": {
+        "in_short": "The authors build a runtime system that reuses cached deep-state memory across different sub-agents in a workflow, slashing multi-agent inference costs.",
+        "picture_it": "Like a team of office workers sharing a massive central whiteboard so nobody has to read the same reference manual from scratch.",
+        "key_term": "Cross-Prefix Deep-State Reuse: A system optimization that shares cached transformer attention states across distinct agent prompts that process overlapping files.",
+        "why_it_matters": "Running complex multi-agent coding and research pipelines becomes commercially viable by eliminating redundant token processing costs.",
+        "future_signal": "Inference infrastructure is shifting toward agent-native caching architectures designed explicitly for multi-turn, multi-agent workflows.",
+        "ask": "How do you handle security or data leakage when deep-state memory caches are shared across agents with different user permissions?"
+      },
+      "date": "2026-12-30"
+    },
+    {
+      "arxiv_id": "2612.46337v1",
+      "title": "What Models Leave Behind: Building Richer CoT Traces from Answers and Actions",
+      "url": "https://arxiv.org/abs/2612.46337v1",
+      "authors": [
+        "Qi Wang",
+        "Han Zheng",
+        "Yue Xu",
+        "Chengcheng Wan",
+        "Jiaqi Deng",
+        "Jiangtao Wang"
+      ],
+      "abstract": "Frontier models are naturally suited to serve as sources of supervisory signals, but due to their closed-source nature, researchers are usually unable to effectively obtain these supervisory signals. In this work, we present RECAST, a framework for acquiring structured, fine-grained, and verifiable process supervision from black-box language models through Socratic planning elicitation and evidence grounded execution reconstruction. Our experiments reveal that different language models share recurring planning activities despite substantial variation in their individual reasoning paths, providing an empirical foundation for a reusable elicitation framework. Building upon this shared structure, RECAST cap-tures intermediate calculations, alternative solution paths, counterexamples, and decision rationales that are frequently omitted during plan consolidation. Among the substantive reasoning additions identified in our follow-up audit, 61.5% were incompletely represented in the final plans, while RECAST preserved all identified propositions. Furthermore, RECAST achieved 98.86% accuracy in execution fact recovery, outperforming direct retelling of the same executions by 19.32 percentage points. Together, these findings demonstrate the value of acquiring reasoning information throughout the problem-solving process. By connecting exploratory reasoning, decision formation, and observable execution outcomes within a unified process representation, RECAST provides a practical approach to acquiring high-quality supervision beyond the information available in conventional model outputs. We hope that RECAST will facilitate future research into more effective reasoning distillation and the transfer of complex agentic capabilities from black-box teachers to student models. RECAST are available at https: //github.com/C1ove-ai/RECAST-CoT.",
+      "theme": "Frontier LLMs & reasoning",
+      "emoji": "🧠",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 4
+      },
+      "overall": 4.2,
+      "card": {
+        "in_short": "This paper presents a framework called RECAST that extracts rich, hidden reasoning traces from black-box AI models by reconstructing their problem-solving steps.",
+        "picture_it": "Like a detective piecing together a suspect's timeline and scratchpad notes just by looking at the final crime scene and recovered clues.",
+        "key_term": "Process Supervision: Guiding and training AI models based on the correctness of their intermediate reasoning steps rather than just the final answer.",
+        "why_it_matters": "Researchers can harvest high-quality reasoning data from closed-source commercial models to train smarter open-source student models.",
+        "future_signal": "Techniques for reverse-engineering black-box model reasoning will bridge the capability gap between proprietary leaders and open-weight alternatives.",
+        "ask": "How do you ensure that the reconstructed reasoning steps accurately reflect what the black-box model actually 'thought' rather than just a plausible fiction?"
+      },
+      "date": "2026-12-30"
+    }
+  ]
+}
