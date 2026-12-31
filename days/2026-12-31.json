@@ -1,0 +1,250 @@
+{
+  "date": "2026-12-31",
+  "picks": [
+    {
+      "arxiv_id": "2612.44398v2",
+      "title": "Mochi 2: Scaling Next-Frame Prediction for Generalist Robot Intelligence",
+      "url": "https://arxiv.org/abs/2612.44398v2",
+      "authors": [
+        " Genmo Team"
+      ],
+      "abstract": "World models promise scalable robot learning by predicting how actions change the physical world, but frontier video generators distort unfamiliar robot embodiments, lose consistency across synchronized camera views, lack action and state interfaces, and remain too slow for real-time control. We show that scaling causal next-frame prediction yields a generalist world model for simulation and emergent zero-shot robot control. We introduce Mochi 2, a 45-billion-parameter sparse mixture-of-experts model trained on video that includes egocentric and robot video and covers more than 70 human and robot embodiments. We train it with a pure next-frame objective on action-free video and synchronized robot trajectories, using structured language to specify behavior. Mochi 2 simulates supplied action trajectories or decodes robot commands directly from backbone features with a lightweight inverse-dynamics action head, without rendering pixels. We propose distribution-matching self-distillation (DMSD), a joint alignment and distillation objective that transfers privileged teacher conditioning into a few-step student for real-time inference. Mochi 2 ranks first among nine frontier video models on WorldJudge, a blind pairwise benchmark for bimanual robot manipulation. It tracks held-out YAM trajectories with 1.2 cm median end-effector error after two minutes of self-forced simulation. On MolmoSpaces, Mochi 2 is the top end-to-end robot policy at 59.6% zero-shot success, 10 points above the next learned policy and 20.6 points above the best world action model on the leaderboard. It also controls bimanual YAM and Unitree G1 robots zero-shot across more than 70 physical tasks, without target-task demonstrations or task- or embodiment-specific fine-tuning. Mochi 2 marks a zero-shot moment for robotics: scaled next-frame prediction provides a foundation for generalist robot simulation and control.",
+      "theme": "Robotics & embodied AI",
+      "emoji": "🦾",
+      "scores": {
+        "novelty": 5,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.8,
+      "card": {
+        "in_short": "Researchers built Mochi 2, a giant video-prediction model that lets robots simulate physics and control their movements zero-shot across diverse tasks.",
+        "picture_it": "Like an athlete imagining a gymnastics routine in their head before stepping onto the floor.",
+        "key_term": "distribution-matching self-distillation (DMSD): a training technique that compresses a heavy AI model into a fast one without losing performance.",
+        "why_it_matters": "Robots could learn new physical tasks instantly via imagination rather than tedious, task-specific real-world training.",
+        "future_signal": "General-purpose robotic brains are shifting from clumsy rule-based controllers to predictive video foundation models.",
+        "ask": "How does Mochi 2 handle sudden, unpredictable environmental changes that differ from its video-predicted simulations?"
+      },
+      "date": "2026-12-31"
+    },
+    {
+      "arxiv_id": "2612.44337v2",
+      "title": "DM1-Flash: Towards Dexterous Intelligence",
+      "url": "https://arxiv.org/abs/2612.44337v2",
+      "authors": [
+        " Dexmal Team",
+        "Jiarui Chen",
+        "Ze Chen",
+        "Yaning Du",
+        "Oran Ge",
+        "Yunxia Han",
+        "Ruitao Hao",
+        "Xinran Hao",
+        "Guang Huang",
+        "Nan Jiang",
+        "Xinghui Jing",
+        "Jialong Li",
+        "Lianqiang Li",
+        "Kaixin Liu",
+        "Ke Liu",
+        "Yu Liu",
+        "Yuhao Liu",
+        "Wenguang Niu",
+        "Yang Ren",
+        "Lixia Wang",
+        "Ping Wang",
+        "Qi Wang",
+        "Sisi Wang",
+        "Yuanhao Wang",
+        "Yunfei Wei",
+        "Caolu Xu",
+        "Qi Yang",
+        "Haibin Zhang",
+        "Meng Zhang",
+        "Ruitao Zhang",
+        "Erjin Zhou",
+        "Yuxuan Zou"
+      ],
+      "abstract": "Open-world manipulation requires dexterous intelligence, the ability to integrate reasoning with precise motor control. We introduce DM1-Flash, a lightweight 5B-parameter robot foundation model that unifies both capabilities within a single policy. DM1-Flash combines text recognition, logical reasoning, and task planning with precise manipulation and closed-loop error correction. We pretrain DM1-Flash on over one million hours of embodied data and large-scale multimodal corpora, explicitly supervising the reasoning behind demonstrated actions. We align action plans with continuous movements and use a unified action representation across robot embodiments. We then refine the policy through online learning on over 1,500 simulated tasks. Across 178 real-world manipulation tasks, DM1-Flash achieves a zero-shot success rate of 62.92%, outperforming DM0.5 (24.16%) and Skydive (34.27%) while approaching GPT-6.3 Astra (74.16%). It completes tasks in 64s on average, substantially faster than Skydive (265s) and GPT-6.3 Astra (1,028s). Across eight robot configurations, its mean zero-shot success rate exceeds that of DM0.5 by more than 30 percentage points. The same model demonstrates strong visual understanding across 13 vision--language benchmarks and achieves competitive results on RoboChallenge Zero, LIBERO-PRO, RoboLab, and RoboDojo-Sim without benchmark-specific fine-tuning. After fine-tuning for humanoid mobile manipulation, DM1-Flash sets a new state of the art on LocoManiLab. We release the model weights and inference code at https://github.com/dexmal/opendm .",
+      "theme": "Robotics & embodied AI",
+      "emoji": "🦾",
+      "scores": {
+        "novelty": 4,
+        "rigor": 5,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.75,
+      "card": {
+        "in_short": "DM1-Flash is a compact robot foundation model that merges high-level reasoning with fast, precise physical control.",
+        "picture_it": "Like a chess grandmaster who can also execute lightning-fast sleight-of-hand magic tricks.",
+        "key_term": "embodied data: sensor and action recordings from robots interacting with the physical world.",
+        "why_it_matters": "Companies can deploy smaller, faster robots capable of both deep planning and nimble physical execution.",
+        "future_signal": "Embodied AI is shrinking in model size while expanding dramatically in speed and cross-task versatility.",
+        "ask": "What hardware constraints limit DM1-Flash from running even faster on edge devices inside mobile robots?"
+      },
+      "date": "2026-12-31"
+    },
+    {
+      "arxiv_id": "2612.48596v1",
+      "title": "Token Arbitrage: Asymmetric Test-Time Scaling for an Efficient Agentic Serving System",
+      "url": "https://arxiv.org/abs/2612.48596v1",
+      "authors": [
+        "Jinwoo Park",
+        "Hyunjoon Cho",
+        "Eunjin Baek",
+        "Giseong Kim",
+        "Gwangin Kim",
+        "Kyeongmin Kim",
+        "Hyunwoo Ahn",
+        "Haseung Bong",
+        "Eunhoo Lee",
+        "Changsu Kim"
+      ],
+      "abstract": "Agents now run long tasks in turns, one LLM reply after another, and every turn adds frontier-model tokens to the cost of a task. The frontier model alone solves the most tasks at the highest cost, and a small model alone is cheap but solves fewer of them. Our insight is that the two models should scale in opposite directions within each turn, the frontier model down and the small model up. We present TokenArb, a training-free serving system that raises the intelligence per dollar by offloading part of the frontier model's decode to small-model deployments with asymmetric test-time scaling. The frontier model opens each turn and keeps writing while it is uncertain. Then, the small model generates the remainder in several parallel attempts, and the first valid one is committed without a judge. TokenArb runs as a deployment overlay on any pair of frontier and small models that a provider already serves. Across two open-weight frontier models, two small models and two agentic benchmarks, TokenArb is 34-65% cheaper per task than the frontier model alone and solves 85.1-99.5% as many tasks, which corresponds to 1.4-2.9x as many solved tasks per dollar.",
+      "theme": "Frontier LLMs & reasoning",
+      "emoji": "🧠",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.55,
+      "card": {
+        "in_short": "TokenArb cuts AI agent costs by letting a cheap model finish tasks started by an expensive frontier model.",
+        "picture_it": "Like a senior architect sketching the core concept and letting junior draftsmen finish the blueprints in parallel.",
+        "key_term": "test-time scaling: allocating extra computing power during inference to help a model reason better before answering.",
+        "why_it_matters": "Businesses can slash autonomous agent operating costs by over 50% without a major drop in accuracy.",
+        "future_signal": "Inference architecture is evolving into hybrid routing systems that dynamically mix model sizes per query step.",
+        "ask": "How does TokenArb decide the exact moment to hand off generation from the frontier model to the small model?"
+      },
+      "date": "2026-12-31"
+    },
+    {
+      "arxiv_id": "2612.47620v1",
+      "title": "Learning the dynamics of clinical trajectories during hospitalization",
+      "url": "https://arxiv.org/abs/2612.47620v1",
+      "authors": [
+        " The LYNIC Project Team"
+      ],
+      "abstract": "Modern healthcare generates vast amounts of heterogeneous clinical data, yet integrating these data into unified patient representations that generalize across clinical tasks remains a fundamental challenge. During hospitalization, this challenge is compounded by the high temporal density and irregular timing of diverse clinical observations and therapeutic interventions. Here we present LYNIC, a medical world model that learns the dynamics of inpatient clinical trajectories. We assembled a corpus of 506.4 million clinical events, and pretrained LYNIC on 2.09 million stays from 1.49 million patients. LYNIC learns a unified representation space encompassing over 53,000 standardized clinical concepts spanning diagnoses, medications, laboratory tests, examinations and procedures, alongside free-text clinical narratives. Through self-supervised learning, LYNIC predicts the timing of the next clinical event and its representation in this shared space. At inference, LYNIC combines observed and predicted event embeddings to form a unified patient representation. To assess the generalizability of these patient representations, we evaluated LYNIC on 606 prediction and retrieval tasks across 10 clinical task families involving 37,074 patients from two hospital cohorts. Frozen LYNIC representations supported a broad range of clinical applications, spanning patient phenotyping, clinical risk assessment and outcome prediction during and after hospitalization. Beyond clinical prediction, we demonstrate the potential of LYNIC as a clinical search engine for identifying patients with similar clinical trajectories and retrieving candidate cohorts based on free-text eligibility criteria. By learning transferable patient representations from longitudinal clinical records, LYNIC provides a foundation for advancing clinical prediction and data-driven medical research.",
+      "theme": "AI for health & food",
+      "emoji": "🧬",
+      "scores": {
+        "novelty": 4,
+        "rigor": 5,
+        "impact": 5,
+        "relevance": 4
+      },
+      "overall": 4.5,
+      "card": {
+        "in_short": "LYNIC is a medical world model that processes patient health records to predict hospital trajectories and retrieve similar cases.",
+        "picture_it": "Like an experienced physician who instantly connects a patient's current symptoms to thousands of past medical cases.",
+        "key_term": "self-supervised learning: training a model on unlabeled data by having it predict hidden parts of that data.",
+        "why_it_matters": "Hospitals can build better early-warning systems and quickly find patient cohorts for clinical research.",
+        "future_signal": "Healthcare AI is moving toward unified foundational patient representations instead of single-task predictive models.",
+        "ask": "How does LYNIC ensure patient privacy and handle missing or corrupted data inside historical hospital records?"
+      },
+      "date": "2026-12-31"
+    },
+    {
+      "arxiv_id": "2612.47284v1",
+      "title": "Pedagogical RL: Teaching Models to Teach Themselves with Privileged Information",
+      "url": "https://arxiv.org/abs/2612.47284v1",
+      "authors": [
+        "Souradip Chakraborty",
+        "Noah Ziems",
+        "Furong Huang",
+        "Meng Jiang",
+        "Amrit Singh Bedi",
+        "Omar Khattab"
+      ],
+      "abstract": "Typical LLM post-training algorithms operate $\\textit{on-policy}$, and can therefore be notoriously sample-inefficient on tasks beyond the LLM's capabilities. They rely on $\\textit{privileged information}$ (e.g., labeled final answer or execution feedback) to $\\textit{evaluate}$ rollouts but not for $\\textit{finding}$ rollouts worth learning from in the first place. Can we leverage privileged information to actively sample the rollouts that on-policy RL wants to stumble upon through sheer compute? We introduce Pedagogical RL, a simple recipe for training LLMs to convert access to privileged information into self-teachable rollouts, i.e. correct attempts whose every step is reachable by the model without privileged information. This outperforms on-policy RL and on-policy self-distillation on reasoning and agentic tasks that are difficult for the LLMs being trained, in most cases improving 3B--14B models by over $\\textbf{10--40%}$ in regression, coding, and competition math and by over $\\textbf{170--200%}$ in molecule generation and agentic search.",
+      "theme": "Frontier LLMs & reasoning",
+      "emoji": "🧠",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 5
+      },
+      "overall": 4.25,
+      "card": {
+        "in_short": "Pedagogical RL uses hidden answers to teach smaller models how to reach correct reasoning steps independently.",
+        "picture_it": "Like a math teacher showing a student the answer key so they can learn how to derive the steps themselves.",
+        "key_term": "privileged information: data available during training—like final answers—that the model cannot see during standard inference.",
+        "why_it_matters": "Developers can train much smaller open-weight models to solve complex reasoning and coding tasks efficiently.",
+        "future_signal": "Post-training algorithms are shifting toward guided curriculum generation rather than brute-force trial and error.",
+        "ask": "Does Pedagogical RL risk teaching models to memorize specific reasoning pathways rather than general problem-solving?"
+      },
+      "date": "2026-12-31"
+    },
+    {
+      "arxiv_id": "2612.47830v1",
+      "title": "A Stitch in Time: Can Small Models Catch LLM Agent Errors Before They Become Failures?",
+      "url": "https://arxiv.org/abs/2612.47830v1",
+      "authors": [
+        "Payal Fofadiya",
+        "Darshan Fofadiya",
+        "Kartik Jain",
+        "Sunil Tiwari"
+      ],
+      "abstract": "Tool-using language-model agents often fail because of one early misstep that every later step faithfully builds on. We ask whether a small model reading only the agent's own trace can spot such a misstep before it turns into a failure. For step labels with known consequences we build AgentSlips: 12,000 simulated tool-agent episodes in four domains with injected errors of nine types and emergent outcomes. We propose STITCH, a sub-million-parameter causal transformer that scores every proposed action before it executes, and four algorithms around it: a schema-agnostic encoding for unseen tools, a conformal alarm threshold with a guaranteed false-alarm rate calibrated from successful runs alone, late fusion with a feature model, and transfer to real traces. STITCH detects erroneous actions before execution with 0.975 AUROC and 0.982 when fused; the schema-agnostic encoding raises held-out-domain AUROC by up to 0.20; and acting on alarms in closed loop raises task success from 64.1% to 77.6%. On two public benchmarks of real agent failures, small detectors trained on a few dozen traces localise the decisive step on Who&When in 39.9% of algorithm-generated logs, against at most 16.6% for zero-shot GPT-4o, and on TRAIL's GAIA traces reach a joint location-category accuracy of 0.211, against 0.183 for Gemini-2.5-Pro. Frontier models remain better at naming the responsible agent and the error category, and pretraining on simulated errors does not transfer to real traces: there, feature models trained on the real folds are the stronger choice. Simulator, data, models and code are released.",
+      "theme": "AI agents",
+      "emoji": "🤖",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 4
+      },
+      "overall": 4.2,
+      "card": {
+        "in_short": "STITCH is a tiny detector that catches early mistakes in AI agent workflows before they cause total task failure.",
+        "picture_it": "Like a spotter watching a climber and warning them the moment their foot slips on an early ledge.",
+        "key_term": "conformal alarm threshold: a statistical boundary set to guarantee a specific maximum rate of false alarms.",
+        "why_it_matters": "Autonomous software agents will waste far less time and money compounding early operational errors.",
+        "future_signal": "Reliability engineering for AI agents is moving toward real-time mid-execution guardrails rather than post-mortem debugging.",
+        "ask": "How does STITCH avoid throwing false alarms when an agent takes an unconventional but ultimately successful path?"
+      },
+      "date": "2026-12-31"
+    },
+    {
+      "arxiv_id": "2612.48454v1",
+      "title": "When the Robot's Eye is Captured: Diagnosing and Suppressing Object-Anchored Visual Shortcuts in Deployed Robot Foundation Models",
+      "url": "https://arxiv.org/abs/2612.48454v1",
+      "authors": [
+        "Xiyue Xu",
+        "Xuanhan Wang",
+        "Taotao Lu",
+        "Duo Peng",
+        "Pengpeng Zeng",
+        "Ying Cheng",
+        "Peng-Fei Zhang",
+        "Yinjie Lei",
+        "Jingkuan Song"
+      ],
+      "abstract": "Robot foundation models (RFMs) have made remarkable progress in general-purpose robotic manipulation, yet our empirical analysis shows that such models acquire object-anchored visual shortcuts, driven by the frequent co-occurrence of affordance-rich objects with contact-rich actions in training data. In open-world settings, these objects often appear only as task-irrelevant distractors, capturing attention and degrading manipulation sharply.To address this issue, we introduce COPC (Contact-Object Preference Calibrator), a training-free plug-in for any RFM that redirects robot from contact-object preference to the instructed target, counteracting adverse effect of learned shortcuts, with no retraining required. Specifically, COPC first probes a RFM with semantically inconsistent language prompts and treats the regions that remain highly activated in RFM across all prompts as shortcut candidates, since no instruction alone can account for that activation. Then, semantic grounding of the instruction-referred region supplies the counter-evidence of what the task actually needs. Guided jointly by this candidate saliency and task-grounded evidence, COPC suppresses the biased response and redirects robot from visual shortcuts to task-relevant objects. Experiments on mainstream RFMs, including vision-language-action models (VLAs) and world-action models (WAMs), show that COPC reduces shortcut-driven attention and significantly improves robustness of existing RFMs in simulation and real-world scenes for reliable robot control.",
+      "theme": "Safety & interpretability",
+      "emoji": "🛡️",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 4
+      },
+      "overall": 4.0,
+      "card": {
+        "in_short": "Researchers diagnosed why robot vision models get distracted by prominent objects and built a fix called COPC to suppress these visual shortcuts.",
+        "picture_it": "Like a distracted puppy stopping to look at every shiny toy instead of fetching the ball you threw.",
+        "key_term": "visual shortcuts: unwanted correlations where a model relies on superficial image features rather than true task logic.",
+        "why_it_matters": "Robot deployment becomes much safer and more reliable in messy, real-world environments full of visual distractors.",
+        "future_signal": "Robot robustness is increasingly addressed through plug-in perception correctors rather than expensive full retraining.",
+        "ask": "Does COPC introduce any latency overhead that slows down real-time robotic manipulation loops?"
+      },
+      "date": "2026-12-31"
+    }
+  ]
+}
