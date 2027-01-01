@@ -1,0 +1,249 @@
+{
+  "date": "2027-01-01",
+  "picks": [
+    {
+      "arxiv_id": "2612.51061v1",
+      "title": "Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms",
+      "url": "https://arxiv.org/abs/2612.51061v1",
+      "authors": [
+        "Lunjun Zhang",
+        "Jimmy Ba"
+      ],
+      "abstract": "Humans develop a mechanistic model of the physical world through interpretable theories, and improve them with data using the scientific method. Video world models also improve with data, but store their knowledge in weights rather than verifiable symbolic laws. How can a physics simulator, which expresses such laws in code, learn from data as well? We show that a physics simulator can be evolved by minimizing next-frame prediction error on real-world robot videos, with agent swarms in place of gradient descent. The agents reconstruct a 3D world from past frames, unroll the robot's next actions, and rewrite the simulator's source code, physics included. After nearly 10,000 agent hours, the evolved simulator and its real-to-sim codebase significantly outperform Cosmos 3 Super (64B) on a held-out validation set, in pixel metrics and AI judge preference. The agents built new solvers for physics beyond MuJoCo and Newton, and the simulator outperforms both on the validation set and 16 of 20 published lab experiments. Finally, across 40 robot tasks in our evolved simulator, including humanoid whole-body control, frontier LLMs can already outperform vision-language-action (VLA) and world-action models (WAM) in model-free control, and by even more in model-based control. From pixels to physics to control, next-frame prediction can evolve a mechanistic world model that science can verify and robots can use. Website: https://www.cs.toronto.edu/~lunjun/evolving-physics-simulators/",
+      "theme": "Robotics & embodied AI",
+      "emoji": "🦾",
+      "scores": {
+        "novelty": 5,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.8,
+      "card": {
+        "in_short": "Researchers used AI agent swarms instead of standard gradient descent to evolve a code-based physics simulator using real-world robot videos.",
+        "picture_it": "Like a colony of robotic engineers continuously rewriting a physics textbook overnight based on security camera footage of falling objects.",
+        "key_term": "Next-frame prediction: forecasting the immediate future visual state of an environment given past visual frames and actions.",
+        "why_it_matters": "It allows companies to build deeply accurate, interpretable physics engines automatically from raw video data rather than manual coding.",
+        "future_signal": "AI will increasingly bridge the gap between black-box neural networks and transparent, verifiable mechanistic models of the physical world.",
+        "ask": "How do you prevent the agent swarm from overfitting the simulator source code to quirks in the training video dataset?"
+      },
+      "date": "2027-01-01"
+    },
+    {
+      "arxiv_id": "2612.49914v1",
+      "title": "Auto-Adapter: Physics-in-the-Loop Robot Driver Synthesis for Embodied LLM Agents",
+      "url": "https://arxiv.org/abs/2612.49914v1",
+      "authors": [
+        "Yifan Wang",
+        "Zekun Wu",
+        "Kleyton Da Costa",
+        "Clara Crommen",
+        "Hana Emma Hadidi",
+        "Philip Colin Treleaven",
+        "Adriano Koshiyama"
+      ],
+      "abstract": "Deploying a tool-using LLM agent on a new robot requires a tool API: a Python driver exposing motion and perception primitives. Today that driver is hand-authored, at days to weeks of effort per robot. Frameworks such as ReAct, Code-as-Policies, and CodeAct assume this layer already exists; we ask whether the same LLM can also synthesize it. Auto-Adapter is a five-phase LLM-agent pipeline. It reads an MJCF/URDF spec and writes a self-contained driver inside prompt-specified controller classes, revising against simulator state until a fixed test harness passes. Across eight robots it produces structurally validated, smoke-tested drivers at $\\$2.98 \\pm \\$0.84$ and $7.8 \\pm 1.6$ minutes each. On SO-101 Reach-and-Pick our agent and a same-API Code-as-Policies baseline both reach 100%, whereas a per-skill RL controller does not transfer across skill families without a new training run (Section 5). On the full 13-task suite Auto-Adapter leads the same-API baseline in aggregate, ahead on six of seven LLMs across five vendors. Yet tool use does not imply tool synthesis: all seven models operate a synthesized API, but only three write their own validated driver. We release ten driver artifacts, baselines, and a canonical results file: https://anonymous.4open.science/r/auto-adapter-2521.",
+      "theme": "AI agents",
+      "emoji": "🤖",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.55,
+      "card": {
+        "in_short": "Auto-Adapter is an AI pipeline that automatically writes the custom Python software drivers required for a large language model to control a new robot.",
+        "picture_it": "Like an IT technician who looks at a blueprint of a brand-new factory machine and instantly codes the software interface to run it.",
+        "key_term": "Driver synthesis: the automated generation of low-level software code that allows high-level applications to communicate with hardware.",
+        "why_it_matters": "It slashes the time and cost of deploying general-purpose AI agents onto diverse physical robots from weeks to minutes.",
+        "future_signal": "Hardware integration will shift from human software engineering bottlenecks to automated, LLM-driven adaptation layers.",
+        "ask": "What prevents the generated driver from passing simulator tests but failing unpredictably due to real-world friction or sensor noise?"
+      },
+      "date": "2027-01-01"
+    },
+    {
+      "arxiv_id": "2612.48086v1",
+      "title": "OrganicBench: Can Large Language Models Reason Like Chemists?",
+      "url": "https://arxiv.org/abs/2612.48086v1",
+      "authors": [
+        "Jiachen Shen",
+        "Borong Zhang",
+        "Jiahao Li",
+        "Yaodong Yang"
+      ],
+      "abstract": "Large language models have surpassed human experts in coding and mathematical theorem proving. However, they still struggle to tackle natural science problems in the real world, thereby limiting their potential for autonomous scientific discovery. We find that organic chemistry is a rich and challenging testbed grounded in real-world chemistry for evaluating AI chemists. To this end, we introduce OrganicBench, a multimodal benchmark comprising over 1,200 challenging organic chemistry problems grounded in published research literature. Given problem descriptions in images, SMILES strings, or molecular graphs, models are tasked with predicting reaction products, inferring key intermediates, and reasoning about reaction mechanisms. These tasks require models to understand realistic reaction conditions, apply correct knowledge, and perform complex reasoning in multistep synthetic routes, going beyond factual question answering based on memorization. Our evaluation demonstrates that frontier proprietary and open-source models fail to achieve competitive performance on these problems, and they exhibit consistent failure modes. Process-level analyses further reveal failures across multiple stages of problem-solving, exposing the gap between broad chemical knowledge and reliable complex reasoning. Overall, OrganicBench serves as an expert-level benchmark for measuring progress toward capable AI chemists.",
+      "theme": "AI for science & deeptech",
+      "emoji": "🔬",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.55,
+      "card": {
+        "in_short": "OrganicBench is a multimodal benchmark designed to test whether large language models can perform complex reasoning and problem-solving in organic chemistry.",
+        "picture_it": "Like giving an AI a grueling university organic chemistry final exam that requires designing multi-step drug manufacturing processes.",
+        "key_term": "Multimodal benchmark: a standardized testing suite that evaluates AI performance across different data types like text, images, and graphs.",
+        "why_it_matters": "It provides the rigorous testing framework needed to develop reliable AI assistants for chemical research and automated drug discovery.",
+        "future_signal": "AI evaluation is moving away from generic trivia and math toward specialized, real-world scientific reasoning domains.",
+        "ask": "Are current models failing these chemistry problems due to a lack of factual knowledge or an inability to execute multi-step logic?"
+      },
+      "date": "2027-01-01"
+    },
+    {
+      "arxiv_id": "2612.46910v1",
+      "title": "RoboX: Scaffolding End-to-End Training for Robot Manipulation Agents",
+      "url": "https://arxiv.org/abs/2612.46910v1",
+      "authors": [
+        "Zixing Lei",
+        "Pei Lin",
+        "Haoyang Li",
+        "Anzhe Chen",
+        "Yichen Li",
+        "Gengze Zhou",
+        "Ye Wang",
+        "Chenxi Xiao",
+        "Ziyuan Jiao",
+        "Weixin Li",
+        "Siheng Chen"
+      ],
+      "abstract": "Frontier vision-language models (VLMs) such as GPT-6-Astra can now select visual targets and generate end-effector poses from fresh observations. A key question is how to organize physical interaction so this capability executes reliably and improves via end-to-end reinforcement learning (RL). Policy-code scaffolds such as CaP-X delegate grounding and control to specialist models and motion primitives, leaving key decisions outside the VLM and end-to-end learning. Digital scaffolds such as Codex and Claude Code keep these decisions in the model, but coding-oriented execution causes failures and long trajectories that hinder RL. We introduce RoboX, a robot manipulation scaffold designed for end-to-end RL, keeping perception-to-action decisions within a single trainable VLM. RoboX combines closed-loop planning, batched geometric tools, and feedback-driven skills to improve RL cold starts and rollout efficiency, with handoff-aligned segments supporting long-trajectory training. Compared with Codex, RoboX raises GPT-6-Astra's zero-shot success from 75.8% to 90.0% across four simulators and from 60.0% to 88.0% on a real robot. RoboX further improves the effectiveness of end-to-end RL, yielding success-rate gains of 21.6 percentage points (pp) on in-distribution tasks and 7.4 pp on unseen-category tasks, compared with 8.5 pp and 2.9 pp under Claude Code, respectively.",
+      "theme": "AI agents",
+      "emoji": "🤖",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 5,
+        "relevance": 5
+      },
+      "overall": 4.55,
+      "card": {
+        "in_short": "RoboX is a robot manipulation training scaffold that keeps perception and action inside a single vision-language model to improve end-to-end reinforcement learning.",
+        "picture_it": "Like a sports coach teaching an athlete to process what they see and move their body simultaneously as one fluid motion, rather than stopping to think in steps.",
+        "key_term": "End-to-end reinforcement learning: training a single model directly from raw sensory inputs to final actions via trial and reward, without intermediate hand-coded rules.",
+        "why_it_matters": "It dramatically improves the reliability of robotic hardware operating in complex, unseen real-world environments.",
+        "future_signal": "Robotics architectures are consolidating away from fragmented pipeline modules into unified vision-language-action foundation models.",
+        "ask": "How does RoboX handle the high computational overhead of running reinforcement learning directly through a massive vision-language model?"
+      },
+      "date": "2027-01-01"
+    },
+    {
+      "arxiv_id": "2612.49614v1",
+      "title": "PanAgretti: A Panel-Scale Computing Substrate for Agentic AI Serving",
+      "url": "https://arxiv.org/abs/2612.49614v1",
+      "authors": [
+        "Tianqi Zhang",
+        "Jason Kong",
+        "Ryan Baum",
+        "Benjamin Scott",
+        "Yuyang Wang",
+        "Yue Pan",
+        "Junda Chen",
+        "Chien-Yi Yang",
+        "Mingu Kang",
+        "Alex Meng",
+        "Keren Bergman",
+        "Tajana Rosing"
+      ],
+      "abstract": "Agentic large language model (LLM) serving requires growing capacity for model weights and persistent session state while maintaining low response latency. Meeting these demands requires both a larger integration footprint and efficient communication across it. We propose PanAgretti, a heterogeneous architecture that integrates compute and memory resources on a $600~\\mathrm{mm} \\times 600~\\mathrm{mm}$ glass panel, with specialized nodes for prefill and decoding. We co-design a switch-free all-to-all optical datalink and route-aware power provisioning to deliver low latency and high bandwidth while calibrating launch power per route to reduce laser source power. Panel-optimized session recovery and dynamic session rebalancing accelerate KV-cache transfers and manage changing loads. PanAgretti achieves up to $7.7\\times$ decoding speedup over an NVLink-based system and $2.3\\times$ over a wafer-scale silicon-interposer system.",
+      "theme": "Efficient AI & chips",
+      "emoji": "🔌",
+      "scores": {
+        "novelty": 5,
+        "rigor": 3,
+        "impact": 5,
+        "relevance": 4
+      },
+      "overall": 4.35,
+      "card": {
+        "in_short": "PanAgretti is a glass-panel hardware architecture that integrates computing and memory to speed up the serving of agentic large language models.",
+        "picture_it": "Like upgrading a city's congested highway system to a massive, direct optical light-rail network that connects every neighborhood instantly.",
+        "key_term": "KV-cache: the memory cache storing past token keys and values in transformer models to avoid recomputing previous text during generation.",
+        "why_it_matters": "It removes severe latency bottlenecks for companies running complex, multi-step AI agent workflows at scale.",
+        "future_signal": "AI hardware design is moving beyond standard silicon chips toward large, heterogeneous substrate integrations with optical interconnects.",
+        "ask": "What are the manufacturing and thermal management hurdles of scaling a 600mm by 600mm glass panel architecture in production data centers?"
+      },
+      "date": "2027-01-01"
+    },
+    {
+      "arxiv_id": "2612.49210v1",
+      "title": "Ora: Real-Time, Long-Context Robot Intelligence",
+      "url": "https://arxiv.org/abs/2612.49210v1",
+      "authors": [
+        "Haoru Xue",
+        "Tonghe Zhang",
+        "Douglas Chen",
+        "Wenli Xiao",
+        "Chaoyi Pan",
+        "Ziqi Pang",
+        "Toru Lin",
+        "Sumedh Sontakke",
+        "Max Fu",
+        "Ken Goldberg",
+        "Pieter Abbeel",
+        "Rocky Duan",
+        "Peter Chen",
+        "Max Simchowitz",
+        "Shankar Sastry",
+        "Guanya Shi"
+      ],
+      "abstract": "We introduce Ora, a 9B-parameter Realtime Omni Action Model (ROMA), a new paradigm of multimodal, long-context robot foundation models that take text, images, and video as input and autoregressively generate natural-language reasoning and discrete robot actions in a single, interleaved token stream. Rather than bolting a separate action expert, diffusion head, or tool-calling harness onto a vision-language model, Ora absorbs robot demonstrations directly inside Qwen3.5-9B using five fixed discrete FSQ tokens per five-step 30 Hz bimanual chunk, deciding with its first output token at every 6 Hz step whether to reason in camera-grounded text or act within a 166.7 ms budget. Because reasoning and actions share one vocabulary and exact token likelihoods, mid-training on 13.5k hours of grounded embodied reasoning and vision-language data, VLM-supervised Agentic DAgger, and end-to-end on-policy reinforcement learning (Dr. GRPO) run directly on standard LLM infrastructure (Megatron, Miles, and SGLang). From a single generalist checkpoint with no task-specific fine-tuning, Ora follows unseen human video demonstrations in context, recalls objects seen minutes earlier, recovers from failed grasps, adapts to mid-episode human or VLM steering, and executes dexterous real-world bimanual skills. On independent zero-shot physical benchmarks on bimanual YAM robots (Dec. 2026), Ora is the highest-scoring openweights robot model on RoboColosseum (Open Bimanual YAM track, without fine-tuning) and RoboCurve RoboDojo-RC Tier 1 (53.5% score in 32 s, fastest of 19 tested systems), and anchors the real-time Pareto frontier on XDOF Ember-0 (44.7% subtask completion in 3.1 min at 0.13 s prediction latency). We release model weights, training recipes, inference code, and an interactive playground.",
+      "theme": "Robotics & embodied AI",
+      "emoji": "🦾",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 5
+      },
+      "overall": 4.25,
+      "card": {
+        "in_short": "Ora is a 9-billion-parameter robot foundation model that interleaves natural language reasoning and physical actions within a single token stream.",
+        "picture_it": "Like a human assistant who narrates their thought process out loud while smoothly performing complex two-handed tasks in real-time.",
+        "key_term": "Autoregressively generate: predicting and producing sequence elements one at a time, where each new element depends on all previously generated ones.",
+        "why_it_matters": "It enables robots to generalize from human video demonstrations and adapt to mid-task interruptions without custom task-specific programming.",
+        "future_signal": "Embodied AI is converging toward single-model architectures that natively handle multimodal perception, reasoning, and physical control simultaneously.",
+        "ask": "How does Ora balance the latency requirements of 6 Hz real-time physical control with the heavier computational cost of generating text reasoning tokens?"
+      },
+      "date": "2027-01-01"
+    },
+    {
+      "arxiv_id": "2612.47702v1",
+      "title": "Second Nature: Consolidating Experience and Reasoning into the Habits of a Robot-Use Agent",
+      "url": "https://arxiv.org/abs/2612.47702v1",
+      "authors": [
+        "Lijie Wang",
+        "Yiming Wang",
+        "Xiaoyu Wang",
+        "Zheng Lu",
+        "Zhengbo Zhang",
+        "Yi Xiong",
+        "Yizhou Hong",
+        "Chenqing Wang",
+        "Fan Yang",
+        "Wei Shan"
+      ],
+      "abstract": "Explicit reasoning helps robot-use agents adapt to new instructions, but reasoning before every action makes even familiar tasks slow. We introduce Second Nature, a framework that combines two modes of robotic control in a single model. The agent practices in thinking mode, reasoning through each action, and consolidates its own successful experience into a fast habitual mode that acts without explicit reasoning. At deployment, the agent acts in habitual mode and switches to deliberate mode when a behavioral monitor detects signs of failure. Successful episodes, including those rescued by deliberation, feed the next round of consolidation so the agent can learn to handle similar situations by habit. On familiar LIBERO tasks, the habitual mode achieves 84.7\\% success (vs.\\ 83.7\\% with full reasoning) and a $15\\times$ speedup in median episode time. We find that the same practice that makes a skill second nature can also make it harder to set aside when goals change. This suggests that a central role of deliberation is to recognize when a familiar situation calls for a different response. Our code will be opensourced at https://github.com/NorwegianSmokedSalmon/Second-Nature",
+      "theme": "Frontier LLMs & reasoning",
+      "emoji": "🧠",
+      "scores": {
+        "novelty": 4,
+        "rigor": 4,
+        "impact": 4,
+        "relevance": 5
+      },
+      "overall": 4.25,
+      "card": {
+        "in_short": "Second Nature is a robotics framework that lets agents use slow explicit reasoning to learn tasks, then consolidates those lessons into fast, automatic habits.",
+        "picture_it": "Like a person learning to drive a manual car through intense concentration before eventually shifting gears entirely on autopilot.",
+        "key_term": "Behavioral monitor: a runtime system component that watches an agent's execution to detect anomalies, failures, or unexpected environment changes.",
+        "why_it_matters": "It allows AI agents to operate at high speeds for routine tasks while retaining the ability to think through novel problems when things go wrong.",
+        "future_signal": "Autonomous agents will increasingly manage their own cognitive load by dynamically switching between deliberate planning and instinctual execution.",
+        "ask": "How does the behavioral monitor decide precisely when an unexpected situation requires dropping a habit and re-engaging slow deliberation?"
+      },
+      "date": "2027-01-01"
+    }
+  ]
+}
